@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "script_sha256": "9009fb16c2e64608f0704713f3227cccfe5d96872b36e3210483dd28613007c8",
+  "reverse": {
+    "largest_odd_modulus": 255,
+    "signed_ordered_vectors": 162216,
+    "nonprimitive_vectors": 2328,
+    "primitive_with_no_global_pair_unit": 1536
+  },
+  "forward": {
+    "largest_n": 64,
+    "input_point_pairs": 1507
+  },
+  "exponents": {
+    "given_exponent_odd_moduli_3_through_2499": 1249,
+    "korselt_sieve_limit": 1000000,
+    "carmichael_numbers": [
+      561,
+      1105,
+      1729,
+      2465,
+      2821,
+      6601,
+      8911,
+      10585,
+      15841,
+      29341,
+      41041,
+      46657,
+      52633,
+      62745,
+      63973,
+      75361,
+      101101,
+      115921,
+      126217,
+      162401,
+      172081,
+      188461,
+      252601,
+      278545,
+      294409,
+      314821,
+      334153,
+      340561,
+      399001,
+      410041,
+      449065,
+      488881,
+      512461,
+      530881,
+      552721,
+      656601,
+      658801,
+      670033,
+      748657,
+      825265,
+      838201,
+      852841,
+      997633
+    ]
+  },
+  "large_cases": {
+    "adversarial_square_chain_query_bits": [
+      406,
+      203,
+      102,
+      51,
+      26,
+      13,
+      7,
+      4,
+      2
+    ],
+    "large_exponent_case_bits": 503,
+    "patched_pair_example": {
+      "n": 1755,
+      "vector": [
+        1,
+        27,
+        -8,
+        31
+      ],
+      "denominator_gcds": [
+        5,
+        65,
+        13
+      ],
+      "point": [
+        1747,
+        1300
+      ]
+    },
+    "first_failed_n_minus_one_guarantee_attempt": 15
+  },
+  "sha256": {
+    "deterministic-four-squares/reductions.py": "2f447b63f786876b031508b51afe7e7f6b5aa5c005bc53ca23aff453858afeef",
+    "deterministic-four-squares/check.py": "9009fb16c2e64608f0704713f3227cccfe5d96872b36e3210483dd28613007c8",
+    "four-square-lattices/sample.py": "9ca5c88a238ed33578f2958ade6c931f7ccd09185d9ee95e07f4f6ae37732682",
+    "semiprime-local-information/sample_four_squares.py": "18727fb6e4af0856e1da45b794c8005cc2d0593b2f00a9a8a45a7db04327c17a"
+  }
+}

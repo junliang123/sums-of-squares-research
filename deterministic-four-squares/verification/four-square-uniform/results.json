@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "script_sha256": "f7ce0bb3425bbcbfd6d17916058b31b945e98bbf7ba8ca94a7e4b1cf85c29f47",
+  "algebra": {
+    "reduced_inputs_up_to_800": 500,
+    "rational_descents": 1500,
+    "nonintegral_starts": 1488,
+    "max_descent_steps": 5,
+    "adjacent_four_representations": 600,
+    "composite_root_example": [
+      5,
+      9,
+      2
+    ]
+  },
+  "intervals": [
+    {
+      "X": 1000,
+      "eligible": 250,
+      "budgets": [
+        1,
+        7,
+        14
+      ],
+      "covered": [
+        83,
+        228,
+        246
+      ]
+    },
+    {
+      "X": 10000,
+      "eligible": 2500,
+      "budgets": [
+        1,
+        10,
+        20
+      ],
+      "covered": [
+        661,
+        2279,
+        2464
+      ]
+    },
+    {
+      "X": 100000,
+      "eligible": 25000,
+      "budgets": [
+        1,
+        12,
+        24
+      ],
+      "covered": [
+        5480,
+        22411,
+        24667
+      ]
+    }
+  ],
+  "prime_scan_obstructions": [
+    {
+      "blocked_candidates": 1,
+      "bits_of_d": 32
+    },
+    {
+      "blocked_candidates": 4,
+      "bits_of_d": 88
+    },
+    {
+      "blocked_candidates": 16,
+      "bits_of_d": 339
+    },
+    {
+      "blocked_candidates": 64,
+      "bits_of_d": 1408
+    }
+  ],
+  "flexible_multiplier": {
+    "odd_moduli_3_to_81": 40,
+    "all_conic_points": 1856,
+    "multipliers_greater_than_one": 1730
+  },
+  "adjacent_counts": {
+    "odd_inputs_up_to_255": 128,
+    "all_four_squares": 162224,
+    "fixed_difference_one": 6062
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "script_sha256": "dc06bcdf7bf2524c67715fc39a3e9a04fe37e95cf9ccf9e82f7074bfcc75018f",
+  "scope": "Two finite lists with directly checked coverage; no asymptotic estimate is tested.",
+  "cases": {
+    "all_signed_coordinates_through_128": {
+      "input_list_length": 257,
+      "distinct_coordinates": 257,
+      "input_bits": 128,
+      "prime_interval": [
+        2049,
+        4096
+      ],
+      "prime_count": 255,
+      "minimum_obstructing_primes_per_coordinate": 108,
+      "steps": [
+        {
+          "prime": 3931,
+          "before": 257,
+          "removed": 153
+        },
+        {
+          "prime": 3181,
+          "before": 104,
+          "removed": 72
+        },
+        {
+          "prime": 2539,
+          "before": 32,
+          "removed": 26
+        },
+        {
+          "prime": 2063,
+          "before": 6,
+          "removed": 6
+        }
+      ],
+      "M": 65498090924027,
+      "M_bits": 46,
+      "odd_multiplier": 2597651031658626104994239,
+      "n": 170141183460469231731687419423021680453,
+      "near_square": {
+        "U": 13043944807519977050,
+        "n": 170144496141627371131483800330617626527,
+        "isqrt_n": 13043944807519977050,
+        "n_minus_U_squared": 65498090924027,
+        "candidate_polynomials": [
+          "U+x",
+          "x+(x-1)*U-U^2+(2*x+1)*n"
+        ],
+        "polynomial_evaluations_checked": 514
+      }
+    },
+    "large_signed_coordinates_with_repetitions": {
+      "input_list_length": 68,
+      "distinct_coordinates": 67,
+      "input_bits": 128,
+      "prime_interval": [
+        2049,
+        4096
+      ],
+      "prime_count": 255,
+      "minimum_obstructing_primes_per_coordinate": 111,
+      "steps": [
+        {
+          "prime": 2551,
+          "before": 67,
+          "removed": 50
+        },
+        {
+          "prime": 2861,
+          "before": 17,
+          "removed": 16
+        },
+        {
+          "prime": 2063,
+          "before": 1,
+          "removed": 1
+        }
+      ],
+      "M": 15056621893,
+      "M_bits": 34,
+      "odd_multiplier": 11300090064662503226193441593,
+      "n": 170141183460469231731687303742180595549,
+      "near_square": {
+        "U": 13043817837320699598,
+        "n": 170141183773205652842525107299213983497,
+        "isqrt_n": 13043817837320699598,
+        "n_minus_U_squared": 15056621893,
+        "candidate_polynomials": [
+          "U+x",
+          "x+(x-1)*U-U^2+(2*x+1)*n"
+        ],
+        "polynomial_evaluations_checked": 134
+      }
+    }
+  }
+}

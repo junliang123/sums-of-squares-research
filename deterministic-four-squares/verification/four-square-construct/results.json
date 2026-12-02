@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "script_sha256": "7cae8b5667bcd9d071f2102cc4010285c54f8bcecfa6c53f8e5ab3b340786717",
+  "specialize_sha256": "78c7613e508c5ccd6ea5ffbefb29e5443a7c928bec64f11c4eddcbad6599c9bc",
+  "bad_denominators": {
+    "all_simple_roots_for_indices": 60,
+    "tested": 210,
+    "naive_failures": 146,
+    "first_naive_failure": {
+      "n": 5,
+      "root": 2,
+      "primitive_unlifted": [
+        2,
+        -2,
+        1
+      ],
+      "point": [
+        0,
+        3
+      ]
+    }
+  },
+  "quartics": {
+    "indices_inclusive": [
+      0,
+      50
+    ],
+    "odd_divisors_greater_than_one_tested": 155
+  }
+}

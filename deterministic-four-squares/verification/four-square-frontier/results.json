@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "script_sha256": "cbf7e52bf688278031e72f7f922590f50f002b0da5db863c0707c37463ac1e6d",
+  "intervals": [
+    {
+      "bits": 10,
+      "odd_inputs": 256,
+      "covered_by_displayed_exponent": 239,
+      "guaranteed_inputs": 151,
+      "counted_by_prime_intervals": 151,
+      "first_exponent_miss": {
+        "n": 517,
+        "prime_divisors": [
+          11,
+          47
+        ],
+        "required_exponent": 230,
+        "residue": 50,
+        "quotient_by_gcd": 23
+      }
+    },
+    {
+      "bits": 13,
+      "odd_inputs": 2048,
+      "covered_by_displayed_exponent": 1796,
+      "guaranteed_inputs": 1024,
+      "counted_by_prime_intervals": 1024,
+      "first_exponent_miss": {
+        "n": 4117,
+        "prime_divisors": [
+          23,
+          179
+        ],
+        "required_exponent": 1958,
+        "residue": 1584,
+        "quotient_by_gcd": 89
+      }
+    },
+    {
+      "bits": 16,
+      "odd_inputs": 16384,
+      "covered_by_displayed_exponent": 12418,
+      "guaranteed_inputs": 6737,
+      "counted_by_prime_intervals": 6737,
+      "first_exponent_miss": {
+        "n": 32781,
+        "prime_divisors": [
+          3,
+          7,
+          223
+        ],
+        "required_exponent": 222,
+        "residue": 126,
+        "quotient_by_gcd": 37
+      }
+    },
+    {
+      "bits": 19,
+      "odd_inputs": 131072,
+      "covered_by_displayed_exponent": 86029,
+      "guaranteed_inputs": 47459,
+      "counted_by_prime_intervals": 47459,
+      "first_exponent_miss": {
+        "n": 262157,
+        "prime_divisors": [
+          7,
+          17,
+          2203
+        ],
+        "required_exponent": 17616,
+        "residue": 960,
+        "quotient_by_gcd": 367
+      }
+    }
+  ]
+}

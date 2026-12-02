@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "script_sha256": "18727fb6e4af0856e1da45b794c8005cc2d0593b2f00a9a8a45a7db04327c17a",
+  "scope": "Reproducible N-only sampler runs. Each representation was checked exactly; these observations do not test an asymptotic law or prove uniformity.",
+  "deterministic_test_seed": 20261126,
+  "runs": [
+    {
+      "N": "15",
+      "input_bits": 4,
+      "verified_outputs": 100,
+      "distinct_observed": 78,
+      "seed_trials": 2833,
+      "unit_trials": 204,
+      "first_representation": [
+        -2,
+        1,
+        -1,
+        -3
+      ]
+    },
+    {
+      "N": "21",
+      "input_bits": 5,
+      "verified_outputs": 100,
+      "distinct_observed": 77,
+      "seed_trials": 864,
+      "unit_trials": 200,
+      "first_representation": [
+        -4,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "N": "35",
+      "input_bits": 6,
+      "verified_outputs": 100,
+      "distinct_observed": 90,
+      "seed_trials": 2568,
+      "unit_trials": 161,
+      "first_representation": [
+        -4,
+        -3,
+        -1,
+        3
+      ]
+    },
+    {
+      "N": "55",
+      "input_bits": 6,
+      "verified_outputs": 100,
+      "distinct_observed": 88,
+      "seed_trials": 1911,
+      "unit_trials": 161,
+      "first_representation": [
+        -3,
+        -6,
+        3,
+        1
+      ]
+    },
+    {
+      "N": "77",
+      "input_bits": 7,
+      "verified_outputs": 100,
+      "distinct_observed": 90,
+      "seed_trials": 1420,
+      "unit_trials": 135,
+      "first_representation": [
+        -8,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "N": "143",
+      "input_bits": 8,
+      "verified_outputs": 100,
+      "distinct_observed": 98,
+      "seed_trials": 2032,
+      "unit_trials": 118,
+      "first_representation": [
+        6,
+        -5,
+        1,
+        9
+      ]
+    },
+    {
+      "N": "1000036000099",
+      "input_bits": 40,
+      "verified_outputs": 5,
+      "distinct_observed": 5,
+      "seed_trials": 187,
+      "unit_trials": 5,
+      "first_representation": [
+        -865312,
+        -346003,
+        323375,
+        164261
+      ]
+    },
+    {
+      "N": "1427247692705959880439315947500961989719490561",
+      "input_bits": 150,
+      "verified_outputs": 3,
+      "distinct_observed": 3,
+      "seed_trials": 607,
+      "unit_trials": 3,
+      "first_representation": [
+        -24489619582805693157081,
+        575149039896310736600,
+        15006332115060956542188,
+        24535391283405616361784
+      ]
+    },
+    {
+      "N": "3646154850295011369707131011438711095400799139943170490872585628683549034362552065955809589514611470241298944167703929337528884908857116141935206466329731087514964112054543019336536216107629523597606330154669196064144182472739556974502462402438903115845725630946428943768540714098264727068026730424033578827886916761701429264950573899186177",
+      "input_bits": 1128,
+      "verified_outputs": 1,
+      "distinct_observed": 1,
+      "seed_trials": 5835,
+      "unit_trials": 1,
+      "first_representation": [
+        2511604187662671458017214866952838757157337785016238697591982743962614903157223484011169768340905901945623926050454796757570227611352171752053007321218401014711331526020,
+        -51069027554730984069107277839109086813347165272909856280468865057758844669236506835839444107025653778089090323060099309547009026377524990193749180179337961256174932621935,
+        13449587761631857316916418253510714948612232935475512195319832712697694982337801293546631465233850606699304183943885212574363626476960242648926791138207890164557201309544,
+        -29170356671727837374665636420388415333848330880242797011900620659821826738861759076234309930564224329255335569543605094456735826643586603986526877655952385877649436109204
+      ]
+    }
+  ],
+  "total_verified_outputs": 609
+}

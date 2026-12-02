@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "script_sha256": "52cd7199fde619cd4ce0dbe7e9caede75a84215b3087c35399611cb2dd5d8857",
+  "decoder_sha256": "61898534905871fbc26fe0acd4550957fa06ee8b90a03c3e232382f050852e1b",
+  "signed_triples": 2196,
+  "coordinate_range": [
+    -6,
+    6
+  ],
+  "largest_a": 349,
+  "roundtrip_sha256": "9b7aac81c66f94eb5ce255fe7044373244e1d55b2dd0d989453b773691878722",
+  "positive_remainders_up_to_10000": 5000,
+  "single_prime_finite_root_oracle": {
+    "limit": 1200,
+    "tested": 600,
+    "maximum_first_prime": 349,
+    "new_maxima": [
+      {
+        "d": 1,
+        "ell": 5,
+        "b": 2,
+        "rho": 0,
+        "v": 0,
+        "triple": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "d": 5,
+        "ell": 29,
+        "b": 13,
+        "rho": 4,
+        "v": 1,
+        "triple": [
+          2,
+          -1,
+          0
+        ]
+      },
+      {
+        "d": 37,
+        "ell": 41,
+        "b": 2,
+        "rho": 25,
+        "v": 34,
+        "triple": [
+          6,
+          -1,
+          0
+        ]
+      },
+      {
+        "d": 58,
+        "ell": 59,
+        "b": 1,
+        "rho": 41,
+        "v": 41,
+        "triple": [
+          7,
+          3,
+          0
+        ]
+      },
+      {
+        "d": 85,
+        "ell": 89,
+        "b": 2,
+        "rho": 76,
+        "v": 19,
+        "triple": [
+          9,
+          2,
+          0
+        ]
+      },
+      {
+        "d": 130,
+        "ell": 131,
+        "b": 1,
+        "rho": 83,
+        "v": 83,
+        "triple": [
+          11,
+          -3,
+          0
+        ]
+      },
+      {
+        "d": 438,
+        "ell": 149,
+        "b": 3,
+        "rho": 421,
+        "v": 335,
+        "triple": [
+          -10,
+          17,
+          -7
+        ]
+      },
+      {
+        "d": 505,
+        "ell": 181,
+        "b": 20,
+        "rho": 487,
+        "v": 477,
+        "triple": [
+          -10,
+          18,
+          9
+        ]
+      },
+      {
+        "d": 697,
+        "ell": 349,
+        "b": 1,
+        "rho": 641,
+        "v": 585,
+        "triple": [
+          25,
+          -6,
+          6
+        ]
+      }
+    ]
+  },
+  "blocked_gram_coefficients": {
+    "list": "1+x^2 for 0<=x<=128",
+    "d": 196494272772081,
+    "primes": [
+      3931,
+      3181,
+      2539,
+      2063
+    ]
+  }
+}
