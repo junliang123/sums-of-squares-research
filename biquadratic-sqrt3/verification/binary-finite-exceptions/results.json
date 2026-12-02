@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "script_sha256": "085b891bee5dfd42bfc552a6de93764ac21e482714c87de382c27f8f7b467cf3",
+  "finite_field": {
+    "nonzero_rank_one": 624,
+    "rank_two": 15000
+  },
+  "dyadic": {
+    "bits": 25,
+    "u": 387341,
+    "norm_congruence": 0
+  },
+  "small_heads": [
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      -2
+    ],
+    [
+      4,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,121 @@
+\section{A sharper bound in one congruence class}\label{sec:modone}
+
+For this congruence class, a different choice of the translated generator
+gives a stronger bound. Choosing the largest odd integer below $\sqrt{s}$
+gives a quadratic relation $t^2=nt+k$ with $k>0$. This
+allows a direct estimate from the constant coefficient of a putative
+square representation. The oddness of the linear coefficient then
+restricts the possible norms of the Gram discrepancy.
+
+\begin{proof}[Proof of Theorem~\ref{thm:modone}]
+Suppose that $s$ is square-free, $3\nmid s$, $s\equiv1\pmod4$, and
+$s>1089$. Let $n$ be the largest odd integer strictly less than $\sqrt{s}$,
+and put
+\begin{equation}\label{vone:parameters}
+ t=\frac{n+\sqrt{s}}2,\qquad k=\frac{s-n^2}{4}.
+\end{equation}
+Since $s$ is not a square, the choice of $n$ gives
+$n^2<s<(n+2)^2$. Both $s$ and $n^2$ are congruent to $1$ modulo $4$,
+so $k$ is an integer satisfying $0<k<n+1$. Consequently,
+\begin{equation}\label{vone:relation}
+ 1\le k\le n,\qquad t^2=nt+k.
+\end{equation}
+By Lemma~\ref{lem:basis}, the generator $\eta=(1+\sqrt{s})/2$
+satisfies $\mathcal O_{K_s}=R\oplus R\eta$. As
+$t=\eta+(n-1)/2$ and $(n-1)/2\in\mathbb Z$, it follows that
+$\mathcal O_{K_s}=R\oplus Rt$ as well. Thus every algebraic integer
+in the field has a unique expression $a+bt$ with $a,b\in R$.
+
+The identity~\eqref{eq:sixsquares} represents $F(1,t)$ by six squares
+in this integer ring. Suppose it has a representation with at most five
+squares. After adjoining zero terms if necessary, write
+\[
+ F(1,t)=\sum_{i=1}^{5}(a_i+b_it)^2,\qquad a_i,b_i\in R,
+\]
+and define
+\[
+ U=\sum_{i=1}^{5}a_i^2,\qquad
+ V=\sum_{i=1}^{5}b_i^2,\qquad
+ W=\sum_{i=1}^{5}a_ib_i,\qquad \Delta=V-C.
+\]
+Using~\eqref{vone:relation} and $C=2B$, comparison of the coefficients
+of $1$ and $t$ yields
+\begin{equation}\label{vone:coefficients}
+ U+kV=A+kC,\qquad 2W+nV=(n+1)C.
+\end{equation}
+In particular,
+\begin{equation}\label{vone:discrepancy}
+ n\Delta=C-2W=2(B-W).
+\end{equation}
+We will show that the two real embeddings, together with the parity
+in this equation, force $\Delta$ to vanish.
+
+For $x\in\mathbb Q(\sqrt3)$, write $x_+$ and $x_-$ for its images
+under $\sqrt3\mapsto\sqrt3$ and $\sqrt3\mapsto-\sqrt3$, respectively,
+and let $N=N_{\mathbb Q(\sqrt3)/\mathbb Q}$. At either embedding
+$\sigma$, the quantities $U_\sigma$ and $V_\sigma$ are nonnegative.
+Cauchy's inequality and $k>0$ therefore give
+\begin{equation}\label{vone:cauchy}
+ 2|W_\sigma|
+ \le 2\sqrt{U_\sigma V_\sigma}
+ \le\frac{U_\sigma+kV_\sigma}{\sqrt{k}}
+ =\frac{A_\sigma+kC_\sigma}{\sqrt{k}}.
+\end{equation}
+The middle inequality follows by expanding
+$(\sqrt{U_\sigma}-\sqrt{kV_\sigma})^2\ge0$.
+Since $C_\sigma>0$, equation~\eqref{vone:discrepancy} now implies
+\[
+ n|\Delta_\sigma|
+ \le C_\sigma+2|W_\sigma|
+ \le (1+\sqrt{k})C_\sigma+\frac{A_\sigma}{\sqrt{k}}.
+\]
+The upper bounds are positive at both embeddings, so they may be
+multiplied. The identities
+\[
+ C_+C_-=88,\qquad A_+A_-=37,\qquad
+ A_+C_-+A_-C_+=116
+\]
+give the estimate
+\begin{equation}\label{vone:norm-bound}
+\begin{aligned}
+ n^2|N(\Delta)|
+ &\le 88(1+\sqrt{k})^2
+       +116\frac{1+\sqrt{k}}{\sqrt{k}}+\frac{37}{k}\\
+ &=88k+176\sqrt{k}+204+\frac{116}{\sqrt{k}}+\frac{37}{k}\\
+ &\le88n+176\sqrt{n}+357.
+\end{aligned}
+\end{equation}
+Here the last line uses $k\le n$ in the increasing terms and $k\ge1$
+in the reciprocal terms; the constant is $204+116+37=357$.
+
+The norm has a further divisibility property. Write
+$\Delta=p+q\sqrt3$ and $B-W=e+f\sqrt3$, where $p,q,e,f\in\mathbb Z$.
+Equation~\eqref{vone:discrepancy} gives $np=2e$ and $nq=2f$.
+Because $n$ is odd, both $p$ and $q$ are even. Hence
+\begin{equation}\label{vone:parity}
+ \Delta\in2R,\qquad N(\Delta)\in4\mathbb Z.
+\end{equation}
+Indeed, writing $\Delta=2\delta$ with $\delta\in R$ gives
+$N(\Delta)=4N(\delta)$, and $N(\delta)$ is an integer.
+
+The assumption $s>33^2$ ensures $n\ge33$. Thus $4n>121$, which
+implies $\sqrt n\le2n/11$. Substitution in~\eqref{vone:norm-bound}
+gives
+\[
+ n^2|N(\Delta)|\le120n+357<4n^2.
+\]
+The strict inequality holds already at the endpoint, since
+\[
+ 4n^2-120n-357
+ =n(4n-120)-357
+ \ge33\cdot12-357=39>0.
+\]
+Therefore $|N(\Delta)|<4$, and~\eqref{vone:parity} forces
+$N(\Delta)=0$. A field norm vanishes only at zero, so $\Delta=0$.
+Returning to~\eqref{vone:coefficients} gives
+$V=C$, $U=A$, and $2W=C=2B$, whence $W=B$. These three equalities
+contradict Lemma~\ref{lem:gram}. The six-square representation thus
+has minimal length six, proving the theorem.
+\end{proof}
+
+The bound $1089$ is a sufficient threshold; no optimality is asserted.

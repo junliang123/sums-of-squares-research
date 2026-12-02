@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "script_sha256": "cc8dcd92bfc1d487e1fb632fe4bf15eec440975931d065022da19b0e5964d3de",
+  "moments_sha256": "11382bd995d11609cf220c8436d6d34cd54297938d86c50bb997670d37ee811a",
+  "tail": {
+    "visited": 50382,
+    "small_part_norm_upper": 25183125,
+    "small_extremizer_prime_powers": [
+      9,
+      11,
+      11,
+      25,
+      25,
+      37
+    ],
+    "with_large_prime_norm_upper": 3337362,
+    "large_extremizer_prime_powers_and_final_upper": [
+      729,
+      4578
+    ]
+  }
+}

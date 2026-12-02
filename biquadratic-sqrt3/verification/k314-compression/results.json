@@ -1,0 +1,98 @@
+{
+  "field": [
+    3,
+    14
+  ],
+  "status": "PASS",
+  "absolute_trace_floor_exclusive": 1000,
+  "norm_limit_inclusive": 5000000000,
+  "max_a": 3122,
+  "columns": 7629419,
+  "candidates": 101812750,
+  "two_plus_three": 101806123,
+  "left": 6627,
+  "verified_explicit_five_root_identities": 6627,
+  "unresolved": 0,
+  "slice_columns": [
+    "a",
+    "count",
+    "sum_b",
+    "sum_c",
+    "sum_d"
+  ],
+  "selected_slices": [
+    [
+      502,
+      121322,
+      12554006,
+      5892616,
+      2177648
+    ],
+    [
+      538,
+      148184,
+      16528012,
+      7760296,
+      2870260
+    ],
+    [
+      682,
+      190633,
+      32188916,
+      15239564,
+      6235664
+    ],
+    [
+      900,
+      196928,
+      49718424,
+      24089236,
+      10833612
+    ],
+    [
+      1100,
+      174795,
+      56266050,
+      28482668,
+      13235308
+    ],
+    [
+      1400,
+      123414,
+      53590140,
+      27532864,
+      12779260
+    ],
+    [
+      1700,
+      66560,
+      39116238,
+      18345920,
+      8320596
+    ],
+    [
+      2020,
+      25847,
+      20690444,
+      8072284,
+      3848028
+    ],
+    [
+      3122,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "all_height_census_sha256_lf": "a96382e28616e77d567c2b50c558b320f990631f9be8d4df53748f948260c244",
+  "five_roots_sha256_lf": "c355bf6d222feda62284a6856cc7a7c716fa8974e4142527b1e8e28562c09082",
+  "inputs_sha256": {
+    "check.py": "c92fb6a643c50f07b5ce85a1843d6e8fbc6cb6ae5911618f04526b4528bd8eac",
+    "cover.cpp": "baa02ec4a8ecc43d1728120631e6e1dcf2acf864f1b852bb536a4da6542f73ed",
+    "residual.cpp": "86ab1c00d1b44970557aea9d3b917d1bce96114f195c9bfdb86bf73ffb00611a",
+    "field.hpp": "b5816585dd111291d09805278dafe3589c7b561691defccd20f85bb29352c2bf",
+    "results.json": "f648d3d7e00eb1ac4ac0cbafdbd15183136250f05def3e6a6eb03b471891d57c"
+  },
+  "field_entry_sha256": "e6b828dc0e4e69d6e8f179c794038ea99d8d46214b20833c1b993bd5aa1f54a0"
+}

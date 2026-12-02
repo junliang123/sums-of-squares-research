@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "script_sha256": "d84ab41a9950a32f27116812e63a336569d6872977ab90fb71b3b4e009dad6b0",
+  "admissible_15_to_399": 174,
+  "covered_by_published_propositions": 169,
+  "five_certificates": [
+    {
+      "s": 170,
+      "translation_coefficients": [
+        -12,
+        -4
+      ],
+      "endpoints": [
+        {
+          "t": -2,
+          "coefficients": [
+            -798,
+            -434
+          ],
+          "norm": 71736
+        },
+        {
+          "t": 2,
+          "coefficients": [
+            -454,
+            -198
+          ],
+          "norm": 88504
+        }
+      ]
+    },
+    {
+      "s": 178,
+      "translation_coefficients": [
+        11,
+        4
+      ],
+      "endpoints": [
+        {
+          "t": -2,
+          "coefficients": [
+            -808,
+            -410
+          ],
+          "norm": 148564
+        },
+        {
+          "t": 2,
+          "coefficients": [
+            -508,
+            -254
+          ],
+          "norm": 64516
+        }
+      ]
+    },
+    {
+      "s": 230,
+      "translation_coefficients": [
+        7,
+        8
+      ],
+      "endpoints": [
+        {
+          "t": -2,
+          "coefficients": [
+            -1240,
+            -630
+          ],
+          "norm": 346900
+        },
+        {
+          "t": 2,
+          "coefficients": [
+            -492,
+            -242
+          ],
+          "norm": 66372
+        }
+      ]
+    },
+    {
+      "s": 238,
+      "translation_coefficients": [
+        7,
+        8
+      ],
+      "endpoints": [
+        {
+          "t": -2,
+          "coefficients": [
+            -1112,
+            -558
+          ],
+          "norm": 302452
+        },
+        {
+          "t": 2,
+          "coefficients": [
+            -684,
+            -346
+          ],
+          "norm": 108708
+        }
+      ]
+    },
+    {
+      "s": 362,
+      "translation_coefficients": [
+        -17,
+        -5
+      ],
+      "endpoints": [
+        {
+          "t": -2,
+          "coefficients": [
+            -910,
+            -390
+          ],
+          "norm": 371800
+        },
+        {
+          "t": 2,
+          "coefficients": [
+            -1878,
+            -1010
+          ],
+          "norm": 466584
+        }
+      ]
+    }
+  ]
+}

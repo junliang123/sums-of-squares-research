@@ -1,0 +1,456 @@
+{
+  "status": "PASS",
+  "source_sha256": "ae21f6d41621558fea908975b9dedf58f7b877e31ff185e5baa0defd92a3dd2e",
+  "reference_embedding_source_sha256": "eca79e7cf66e65d93cb0b852207738a3cb051b31a17bade1d0aa6ee13505e27c",
+  "direct_six_column_comparison": {
+    "six": 141,
+    "2": 4,
+    "3": 3,
+    "5": 1,
+    "7": 1
+  },
+  "search": {
+    "tested_forms": 6144,
+    "minimum_over_certified_lower_bounds": 1296,
+    "rejected_singular": 251,
+    "duplicates_discarded": 0,
+    "original_obstruction_prime_counts": {
+      "2": 3072,
+      "3": 1024,
+      "5": 1024,
+      "7": 1024
+    },
+    "six_square_method_counts": {
+      "near_seed": 6144
+    },
+    "remaining": 0,
+    "record_hardest_examples": [
+      {
+        "shape": "all_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          7
+        ],
+        "k": 11,
+        "T": [
+          [
+            12,
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            10,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            12,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            12
+          ]
+        ],
+        "form": [
+          459,
+          -23,
+          0,
+          93,
+          3182,
+          96
+        ],
+        "minimum_lower_bound": 38416,
+        "starting_prime": 2,
+        "alternate": [
+          102,
+          1010,
+          2,
+          21
+        ],
+        "trials": 1
+      },
+      {
+        "shape": "all_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          7
+        ],
+        "k": 14,
+        "T": [
+          [
+            14,
+            0,
+            -1,
+            1
+          ],
+          [
+            -1,
+            15,
+            0,
+            0
+          ],
+          [
+            -1,
+            1,
+            15,
+            0
+          ],
+          [
+            -1,
+            -1,
+            1,
+            13
+          ]
+        ],
+        "form": [
+          904,
+          -9,
+          -309,
+          -69,
+          3785,
+          90
+        ],
+        "minimum_lower_bound": 160000,
+        "starting_prime": 2,
+        "alternate": [
+          233,
+          1184,
+          -91,
+          9
+        ],
+        "trials": 2
+      },
+      {
+        "shape": "all_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          7
+        ],
+        "k": 9,
+        "T": [
+          [
+            10,
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            10,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "form": [
+          404,
+          0,
+          28,
+          21,
+          2191,
+          10
+        ],
+        "minimum_lower_bound": 10000,
+        "starting_prime": 2,
+        "alternate": [
+          101,
+          703,
+          8,
+          10
+        ],
+        "trials": 3
+      },
+      {
+        "shape": "all_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          7
+        ],
+        "k": 13,
+        "T": [
+          [
+            14,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            12,
+            1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            12,
+            1
+          ],
+          [
+            0,
+            -1,
+            -1,
+            13
+          ]
+        ],
+        "form": [
+          656,
+          26,
+          -297,
+          7,
+          3708,
+          -80
+        ],
+        "minimum_lower_bound": 104976,
+        "starting_prime": 2,
+        "alternate": [
+          153,
+          1184,
+          -104,
+          8
+        ],
+        "trials": 5
+      },
+      {
+        "shape": "all_columns_large",
+        "seed": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "k": 12,
+        "T": [
+          [
+            11,
+            0,
+            -1,
+            -1
+          ],
+          [
+            1,
+            13,
+            -1,
+            1
+          ],
+          [
+            1,
+            1,
+            12,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            12
+          ]
+        ],
+        "form": [
+          1197,
+          41,
+          510,
+          160,
+          5077,
+          179
+        ],
+        "minimum_lower_bound": 65536,
+        "starting_prime": 5,
+        "alternate": [
+          353,
+          1449,
+          151,
+          44
+        ],
+        "trials": 6
+      },
+      {
+        "shape": "two_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          15
+        ],
+        "k": 15,
+        "T": [
+          [
+            16,
+            -1,
+            -1,
+            1
+          ],
+          [
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            -1,
+            1,
+            15,
+            0
+          ],
+          [
+            0,
+            -1,
+            1,
+            0
+          ]
+        ],
+        "form": [
+          309,
+          -17,
+          -33,
+          17,
+          245,
+          -1
+        ],
+        "minimum_lower_bound": 2401,
+        "starting_prime": 2,
+        "alternate": [
+          16,
+          1,
+          -1,
+          1
+        ],
+        "trials": 7
+      },
+      {
+        "shape": "two_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          15
+        ],
+        "k": 15,
+        "T": [
+          [
+            16,
+            1,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            16,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            2
+          ]
+        ],
+        "form": [
+          324,
+          32,
+          139,
+          63,
+          456,
+          46
+        ],
+        "minimum_lower_bound": 2401,
+        "starting_prime": 2,
+        "alternate": [
+          18,
+          61,
+          31,
+          32
+        ],
+        "trials": 8
+      },
+      {
+        "shape": "two_columns_large",
+        "seed": [
+          1,
+          1,
+          1,
+          23
+        ],
+        "k": 20,
+        "T": [
+          [
+            21,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            20,
+            -1
+          ],
+          [
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "form": [
+          469,
+          21,
+          -22,
+          2,
+          500,
+          4
+        ],
+        "minimum_lower_bound": 20736,
+        "starting_prime": 2,
+        "alternate": [
+          1,
+          25,
+          0,
+          -2
+        ],
+        "trials": 11
+      }
+    ],
+    "all_ordered_certificate_records_sha256": "c9d67d45e4cb3745ab8f6d8c14c610d06c7fc7e6ebf18bc99b2d8d78a9c64c3c"
+  },
+  "parametric_checks": 21760
+}

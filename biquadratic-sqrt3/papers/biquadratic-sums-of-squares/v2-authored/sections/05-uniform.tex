@@ -1,0 +1,143 @@
+\section{Translations and the uniform lower bound}
+\label{sec:uniform}
+
+The preceding estimate becomes useful when the relative conjugates
+are far apart and one of them remains bounded at each embedding of
+$L$. Both conditions can be arranged using the bases of
+Lemma~\ref{lem:basis}. For a real number $u$, let $\operatorname{rnd}(u)$
+be a nearest integer, with either choice allowed in a tie. Thus
+$|\operatorname{rnd}(u)-u|\le1/2$.
+
+\begin{lemma}\label{lem:translate}
+For every admissible $s$, one can choose $\theta_s\in\mathcal O_s$
+with $\mathcal O_s=R\oplus R\theta_s$ so that its two images above
+$\sigma_\pm$ are $c_\pm-d_\pm,c_\pm+d_\pm$, where
+\begin{equation}
+ |c_\pm-d_\pm|\le\frac32,
+ \qquad
+ (d_+,d_-)=
+ \begin{cases}
+ (\sqrt s/2,\sqrt s/2),&s\text{ odd},\\[2pt]
+ ((1+r)\sqrt s/2,(r-1)\sqrt s/2),&s\text{ even}.
+ \end{cases}
+ \label{eq:conjugatebounds}
+\end{equation}
+In particular, both $d_+$ and $d_-$ are positive.
+\end{lemma}
+
+\begin{proof}
+Put $x=\sqrt s$ and let $\eta$ be the generator of
+Lemma~\ref{lem:basis}.
+When $s\equiv1\pmod4$, choose a nearest odd integer $n_*$ to $x$ and set
+\begin{equation}
+ \theta_s=\frac{n_*+\sqrt s}{2}
+ =\eta+\frac{n_*-1}{2}.
+ \label{eq:thetaone}
+\end{equation}
+The centers are $c_+=c_-=n_*/2$ and the half-separations are
+$d_+=d_-=x/2$. Since $|n_*-x|\le1$, one has
+$|c_\pm-d_\pm|\le1/2$.
+
+For $s\equiv3\pmod4$, take $a=\operatorname{rnd}(x/2)$ and define
+\begin{equation}
+ \theta_s=a+\frac{r+\sqrt s}{2}=a+\eta.
+ \label{eq:thetathree}
+\end{equation}
+Now $c_\pm=a\pm r/2$ and $d_+=d_-=x/2$, whence
+\[
+ |c_\pm-d_\pm|
+ \le\left|a-\frac x2\right|+\frac r2
+ \le\frac{1+r}{2}<\frac32.
+\]
+
+For $s\equiv2\pmod4$, choose
+\[
+ a=\operatorname{rnd}\left(\frac{\sqrt{3s}}2\right),\qquad
+ b=\operatorname{rnd}\left(\frac{\sqrt{3s}}6\right)
+\]
+and put
+\begin{equation}
+ \theta_s=a+br+\frac{(1+r)\sqrt s}{2}=a+br+\eta.
+ \label{eq:thetatwo}
+\end{equation}
+Its conjugates have centers $c_\pm=a\pm br$ and positive
+half-separations
+\[
+ d_+=\frac{1+r}{2}x,\qquad d_-=\frac{r-1}{2}x.
+\]
+For the negative embedding, the coefficient $1-r$ is negative, so
+the two relative roots are reordered to obtain $d_->0$.
+Using $r^2=3$, we can write
+\[
+ d_\pm=\frac{\sqrt{3s}}2\ \pm\ r\frac{\sqrt{3s}}6.
+\]
+The two rounding errors therefore give
+\[
+ |c_\pm-d_\pm|
+ \le\left|a-\frac{\sqrt{3s}}2\right|
+  +r\left|b-\frac{\sqrt{3s}}6\right|
+ \le\frac{1+r}{2}<\frac32.
+\]
+In all three cases $\theta_s-\eta\in R$, so translation preserves
+the complete relative integral basis.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:uniform}]
+Choose $\theta_s$ as in Lemma~\ref{lem:translate} and let
+$\alpha_s=F(1,\theta_s)$. Explicitly,
+\begin{equation}
+ \begin{split}
+ \alpha_s={}&1^2+\theta_s^2+\theta_s^2+(1+\theta_s)^2\\
+ &+\bigl((1+r)(1+\theta_s)\bigr)^2+(1-r\theta_s)^2.
+ \end{split}
+ \label{eq:uniformwitness}
+\end{equation}
+All six summands lie in $\mathcal O_s$. We verify that the bounds
+of Proposition~\ref{prop:estimate}, with $H=3/2$, satisfy $E_+E_-<1$.
+
+The inequalities $3/2<r<2$ give
+\[
+ \begin{array}{lll}
+ 0<A_+<11,&0<B_+<7,&0<C_+<14,\\
+ 0<A_-<4,&0<B_-<4,&0<C_-<7.
+ \end{array}
+\]
+Thus $\sqrt{A_+},\sqrt{C_+}<4$, whereas
+$\sqrt{A_-}<2$ and $\sqrt{C_-}<3$.
+The numerator of the first term in $E_+$ is less than
+$7+16+42=65$, and that of the second is less than $(4+6)^2=100$.
+For $E_-$ the corresponding bounds are $4+6+21=31$ and
+$(2+9/2)^2=169/4<43$. Hence
+\begin{equation}
+ E_+<\frac{65}{d_+}+\frac{100}{d_+^2},\qquad
+ E_-<\frac{31}{d_-}+\frac{43}{d_-^2}.
+ \label{eq:coarsebounds}
+\end{equation}
+
+Let $x=\sqrt s\ge100$. If $s$ is odd, substitution of
+$d_+=d_-=x/2$ gives
+\begin{align}
+ E_+E_-
+ &<\left(\frac{130}{x}+\frac{400}{x^2}\right)
+    \left(\frac{62}{x}+\frac{172}{x^2}\right)\notag\\
+ &\le\left(\frac{130}{100}+\frac{400}{10000}\right)
+    \left(\frac{62}{100}+\frac{172}{10000}\right)
+ =\frac{106731}{125000}<1.
+ \label{eq:oddendpoint}
+\end{align}
+If $s$ is even, $r>5/3$ implies $d_+>x$ and $d_->x/3$.
+Consequently,
+\begin{align}
+ E_+E_-
+ &<\left(\frac{65}{x}+\frac{100}{x^2}\right)
+    \left(\frac{93}{x}+\frac{387}{x^2}\right)\notag\\
+ &\le\left(\frac{65}{100}+\frac{100}{10000}\right)
+    \left(\frac{93}{100}+\frac{387}{10000}\right)
+ =\frac{319671}{500000}<1.
+ \label{eq:evenendpoint}
+\end{align}
+Each expression has positive coefficients in $1/x$ and $1/x^2$, so
+its value for $x\ge100$ is bounded by the displayed rational endpoint.
+Corollary~\ref{cor:recovery} now gives
+$\ell_{\mathcal O_s}(\alpha_s)=6$.
+\end{proof}

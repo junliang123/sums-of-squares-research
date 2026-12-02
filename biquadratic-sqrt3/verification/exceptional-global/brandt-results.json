@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "script_sha256": "c90846926bc05b981591b16b3d17f4aca0cbe2a7112833e3a54cd251ddee8128",
+  "known_norm_cutoff": 45201970,
+  "odd_coprime_to_3_threshold": 20000000,
+  "prime_ideal_norms_below_37_coprime_to_6": [
+    25,
+    25
+  ],
+  "shifts": [
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        0,
+        0
+      ],
+      "absolute_norm_of_x": 1
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        0,
+        1
+      ],
+      "absolute_norm_of_x": 3
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        0,
+        2
+      ],
+      "absolute_norm_of_x": 1
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        1,
+        0
+      ],
+      "absolute_norm_of_x": 3
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        1,
+        1
+      ],
+      "absolute_norm_of_x": 9
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        1,
+        2
+      ],
+      "absolute_norm_of_x": 3
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        2,
+        0
+      ],
+      "absolute_norm_of_x": 1
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        2,
+        1
+      ],
+      "absolute_norm_of_x": 3
+    },
+    {
+      "unit_at_2": false,
+      "residues_at_3": [
+        2,
+        2
+      ],
+      "absolute_norm_of_x": 1
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        0,
+        0
+      ],
+      "absolute_norm_of_x": 4
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        0,
+        1
+      ],
+      "absolute_norm_of_x": 12
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        0,
+        2
+      ],
+      "absolute_norm_of_x": 4
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        1,
+        0
+      ],
+      "absolute_norm_of_x": 12
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        1,
+        1
+      ],
+      "absolute_norm_of_x": 0
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        1,
+        2
+      ],
+      "absolute_norm_of_x": 0
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        2,
+        0
+      ],
+      "absolute_norm_of_x": 4
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        2,
+        1
+      ],
+      "absolute_norm_of_x": 0
+    },
+    {
+      "unit_at_2": true,
+      "residues_at_3": [
+        2,
+        2
+      ],
+      "absolute_norm_of_x": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source_sha256": "0f3e4ba55a3f4cd433d0cea4fce99294c37cccbe641c29c57c10981acb4a2a0f",
+  "template_source_sha256": "413e5d245049f246fa0065703fb3af7d6522ced75564b143d4cdd915685bee85",
+  "raw_box": 58320,
+  "tested": 47192,
+  "lower_minimum_strict": 529,
+  "first_success_counts_zero_based": {
+    "other_square_block": 5819,
+    "1": 24656,
+    "3": 10754,
+    "4": 4698,
+    "5": 1265
+  },
+  "remaining": 0,
+  "positive_lift_certificate_records_sha256": "e935530be0f943494ba144939af6fa31ca2c159b1145d294227cad3377786c88"
+}

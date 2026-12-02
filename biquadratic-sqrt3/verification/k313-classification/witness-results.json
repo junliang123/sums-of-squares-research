@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "script_sha256": "1d3971ff6f42476aca3bd149cc17b50bb09f97a9785efb85372590ef69f809b2",
+  "witnesses": [
+    {
+      "field": [
+        3,
+        10
+      ],
+      "trace": 120,
+      "half_numerators": [
+        60,
+        28,
+        2,
+        2
+      ],
+      "five_roots_half_numerators": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "ordered_four": 0,
+      "ordered_five": 3840
+    },
+    {
+      "field": [
+        3,
+        14
+      ],
+      "trace": 152,
+      "half_numerators": [
+        76,
+        36,
+        2,
+        2
+      ],
+      "five_roots_half_numerators": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "ordered_four": 0,
+      "ordered_five": 3840
+    },
+    {
+      "field": [
+        6,
+        14
+      ],
+      "trace": 60,
+      "half_numerators": [
+        30,
+        4,
+        0,
+        2
+      ],
+      "five_roots_half_numerators": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "ordered_four": 0,
+      "ordered_five": 640
+    }
+  ]
+}

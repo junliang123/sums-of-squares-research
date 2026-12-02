@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "script_sha256": "acd8800b01aadfa480413ff07763e8738d91563c8348c6357c383a9e16afd443",
+  "cpp_sha256": "f0a29b4d54e219de4e06a44d22f91ee85e3b393714ae654c896b25e726ef4ac7",
+  "local_sha256": "2726e7f37c3a79e089f2d1c0fe0622e2cad2c570d1a7b1b8075fb1ae7648e906",
+  "limit": 500000000,
+  "heights_including_empty": 1656,
+  "nonempty_heights": 1503,
+  "candidates": 11252020,
+  "height_census_sha256_lf": "6fca5aee7dd4390fa60ca41cbfff00d334b100de655e31b69fb5f90b24beb2cf"
+}

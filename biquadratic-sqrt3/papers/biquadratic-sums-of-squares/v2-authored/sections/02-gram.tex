@@ -1,0 +1,132 @@
+\section{A binary form requiring six squares}\label{sec:gram}
+
+Put
+\[
+ A=7+2r,\qquad B=5+r,\qquad C=10+2r=2B,
+\]
+and consider
+\begin{equation}\label{eq:fixedform}
+ F(X,Y)=AX^2+2BXY+CY^2.
+\end{equation}
+The candidate in \cite[Proposition~3.10]{Dombek2026} gives the identity
+\begin{equation}\label{eq:sixsquares}
+\begin{aligned}
+ F(X,Y)={}&X^2+Y^2+Y^2+(X+Y)^2\\
+ &+\bigl((1+r)(X+Y)\bigr)^2+(X-rY)^2.
+\end{aligned}
+\end{equation}
+We use this construction as a fixed binary form. The following obstruction
+will allow us to control its specializations.
+
+\begin{lemma}\label{lem:gram}
+There are no elements $a_i,b_i\in R$, $1\le i\le5$, satisfying
+\begin{equation}\label{eq:gramtarget}
+ \sum_{i=1}^5a_i^2=A,\qquad
+ \sum_{i=1}^5a_ib_i=B,\qquad
+ \sum_{i=1}^5b_i^2=C.
+\end{equation}
+Consequently, $F$ is a sum of six squares of linear forms over $R$, but
+not a sum of at most five such squares.
+\end{lemma}
+
+\begin{proof}
+Suppose that \eqref{eq:gramtarget} holds, and write
+$a_i=p_i+q_i r$ with $p_i,q_i\in\mathbb Z$. Comparing coefficients gives
+\begin{equation}\label{eq:acoords}
+ \sum p_i^2+3\sum q_i^2=7,\qquad \sum p_iq_i=1.
+\end{equation}
+All sums in this proof run from $1$ to $5$ unless indicated otherwise.
+The equations are preserved by permuting the pairs $(a_i,b_i)$ and by
+replacing any pair with $(-a_i,-b_i)$.
+
+The integer $\sum q_i^2$ is either $1$ or $2$. If it is $1$, the unique
+nonzero $q_i$ is $\pm1$, and the corresponding $p_i$ has the same value.
+The remaining $p_i$ have square sum $3$, so they consist of three entries
+$\pm1$ and one zero. If $\sum q_i^2=2$, there are two entries
+$q_i=\pm1$, whereas $\sum p_i^2=1$. The nonzero $p_i$ must coincide
+in position and sign with one of those entries. The permitted operations
+therefore reduce $a=(a_i)$ to one of exactly two forms:
+\begin{equation}\label{eq:aforms}
+ (1+r,1,1,1,0)\qquad\text{or}\qquad(1+r,r,0,0,0).
+\end{equation}
+
+Write $b_i=u_i+v_i r$. The last equation of \eqref{eq:gramtarget} becomes
+\begin{equation}\label{eq:bcoords}
+ \sum u_i^2+3\sum v_i^2=10,\qquad \sum u_iv_i=1.
+\end{equation}
+Thus, with $m=\sum v_i^2$, we have
+\[
+ m\in\{1,2,3\},\qquad v_i\in\{-1,0,1\},\qquad
+ \sum u_i^2=10-3m.
+\]
+
+Consider $a=(1+r,1,1,1,0)$. The middle equation of
+\eqref{eq:gramtarget} reads
+\begin{equation}\label{eq:firstcross}
+\begin{aligned}
+ u_1+u_2+u_3+u_4+3v_1&=5,\\
+ u_1+v_1+v_2+v_3+v_4&=1.
+\end{aligned}
+\end{equation}
+For $m=3$, the vector $u$ has a single nonzero entry, equal to $\pm1$.
+The left side of the first equation is then at most $1+3=4$.
+
+For $m=2$, we have $\sum u_i^2=4$. A single entry $\pm2$ would make
+$\sum u_iv_i$ even. Hence $u$ has four entries $\pm1$ and one zero.
+Since $|u_1+u_2+u_3+u_4|\le4$, the first equation of
+\eqref{eq:firstcross} forces
+\[
+ v_1=1,\qquad u_1+u_2+u_3+u_4=2.
+\]
+If $u_5\ne0$, the latter sum would contain exactly three entries $\pm1$
+and would be odd. Therefore $u_5=0$, and the first four entries are all
+$\pm1$. There is exactly one further nonzero entry of $v$. If it is
+$v_5$, the second equation of \eqref{eq:firstcross} gives $u_1=0$.
+If it occurs among positions $2,3,4$, then $\sum u_iv_i$ is a sum of
+two entries $\pm1$, and cannot equal $1$.
+
+For $m=1$, we have $\sum u_i^2=7$. If $v_1\ne0$, then
+\eqref{eq:bcoords} gives $u_1=v_1=\pm1$; the left side of the second
+equation of \eqref{eq:firstcross} is $\pm2$. We must therefore have
+$v_1=0$ and $u_1+u_2+u_3+u_4=5$. By Cauchy's inequality,
+\[
+ 7\ge\sum_{i=1}^4u_i^2\ge\frac{25}{4}.
+\]
+The middle term is an integer, so it equals $7$ and $u_5=0$. Moreover,
+\[
+ \sum_{i=1}^4(u_i-1)^2=7-2\cdot5+4=1,
+ \qquad \sum_{i=1}^4(u_i-1)=1.
+\]
+It follows that $(u_1,u_2,u_3,u_4)$ is a permutation of $(2,1,1,1)$.
+The equation $\sum u_iv_i=1$ now forces the unique nonzero $v_i$ to be
+$1$ at a position where $u_i=1$. That position is neither $1$, since
+$v_1=0$, nor $5$, since $u_5=0$. The second equation of
+\eqref{eq:firstcross} consequently has left side $u_1+1\ge2$.
+This excludes the first form in \eqref{eq:aforms}.
+
+For $a=(1+r,r,0,0,0)$, the cross equation instead gives
+\begin{equation}\label{eq:secondcross}
+ u_1+3(v_1+v_2)=5,\qquad u_1+v_1+u_2=1.
+\end{equation}
+Set $h=v_1+v_2$. Then $-2\le h\le2$ and $u_1=5-3h$.
+The bound $u_1^2\le10$ leaves only $h=1,2$. Using the second equation
+of \eqref{eq:secondcross}, the possibilities are precisely
+\[
+\begin{array}{c|c|c}
+ (v_1,v_2)&(u_1,u_2)&u_1^2+u_2^2+3v_1^2+3v_2^2\\\hline
+ (1,0)&(2,-2)&11\\
+ (0,1)&(2,-1)&8\\
+ (1,1)&(-1,1)&8
+\end{array}
+\]
+The first row exceeds the total $10$ in \eqref{eq:bcoords}.
+In either remaining row,
+\[
+ \sum_{i=3}^5(u_i^2+3v_i^2)=2,
+\]
+so $v_3=v_4=v_5=0$. The dot product $\sum u_iv_i$ is then $-1$ in
+the second row and $0$ in the third, contradicting \eqref{eq:bcoords}.
+Both forms in \eqref{eq:aforms} have been excluded. A representation
+with fewer than five squares can be padded with zeros, and
+\eqref{eq:sixsquares} supplies six squares.
+\end{proof}

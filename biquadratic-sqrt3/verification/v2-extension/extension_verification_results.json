@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "arithmetic": "integers and fractions.Fraction only; sqrt bounds use math.isqrt",
+  "python_version": "3.14.0",
+  "python_executable": "python",
+  "script_sha256": "b38050ad00cfdc1165aeb22abf1f6d930cf8f3a90fa716e35885f9d535064c4e",
+  "script_provenance": "Independently written; original extension script and review ZIP absent from Downloads top-level exact-name search. Old workspace Gram audit was read, not imported.",
+  "gram": {
+    "a_candidates": 400,
+    "b_candidates": 1840,
+    "all_ordered_pairs": 736000,
+    "real_cross_matches": 9600,
+    "full_cross_matches": 0
+  },
+  "parameter_range": {
+    "lower_inclusive": 2,
+    "upper_inclusive": 20000,
+    "conditions": "squarefree and 3 does not divide s"
+  },
+  "counts_by_s_mod_4": {
+    "1": 3028,
+    "2": 3043,
+    "3": 3048
+  },
+  "total_parameters": 9119,
+  "rounding_checks": 9119,
+  "basis_transform_checks": 9119,
+  "relative_polynomial_checks": 9119,
+  "six_square_identity_checks": 9119,
+  "basis_transform_determinants": [
+    {
+      "s_mod_4": 1,
+      "determinant": 1,
+      "count": 3028
+    },
+    {
+      "s_mod_4": 2,
+      "determinant": -1,
+      "count": 3043
+    },
+    {
+      "s_mod_4": 3,
+      "determinant": 1,
+      "count": 3048
+    }
+  ],
+  "largest_certified_rounding_error_bound_by_class": {
+    "1": {
+      "s": 19601,
+      "rational_upper_bound": "16717299/33554432"
+    },
+    "2": {
+      "s": 19682,
+      "rational_upper_bound": "11418223/8388608"
+    },
+    "3": {
+      "s": 19883,
+      "rational_upper_bound": "45717223/33554432"
+    }
+  },
+  "endpoint_bounds_at_s_10000": {
+    "odd": "106731/125000",
+    "even": "319671/500000"
+  },
+  "limitations": [
+    "The manuscript original test sample of 179 fields and absent scripts are not reproduced as historical executions.",
+    "Basis checks verify unimodular changes against the three specified standard integral bases and agreement with the quadratic-subfield discriminant product; the program does not independently prove the number-theoretic maximal-order theorem.",
+    "No field-by-field search excluding five scalar squares at small parameters is performed.",
+    "No formal verification of the infinite-family proof or originality determination is performed."
+  ]
+}

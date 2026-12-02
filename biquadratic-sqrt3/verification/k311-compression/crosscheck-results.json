@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "script_sha256": "2f29d281fd150438114f12774b2bed24adb48a9aad7b390dc70eeed542849d24",
+  "enumerate_cpp_sha256": "b8546880e973185db90f2f93e89dd9058767f9764883d6d214a716e6f040ede2",
+  "unit_table_sha256": "f648d3d7e00eb1ac4ac0cbafdbd15183136250f05def3e6a6eb03b471891d57c",
+  "norm_limit": 100000000,
+  "square_mod_2_residues_in_half_numerators_mod_4": 16,
+  "candidate_counts_by_a": {
+    "501": 9076,
+    "537": 8005,
+    "680": 4190,
+    "900": 806,
+    "1100": 27,
+    "1300": 1,
+    "1385": 0
+  },
+  "slice_tuples_sha256": "3c675e7ffc9bc1e8a14440e2951db4c8222c1f42d3c0911f8d3836b0d0c0db6a",
+  "lower_bound_check": {
+    "half_numerators": [
+      34,
+      10,
+      2,
+      2
+    ],
+    "ordered_four": 0,
+    "ordered_five": 3840
+  }
+}

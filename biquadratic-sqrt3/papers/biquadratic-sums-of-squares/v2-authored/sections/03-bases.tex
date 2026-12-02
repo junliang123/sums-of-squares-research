@@ -1,0 +1,75 @@
+\section{Relative integral bases}\label{sec:bases}
+
+To apply Lemma~\ref{lem:gram} to a specialization in $\mathcal O_s$,
+we need to express every algebraic integer in the same relative basis.
+For the family $K_s/L$, the standard biquadratic integral bases give
+an explicit choice in each residue class.
+
+\begin{lemma}\label{lem:basis}
+Let $s>1$ be square-free with $3\nmid s$, and put
+\begin{equation}\label{eq:eta}
+ \eta=
+ \begin{cases}
+  (1+\sqrt s)/2,&s\equiv1\pmod4,\\[3pt]
+  (r+\sqrt s)/2,&s\equiv3\pmod4,\\[3pt]
+  (1+r)\sqrt s/2,&s\equiv2\pmod4.
+ \end{cases}
+\end{equation}
+Then $\mathcal O_s=R\oplus R\eta$.
+\end{lemma}
+
+\begin{proof}
+The standard formulas for biquadratic integral bases
+\cite[Section~2.1]{KRS2022} give the following $\mathbb Z$-bases of
+the full ring $\mathcal O_s$:
+\[
+\begin{array}{c|llll}
+ s\bmod4&\multicolumn{4}{c}{\text{integral basis}}\\\hline
+ 1&1&r&(1+\sqrt s)/2&(r+\sqrt{3s})/2\\[3pt]
+ 3&1&r&(r+\sqrt s)/2&(1+\sqrt{3s})/2\\[3pt]
+ 2&1&r&\sqrt s&(\sqrt s+\sqrt{3s})/2
+\end{array}
+\]
+In the first row, the last two elements are $\eta,r\eta$.
+In the second row, if $w=(1+\sqrt{3s})/2$, then
+\[
+ r\eta=\frac{3+\sqrt{3s}}2=1+w.
+\]
+Replacing $w$ with $w+1$ is an invertible integral change of basis,
+so this row also gives $(1,r,\eta,r\eta)$.
+
+For the third row, $\eta$ is the last basis element and
+$r\eta-\eta=\sqrt s$. The coordinate matrix taking the last two
+elements $(\sqrt s,\eta)$ to $(\eta,r\eta)$ is
+\[
+ \begin{pmatrix}0&1\\1&1\end{pmatrix},
+ \qquad \det\begin{pmatrix}0&1\\1&1\end{pmatrix}=-1.
+\]
+Thus $(1,r,\eta,r\eta)$ is a $\mathbb Z$-basis in all three cases.
+It follows both that $1,\eta$ generate $\mathcal O_s$ over $R$ and
+that they are $R$-linearly independent.
+\end{proof}
+
+The relative quadratic relations are
+\begin{equation}\label{eq:eta-poly}
+ \eta^2=\tau\eta+\kappa,\qquad
+ (\tau,\kappa)=
+ \begin{cases}
+  (1,(s-1)/4),&s\equiv1\pmod4,\\[3pt]
+  (r,(s-3)/4),&s\equiv3\pmod4,\\[3pt]
+  (0,s+(s/2)r),&s\equiv2\pmod4.
+ \end{cases}
+\end{equation}
+Each pair belongs to $R^2$. Translation by any $u\in R$ preserves
+the relative basis: for $\theta=\eta+u$ we have
+\begin{equation}\label{eq:shift-poly}
+\begin{gathered}
+ \mathcal O_s=R\oplus R\theta,\qquad \theta^2=T\theta+k,\\
+ T=\tau+2u,\qquad k=\kappa-\tau u-u^2\in R.
+\end{gathered}
+\end{equation}
+These identities follow by substituting $\eta=\theta-u$ in
+\eqref{eq:eta-poly}. No positivity assumption on $k$ is needed here.
+The argument for the improved threshold in the class $s\equiv1\pmod4$
+will use a particular translation for which $k$ is a positive rational
+integer.

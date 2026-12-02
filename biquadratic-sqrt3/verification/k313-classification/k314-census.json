@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "script_sha256": "7e368a9f3476cbd615a95f472c09eb83e0f8bbc027e225d2a12ec36554052a4e",
+  "cpp_sha256": "3d2387318c454be008d8360d751239bdb586c61206ddeee124e82648fa367192",
+  "field": [
+    3,
+    14
+  ],
+  "norm_limit": 5000000000,
+  "max_a": 3122,
+  "candidates": 101812750,
+  "nonempty_heights": 1287,
+  "height_census_sha256_lf": "a96382e28616e77d567c2b50c558b320f990631f9be8d4df53748f948260c244"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "one complete slice with S<90",
+  "complete_for_supplied_slice": true,
+  "slice": [
+    35,
+    7,
+    3,
+    -1
+  ],
+  "counts": {
+    "at_most_six": 3071
+  },
+  "sha256": "2bf428ad3de6cada6c2e7a09e4edb1ea4f0988a5ebaf602226af07ab7842e97b",
+  "decision_sha256": "6a627365c30d220d216ccf1fead0723d2acca882a41f7033817ae82779677589",
+  "window_sha256": "d422728b940ca76caacc8c424b79ce3d5f8838720f30072be6557fbe08b6dea7",
+  "script_sha256": "2a59aef8e373f31facf68f70bb0fe841d6f2bd0587b5a3838c077284605ce982"
+}

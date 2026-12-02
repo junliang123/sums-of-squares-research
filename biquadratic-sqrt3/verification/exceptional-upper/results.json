@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "script_sha256": "6032741ee807e13509fa404bea42b799b4dbb2a72035dd178fcebc138cdece84",
+  "discriminants": {
+    "3,7": 7056,
+    "3,10": 57600,
+    "3,11": 17424,
+    "3,13": 24336,
+    "3,14": 112896,
+    "6,14": 28224
+  },
+  "rank_five_bound_parameters": [
+    40,
+    800,
+    44
+  ],
+  "K_3_10_corner_coefficients_of_sqrt10": [
+    8,
+    8,
+    44,
+    44,
+    44,
+    44,
+    8,
+    8
+  ],
+  "K_3_10_norm_cutoff_from_published_trace_1000": 2668,
+  "trace_fourth_power_division_remainder": 7987200
+}

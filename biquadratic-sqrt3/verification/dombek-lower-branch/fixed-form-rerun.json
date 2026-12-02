@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "scope": "Exact exhaustive five-slot Gram problem over Z[sqrt(3)] only",
+  "run_utc": "2026-12-02T03:51:03.713997+00:00",
+  "script_sha256": "63dc64aef78bd099529dbbcd3557a740da70f52a17fb4cc9618ebedd6c12034c",
+  "manuscript_path": "research/v3-synthesis/proof.md",
+  "manuscript_sha256": "5177f481621596b21f5edbba6b4fdc0827fc0f786107290cdd59646a4f50b597",
+  "coordinate_bounds": {
+    "p_or_u": [
+      -3,
+      3
+    ],
+    "q_or_v": [
+      -1,
+      1
+    ]
+  },
+  "a_candidate_count": 400,
+  "a_signed_permutation_classes": [
+    {
+      "representative": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "count": 80
+    },
+    {
+      "representative": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "count": 320
+    }
+  ],
+  "b_candidate_count": 1840,
+  "b_v_energy_counts": {
+    "1": 960,
+    "2": 640,
+    "3": 240
+  },
+  "ordered_pair_count": 736000,
+  "gram_match_count": 0,
+  "gram_matches": [],
+  "normal_form_checks": [
+    {
+      "a": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "constant_hits_by_m": {
+        "1": 21,
+        "2": 6
+      },
+      "full_hits_by_m": {}
+    },
+    {
+      "a": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "constant_hits_by_m": {
+        "1": 12
+      },
+      "full_hits_by_m": {}
+    }
+  ],
+  "six_square_identity_gram": [
+    [
+      7,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      10,
+      2
+    ]
+  ],
+  "six_square_identity_verified": true,
+  "elapsed_seconds": 0.935262,
+  "not_checked": [
+    "scalar five-square representations in any K_s",
+    "Sections 3-8 mathematical arguments",
+    "external literature attribution or novelty",
+    "Lean formalization"
+  ]
+}

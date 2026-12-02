@@ -1,0 +1,442 @@
+{
+  "status": "PASS",
+  "source_sha256": "42d2495172b58d5456a3713ee26b00034ccbc147e88903967d10a77d40df74e8",
+  "fields": [
+    {
+      "s": 10,
+      "input_sha256": "92cb11d1b3bdccdffd77a297ed08eabc69df74c9e340e05dd500a47b0a4dd2c3",
+      "prime_norm_cutoff": 1000,
+      "ideal_norm_limit": 8000,
+      "prime_norm_types": 47,
+      "prime_ideals": 169,
+      "complete_valuation_shapes": 373,
+      "checked_nontrivial_single_power_recurrences": 61,
+      "direct_checks": [
+        {
+          "ideal_shape": [
+            [
+              3,
+              1
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 3,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              3,
+              2
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ],
+            [
+              2,
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 3,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              13,
+              1
+            ]
+          ],
+          "rational_denominator": 13,
+          "generator_factors": [
+            [
+              0,
+              2,
+              -1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 5,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              25,
+              1
+            ]
+          ],
+          "rational_denominator": 5,
+          "generator_factors": [
+            [
+              0,
+              0,
+              1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 9,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              25,
+              2
+            ]
+          ],
+          "rational_denominator": 5,
+          "generator_factors": [
+            [
+              0,
+              0,
+              1,
+              -1
+            ],
+            [
+              0,
+              0,
+              1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 205,
+          "ordered_four_squares": 4824,
+          "A": 603
+        },
+        {
+          "ideal_shape": [
+            [
+              49,
+              1
+            ]
+          ],
+          "rational_denominator": 7,
+          "generator_factors": [
+            [
+              0,
+              2,
+              -2,
+              0
+            ]
+          ],
+          "tested_signed_squares": 17,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              121,
+              1
+            ]
+          ],
+          "rational_denominator": 11,
+          "generator_factors": [
+            [
+              2,
+              -4,
+              0,
+              0
+            ]
+          ],
+          "tested_signed_squares": 39,
+          "ordered_four_squares": 488,
+          "A": 61
+        },
+        {
+          "ideal_shape": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ],
+            [
+              2,
+              0,
+              1,
+              1
+            ]
+          ],
+          "tested_signed_squares": 5,
+          "ordered_four_squares": 40,
+          "A": 5
+        },
+        {
+          "ideal_shape": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ],
+            [
+              2,
+              0,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              1
+            ]
+          ],
+          "tested_signed_squares": 5,
+          "ordered_four_squares": 40,
+          "A": 5
+        },
+        {
+          "ideal_shape": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ],
+            [
+              2,
+              0,
+              -1,
+              -1
+            ],
+            [
+              2,
+              0,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              1,
+              1
+            ]
+          ],
+          "tested_signed_squares": 17,
+          "ordered_four_squares": 520,
+          "A": 65
+        }
+      ]
+    },
+    {
+      "s": 14,
+      "input_sha256": "39aa6cc21c2fbfc1a368a3e8ebbcec30f4d66deeac87f36d2ec69d121199ff7a",
+      "prime_norm_cutoff": 2000,
+      "ideal_norm_limit": 24000,
+      "prime_norm_types": 80,
+      "prime_ideals": 296,
+      "complete_valuation_shapes": 564,
+      "checked_nontrivial_single_power_recurrences": 94,
+      "direct_checks": [
+        {
+          "ideal_shape": [
+            [
+              9,
+              1
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "tested_signed_squares": 5,
+          "ordered_four_squares": 40,
+          "A": 5
+        },
+        {
+          "ideal_shape": [
+            [
+              9,
+              2
+            ]
+          ],
+          "rational_denominator": 3,
+          "generator_factors": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ]
+          ],
+          "tested_signed_squares": 17,
+          "ordered_four_squares": 520,
+          "A": 65
+        },
+        {
+          "ideal_shape": [
+            [
+              11,
+              1
+            ]
+          ],
+          "rational_denominator": 11,
+          "generator_factors": [
+            [
+              2,
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 3,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              13,
+              1
+            ]
+          ],
+          "rational_denominator": 13,
+          "generator_factors": [
+            [
+              0,
+              2,
+              -1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 3,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              25,
+              1
+            ]
+          ],
+          "rational_denominator": 5,
+          "generator_factors": [
+            [
+              2,
+              -2,
+              -1,
+              1
+            ]
+          ],
+          "tested_signed_squares": 11,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              49,
+              1
+            ]
+          ],
+          "rational_denominator": 7,
+          "generator_factors": [
+            [
+              0,
+              0,
+              1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 15,
+          "ordered_four_squares": 8,
+          "A": 1
+        },
+        {
+          "ideal_shape": [
+            [
+              49,
+              2
+            ]
+          ],
+          "rational_denominator": 7,
+          "generator_factors": [
+            [
+              0,
+              0,
+              1,
+              -1
+            ],
+            [
+              0,
+              0,
+              1,
+              -1
+            ]
+          ],
+          "tested_signed_squares": 547,
+          "ordered_four_squares": 19608,
+          "A": 2451
+        }
+      ]
+    }
+  ]
+}

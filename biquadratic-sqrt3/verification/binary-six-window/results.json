@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "minimum_norm_precondition_exclusive": 500,
+  "S_threshold_inclusive": 356,
+  "Q_upper_exclusive": 1424,
+  "minimum_norm_upper_exclusive": 2027776,
+  "determinant_over_minimum_upper_exclusive": 126736,
+  "determinant_norm_absolute_upper_exclusive": 256992219136,
+  "positive_rectangles": 17246,
+  "smallest_certified_slack": "240767/17458",
+  "analytic_range_from": 4294967296,
+  "inclusion_exclusion_factor_fourth": "33799462929499267/8358844170240",
+  "source_sha256": "894566fc33c827da28d6aa851be01e8c840f6f12ab9b68486fb0addc36904588",
+  "dyadic_output_sha256": "562a324da5a924c83908667cb7620d78d1278c51c6c6e75abeaad4af7495a02c"
+}

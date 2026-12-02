@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\emergencystretch=1em
+\allowdisplaybreaks[1]
+
+\title[Six squares in biquadratic integer rings]{Six squares in biquadratic integer rings\ containing $\sqrt{3}$}
+\author{Junliang Li}
+\address{Beijing University of Technology, Beijing, China}
+\thanks{Junliang Li and Chengwei Cui contributed equally to this work and share first authorship.}
+\author{Chengwei Cui}
+\address{Capital Normal University, Beijing, China}
+\hypersetup{pdftitle={Six squares in biquadratic integer rings containing sqrt(3)},pdfauthor={Junliang Li and Chengwei Cui}}
+\date{September 9, 2026}
+\keywords{Sums of squares, Pythagoras number, biquadratic field, ring of integers, quadratic form}
+
+\begin{document}
+\begin{abstract}
+Let $s>1$ be square-free with $3\nmid s$, and put
+$K_s=\mathbb Q(\sqrt3,\sqrt s)$. For every $s\ge10000$, we construct
+an algebraic integer of sum-of-squares length six in the ring of
+integers of $K_s$.
+The construction starts from a binary quadratic form over
+$\mathbb Z[\sqrt3]$ associated with a six-square candidate of Dombek.
+After translating a relative integral basis generator, a comparison of
+the two relative real embeddings bounds the discrepancy between the
+Gram matrix of any square representation and that of the fixed form.
+An integral norm argument forces this discrepancy to vanish.
+For $s\equiv1\pmod4$, a separate parity argument yields the stronger
+sufficient bound $s>1089$.
+Together with Dombek's results, this proves that all but finitely many
+totally real biquadratic fields containing neither $\sqrt2$ nor
+$\sqrt5$ have integer rings of Pythagoras number at least six,
+as asserted in Conjecture~1.6(1) of Kr\'asensk\'y, Ra\v ska and Sgallov\'a.
+\end{abstract}
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-gram}
+\input{sections/03-bases}
+\input{sections/04-specialization}
+\input{sections/05-uniform}
+\input{sections/06-modone}
+\input{sections/07-consequences}
+
+\section*{Use of generative AI}
+OpenAI's Codex was used in developing and reviewing parts of the
+mathematical arguments, generating supplementary finite-check scripts,
+drafting the English exposition, and preparing the LaTeX source.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

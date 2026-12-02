@@ -1,0 +1,73 @@
+\section{The finite-exception conjecture}
+\label{sec:consequences}
+
+The published computations in the residue class $s\equiv1\pmod4$
+overlap with both ranges proved above. Together, these computations and the bounds above give the lower bound
+for every admissible parameter $s\ge17$ in this congruence class.
+
+\begin{corollary}\label{cor:modone}
+Let $s\ge17$ be square-free, with $s\equiv1\pmod4$ and $3\nmid s$.
+Then $P(\mathcal O_s)\ge6$.
+\end{corollary}
+
+\begin{proof}
+Dombek \cite[Proposition~3.10]{Dombek2026} proves the assertion for
+$17\le s<15000$. Theorem~\ref{thm:modone} covers all $s>1089$,
+so the two intervals cover every parameter in the statement.
+One could instead use Theorem~\ref{thm:uniform} for $s\ge10000$.
+\end{proof}
+
+This is a statement about the Pythagoras number, not about a single
+witness used throughout the range. In particular, the published
+argument uses a different witness at $s=29$. The nearest-odd-integer
+choice in \eqref{eq:thetaone} also need not coincide with the downward
+choice in Theorem~\ref{thm:modone}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:global}]
+Let $K$ be a totally real biquadratic field containing neither
+$\sqrt2$ nor $\sqrt5$. If $\sqrt3\notin K$, Dombek's
+Theorem~2.1 \cite{Dombek2026} gives $P(\mathcal O_K)\ge6$,
+with at most the exception $\mathbb Q(\sqrt6,\sqrt{14})$.
+
+Suppose that $\sqrt3\in K$. Choose a distinct quadratic subfield
+$\mathbb Q(\sqrt d)$, where $d>1$ is positive and square-free and
+$d\ne3$. Put $s=d$ if $3\nmid d$, and $s=d/3$ otherwise.
+Then $s>1$ is square-free, $3\nmid s$, and
+$K=\mathbb Q(\sqrt3,\sqrt s)=K_s$.
+Its three quadratic subfields have square-free parameters
+$3,s,3s$; see \cite[Section~2.1]{KRS2022}. The normalized parameter
+$s$ is therefore unique. Within this family, the exclusion of
+$\sqrt2$ and $\sqrt5$ is equivalent to $s\notin\{2,5\}$.
+
+Theorem~\ref{thm:uniform} gives the required lower bound whenever
+$s\ge10000$. Corollary~\ref{cor:modone} also covers the admissible
+parameters $s\equiv1\pmod4$ with $s\ge17$. To make the remaining
+set explicit, define
+\begin{equation}
+ \begin{split}
+ \mathcal S=\{s\in\mathbb Z:\;&2\le s<10000,\ s\text{ square-free},\ 3\nmid s,
+     \ s\notin\{2,5\},\\
+     &s\not\equiv1\pmod4\ \text{or}\ s<17\},
+ \end{split}
+ \label{eq:exceptionparameters}
+\end{equation}
+and let
+\begin{equation}
+ \mathcal E=\{\mathbb Q(\sqrt6,\sqrt{14})\}
+       \cup\{K_s:s\in\mathcal S\}.
+ \label{eq:exceptionfields}
+\end{equation}
+Every field satisfying the hypotheses and lying outside
+$\mathcal E$ has integer ring of Pythagoras number at least six.
+The set $\mathcal S$ is finite, hence so is the set of isomorphism
+classes represented by $\mathcal E$.
+\end{proof}
+
+The set \eqref{eq:exceptionfields} contains all possible exceptions;
+it is not claimed to be their exact list. Determining the actual
+exceptions requires further information about the small fields.
+Likewise, a length-six element gives no upper bound for the lengths
+of other sums of squares in the same ring. Thus the uniform equality
+$P(\mathcal O_s)=6$ and the precise exceptional-field classification
+remain separate questions. The thresholds in this paper were chosen
+to make the norm estimates explicit and uniform.

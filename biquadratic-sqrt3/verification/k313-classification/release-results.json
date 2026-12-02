@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "script_sha256": "65dd0bf2b6643b6547c1643e99f027c9832e290089dea1e45f3276a753819d79",
+  "files_sha256": {
+    "verification/k310-compression/check.py": "c92fb6a643c50f07b5ce85a1843d6e8fbc6cb6ae5911618f04526b4528bd8eac",
+    "verification/k310-compression/cover.cpp": "baa02ec4a8ecc43d1728120631e6e1dcf2acf864f1b852bb536a4da6542f73ed",
+    "verification/k310-compression/field.hpp": "b5816585dd111291d09805278dafe3589c7b561691defccd20f85bb29352c2bf",
+    "verification/k310-compression/five-roots.txt": "984454cb48a0f4668dba6319654f765864b420fd8d52dc8dc219d5b9d79c84cb",
+    "verification/k310-compression/residual.cpp": "86ab1c00d1b44970557aea9d3b917d1bce96114f195c9bfdb86bf73ffb00611a",
+    "verification/k310-compression/results.json": "e21193253529498f9d1b81f7644641d56ded2e01c3b70f9c16af45ac5efc60e1",
+    "verification/k310-spectrum/check.py": "0ed95036e9476dd47b5c8dd7f762c82082a9e99b2bc83b933dd0f0ad120423f2",
+    "verification/k310-spectrum/results.json": "92cb11d1b3bdccdffd77a297ed08eabc69df74c9e340e05dd500a47b0a4dd2c3",
+    "verification/k313-binary/check.py": "8243f32b1bfc37a93f9c1a51fb743a81001733a75719825a3d820b52b740b3f0",
+    "verification/k313-binary/crosscheck-results.json": "664a5f1062d975f3abb9621f692fc1b2255efc57c5d129691e69187a5ede1ef1",
+    "verification/k313-binary/crosscheck.py": "245654671a4870fb3d41e43ea9927e724d9adce55f58b41140316fa6ecdbd9b2",
+    "verification/k313-binary/results.json": "ac427ed2748cc2afcf0b525a411cdc6e3d5e0a33272a1a46ccb58924d3b506de",
+    "verification/k313-classification/census-results.json": "0acc4d55abbc0e798a6fbb56406ede20bc9cc2dafdc0437d2374ade1695c321b",
+    "verification/k313-classification/census.cpp": "f0a29b4d54e219de4e06a44d22f91ee85e3b393714ae654c896b25e726ef4ac7",
+    "verification/k313-classification/census.py": "acd8800b01aadfa480413ff07763e8738d91563c8348c6357c383a9e16afd443",
+    "verification/k313-classification/fractional-results.json": "26b80c73e622aace6b9e2d26dda15749e722f9b8bce5b96d0aa5bb3b426a9820",
+    "verification/k313-classification/fractional_crosscheck.py": "42d2495172b58d5456a3713ee26b00034ccbc147e88903967d10a77d40df74e8",
+    "verification/k313-classification/k310-census.json": "e389ba5ac8930a173d6db9138e3fe57a9a50b11222b0a6ee3953c0ca19634f02",
+    "verification/k313-classification/k314-census.json": "46c2bfb856ade408f9dc3358a0f0ae45ed36886be3fd9fb8641e4eedb93d1ffc",
+    "verification/k313-classification/k614-census.json": "228886d747272775434d0a22dd383eec3998f55d91a8c08945590e0e344dccf1",
+    "verification/k313-classification/local-results.json": "ade9f07c73757e1d8c1b83047507245fe23c8637cbc6541e82c862ebd7c55b9b",
+    "verification/k313-classification/local.py": "2726e7f37c3a79e089f2d1c0fe0622e2cad2c570d1a7b1b8075fb1ae7648e906",
+    "verification/k313-classification/other-census.cpp": "3d2387318c454be008d8360d751239bdb586c61206ddeee124e82648fa367192",
+    "verification/k313-classification/other_census.py": "7e368a9f3476cbd615a95f472c09eb83e0f8bbc027e225d2a12ec36554052a4e",
+    "verification/k313-classification/witness-results.json": "221d92b6ffb654f3e689a25a1c469085fd8798a86bb53e9cd733038e14f954bc",
+    "verification/k313-classification/witnesses.py": "1d3971ff6f42476aca3bd149cc17b50bb09f97a9785efb85372590ef69f809b2",
+    "verification/k313-compression/check.py": "b0c6c902cc510174b328aff9693d9b2cc6820cce02909a1fe51634cbc67e1289",
+    "verification/k313-compression/cover.cpp": "8c293919f9754b9a39b46498c3c41b6ec50ead2c3af410a0006c481740b42428",
+    "verification/k313-compression/five-roots.txt": "8e3a006718972a86380f7f426ed0926c9472f067c1d6c928796408fcc01878e2",
+    "verification/k313-compression/residual.cpp": "815fc26ca2f338ad6ac20eab97dd84692ea8a34f160d1f7f8ea4d32522604ce0",
+    "verification/k313-compression/results.json": "d034aa1873a53d2f6d08e570d6f589dfa3021d9c808da4fb4bf7e110617d7458",
+    "verification/k313-spectrum/blocks.json": "7f57b4c1f01b47edf6b6483c6ce27688c30e4e476300b1e3a961d0c72c88b92a",
+    "verification/k313-spectrum/blocks.py": "b7facb0e8f970ea59f3b84a9eacc3fc80a9ad5df68cde6264186d976134b33e5",
+    "verification/k313-spectrum/count.cpp": "0cafc4fe3a72fdcc14c80520820f0fa4425b292378642178066bfaad65271b8f",
+    "verification/k313-spectrum/moments.json": "f93afe6f5ebc52457c1a87930bfc3c90e9169fccea67e91f64d0443361c06a8c",
+    "verification/k313-spectrum/moments.py": "b377b2b401690a5cf072653cd962369eccabf3216e1659b6dd2bad037da07bfd",
+    "verification/k313-spectrum/tail.json": "a295d3a21810435715c1df387a9fad93fffee9dc1c966ced8e5ea24f8f4edab8",
+    "verification/k313-spectrum/tail.py": "d786dcb92c5d1df65e1801326804d2636646feab02f0b0bf12a84f0ca1ff004b",
+    "verification/k314-compression/check.py": "e6b828dc0e4e69d6e8f179c794038ea99d8d46214b20833c1b993bd5aa1f54a0",
+    "verification/k314-compression/five-roots.txt": "c355bf6d222feda62284a6856cc7a7c716fa8974e4142527b1e8e28562c09082",
+    "verification/k314-compression/results.json": "9ac630e394c5a199b0a2ba34e883f2c698d11029189e1c8381aba17a070bdf73",
+    "verification/k314-spectrum/results.json": "39aa6cc21c2fbfc1a368a3e8ebbcec30f4d66deeac87f36d2ec69d121199ff7a",
+    "verification/k314-spectrum/verify.py": "c7363033201eacca7f13614f107d81af95cab2785c817e2306fa8df135481e88",
+    "verification/k614-classification/cover.cpp": "ecc1bf694abfa53e5076d8520722557cf57b97281ad58d777d7f279a4441b1d4",
+    "verification/k614-classification/crosscheck.py": "41d341176a0ca593f5545e6f17293da37bc0cd9fa5adf7d602b3a36b43042061",
+    "verification/k614-classification/finite-results.json": "7254ecf49f1d0462f4fc9ac178be649e357805cd3d3d7ead27f5fdc81e5b3363",
+    "verification/k614-classification/finite.py": "f4350139c92e2d78a8d66603dc7095b86c5dc23bde6c9adea9004030a766cba5",
+    "verification/k614-classification/five-roots.txt": "236c768f04d0c1bfdef2b84a12a8a372a333b4e9b4d2ce4ab72f306f2ef06a1f",
+    "verification/k614-classification/moment-crosscheck.json": "fe8c373d5339e3c1cd4091280aaed1035d0e97330d0c6b3c5620e9798001816b",
+    "verification/k614-classification/residual.cpp": "c44eb4bee2a536bfb223ea604ac055da0a335f7d7e2b8c6fe634e774da34097f",
+    "verification/k614-classification/spectrum-results.json": "8c9a22af109453b0811213de9fa740e6ba88b4a32083799cf83fbca7e7df0e17",
+    "verification/k614-classification/spectrum.py": "3ff43536525f172092b4ef32abbdb3df29aab3d6430c23da934e2001be9b1092"
+  },
+  "fields": [
+    {
+      "field": [
+        3,
+        10
+      ],
+      "finite_norm_inclusive": 2000000000,
+      "five_square_tail_exclusive": 500000000,
+      "odd_four_square_tail_exclusive": 390971529,
+      "remainder_norm_lower_fraction": "4/5",
+      "candidates": 52443375,
+      "two_plus_three": 52436999,
+      "explicit_five_root_identities": 6376,
+      "height_census_sha256_lf": "98a1227fe314139249f4441590d6ca71afb3545f4d0ec88baed87cd55dad90f0"
+    },
+    {
+      "field": [
+        3,
+        13
+      ],
+      "finite_norm_inclusive": 500000000,
+      "five_square_tail_exclusive": 32000000,
+      "odd_four_square_tail_exclusive": 18161752,
+      "remainder_norm_lower_fraction": "3/5",
+      "candidates": 11252020,
+      "two_plus_three": 11250568,
+      "explicit_five_root_identities": 1452,
+      "height_census_sha256_lf": "6fca5aee7dd4390fa60ca41cbfff00d334b100de655e31b69fb5f90b24beb2cf",
+      "coprime_to_six_alternative": {
+        "odd_four_square_tail_exclusive": 148191875,
+        "five_square_tail_exclusive": 500000000,
+        "remainder_norm_lower_fraction": "3/10"
+      }
+    },
+    {
+      "field": [
+        3,
+        14
+      ],
+      "finite_norm_inclusive": 5000000000,
+      "five_square_tail_exclusive": 4000000000,
+      "odd_four_square_tail_exclusive": 3518743761,
+      "remainder_norm_lower_fraction": "9/10",
+      "candidates": 101812750,
+      "two_plus_three": 101806123,
+      "explicit_five_root_identities": 6627,
+      "height_census_sha256_lf": "a96382e28616e77d567c2b50c558b320f990631f9be8d4df53748f948260c244"
+    },
+    {
+      "field": [
+        6,
+        14
+      ],
+      "finite_norm_inclusive": 1100000000,
+      "five_square_tail_exclusive": 1100000000,
+      "odd_four_square_tail_exclusive": 867943125,
+      "remainder_norm_lower_fraction": "6/7",
+      "candidates": 28859431,
+      "two_plus_three": 28774320,
+      "explicit_five_root_identities": 85111,
+      "height_census_sha256_lf": "f08bf3665e9b10f34b6bc8d73a95bc7bccb0a4a7f2f5e55a3c8175b64b463492"
+    }
+  ],
+  "fractional_ideal_checks": {
+    "10": {
+      "valuation_shapes": 373,
+      "direct_counts": 10
+    },
+    "14": {
+      "valuation_shapes": 564,
+      "direct_counts": 7
+    }
+  },
+  "lower_bound_counts": [
+    {
+      "field": [
+        3,
+        10
+      ],
+      "ordered_four": 0,
+      "ordered_five": 3840
+    },
+    {
+      "field": [
+        3,
+        13
+      ],
+      "ordered_four": 0,
+      "ordered_five": 3840
+    },
+    {
+      "field": [
+        3,
+        14
+      ],
+      "ordered_four": 0,
+      "ordered_five": 3840
+    },
+    {
+      "field": [
+        6,
+        14
+      ],
+      "ordered_four": 0,
+      "ordered_five": 640
+    }
+  ],
+  "binary": {
+    "minimum_norm_inclusive": 500,
+    "nonrational_balanced_heads": 90,
+    "dyadic_classes": 24,
+    "independent_determinant_slices": 40,
+    "independent_slice_candidates": 18091
+  }
+}

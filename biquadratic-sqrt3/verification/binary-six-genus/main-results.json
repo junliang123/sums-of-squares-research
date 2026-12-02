@@ -1,0 +1,240 @@
+{
+  "rank": 5,
+  "representatives": 6,
+  "norm_one_vectors": [
+    10,
+    6,
+    2,
+    2,
+    0,
+    2
+  ],
+  "distances": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "neighbors": [
+    [
+      0,
+      40,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      12,
+      0,
+      24,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      16,
+      0,
+      0,
+      16,
+      8
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      16,
+      16
+    ],
+    [
+      0,
+      0,
+      30,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      16,
+      0,
+      0
+    ]
+  ],
+  "shell_checks": 240,
+  "certificate_sha256": "bdd785ef9c9a568187565911855d0bb86c19a82f3c16211de0eafd189a7436c9",
+  "sufficient_hosts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "five_multipliers": [
+    "4+2sqrt3",
+    "4",
+    "9"
+  ],
+  "six_multipliers": [
+    "2",
+    "3"
+  ],
+  "peeling_minimum": 1513,
+  "dyadic_neighbors": [
+    [
+      0,
+      10,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      3,
+      0,
+      9,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0,
+      8,
+      1
+    ],
+    [
+      0,
+      6,
+      0,
+      0,
+      0,
+      9
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      3,
+      9,
+      0,
+      0
+    ]
+  ],
+  "dyadic_three_times_five_cover": [
+    187,
+    187,
+    187,
+    163,
+    187,
+    163
+  ],
+  "odd_peeling_classes_mod3": 37,
+  "odd_peeling_minimum": 30626,
+  "odd_peeling_symplectic_minimum": 7657,
+  "peeling_classes_mod_4_4_2_2": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      1
+    ],
+    [
+      3,
+      3,
+      1,
+      0
+    ]
+  ],
+  "sha256": {
+    "rank5.json": "bdd785ef9c9a568187565911855d0bb86c19a82f3c16211de0eafd189a7436c9",
+    "dyadic.json": "20136ece2f524c7fcf44b87979d6882f54e931da49be1e3b5a52cce944ad577a",
+    "dyadic-edges.json": "783f78bec52144fec5a6514dff98ac6038b3a9595c0bdb90600547b9e4eada88",
+    "transfer1.json": "a336b19906f0ffd3403734a3dbbe49834c0bfb08344b0d3441574f5589f542a5",
+    "transfer2.json": "4f3b0ff74b4381b380e6eb149086aaadfd00bdd6f07bee4da297ee6e003baf49",
+    "transfer3.json": "120e8efe7dd6f717d3c95c97a040ea5c1cef53d2957f98ac1016e1c3fcf020b1",
+    "transfer4.json": "7647c6757642f8ca6285c504c847dd3f9b2c8ba46f03a3a21dbad8a83fb13824",
+    "transfer5.json": "a49010af97087baa640afda4c89733af74ff1d4430feb8b5c5dc6c515e30ae83",
+    "closure.json": "6c506f7caa09bf2b05894d88ae4ae1adac6d0142755da2745a9f032c16b22bb5"
+  }
+}

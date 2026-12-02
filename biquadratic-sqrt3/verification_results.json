@@ -1,0 +1,91 @@
+{
+  "arithmetic": "exact integers only",
+  "a_candidates": 400,
+  "b_candidates": 1840,
+  "all_ordered_pairs_checked": 736000,
+  "pairs_with_real_cross_coefficient_5": 9600,
+  "pairs_with_full_cross_term_5_plus_sqrt3": 0,
+  "a_symmetry_orbits": [
+    {
+      "representative": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "count": 80
+    },
+    {
+      "representative": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "count": 320
+    }
+  ],
+  "b_candidates_by_v_squared_norm": {
+    "1": 960,
+    "2": 640,
+    "3": 240
+  },
+  "six_square_gram": {
+    "A": [
+      7,
+      2
+    ],
+    "B": [
+      5,
+      1
+    ],
+    "C": [
+      10,
+      2
+    ]
+  },
+  "norm_constants": {
+    "N(C)": 88,
+    "N(A)": 37,
+    "mixed": 116
+  },
+  "original_threshold_base_margin": 1700,
+  "strengthened_threshold": {
+    "s_strictly_greater_than": 1089,
+    "n_at_least": 33,
+    "base_margin": 39
+  },
+  "limitations": "No independent rerun of Dombek's field-by-field finite computations; no formal proof assistant used."
+}

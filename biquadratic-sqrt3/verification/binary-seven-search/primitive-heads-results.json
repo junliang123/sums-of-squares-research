@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "script_sha256": "7186afc5eab152aed70f5e8dc2f7ca743e180eea7d683198ef0e751aa3c7a22e",
+  "strict_lower": 500,
+  "inclusive_upper": 1200,
+  "nonrational_heads": 130,
+  "primitive_I3_and_weighted_V": {
+    "0 0": 1,
+    "0 1": 1,
+    "1 0": 34,
+    "1 1": 94
+  },
+  "all_heads_with_neither_primitive_model": [
+    {
+      "head": [
+        28,
+        6
+      ],
+      "norm": 676,
+      "ideal_indices": [
+        2,
+        26
+      ],
+      "missing_count": 338,
+      "missing_u_v_LF_sha256": "099759d62edc25b6ed40adf406686244f3907357b6b051569625c4503e061164"
+    }
+  ]
+}

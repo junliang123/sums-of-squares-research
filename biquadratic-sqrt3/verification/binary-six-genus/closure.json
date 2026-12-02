@@ -1,0 +1,400 @@
+{
+  "unscaled6": {
+    "stages": [
+      [
+        1332,
+        1091,
+        138,
+        249,
+        0,
+        0
+      ],
+      [
+        1332,
+        1091,
+        138,
+        457,
+        0,
+        0
+      ]
+    ],
+    "missed": [
+      {},
+      {
+        "1:rank1_1": 2,
+        "2:rank1_2": 72,
+        "2:rank2_1": 47,
+        "2:rank2_2": 72,
+        "2:zero": 16,
+        "2:rank1_1": 32
+      },
+      {
+        "1:zero": 24,
+        "1:rank1_2": 36,
+        "1:rank1_1": 12,
+        "2:rank2_2": 540,
+        "2:rank2_1": 270,
+        "2:rank1_1": 160,
+        "2:zero": 32,
+        "2:rank1_2": 120
+      },
+      {
+        "1:rank1_1": 5,
+        "1:zero": 32,
+        "1:rank1_2": 8,
+        "2:rank2_2": 332,
+        "2:rank2_1": 154,
+        "2:rank1_1": 208,
+        "2:zero": 40,
+        "2:rank1_2": 96
+      },
+      {
+        "0:zero": 1,
+        "1:zero": 40,
+        "1:rank1_2": 36,
+        "1:rank1_1": 45,
+        "2:zero": 40,
+        "2:rank2_2": 540,
+        "2:rank1_1": 240,
+        "2:rank1_2": 120,
+        "2:rank2_1": 270
+      },
+      {
+        "0:zero": 1,
+        "1:rank1_1": 45,
+        "1:rank1_2": 36,
+        "1:zero": 40,
+        "2:rank2_2": 540,
+        "2:rank1_1": 240,
+        "2:rank2_1": 270,
+        "2:rank1_2": 120,
+        "2:zero": 40
+      }
+    ]
+  },
+  "scaled5": {
+    "stages": [
+      [
+        1332,
+        1332,
+        1332,
+        0,
+        0,
+        0
+      ],
+      [
+        1332,
+        1332,
+        1332,
+        839,
+        1271,
+        1235
+      ],
+      [
+        1332,
+        1332,
+        1332,
+        1163,
+        1271,
+        1235
+      ]
+    ],
+    "missed": [
+      {},
+      {},
+      {},
+      {
+        "1:rank1_1": 1,
+        "1:rank1_2": 8,
+        "2:rank2_2": 20,
+        "2:rank2_1": 20,
+        "2:rank1_1": 16,
+        "2:rank1_2": 96,
+        "2:zero": 8
+      },
+      {
+        "1:rank1_2": 1,
+        "2:rank1_2": 30,
+        "2:rank2_2": 15,
+        "2:rank2_1": 15
+      },
+      {
+        "1:rank1_1": 1,
+        "2:rank2_2": 12,
+        "2:rank1_1": 16,
+        "2:rank2_1": 12,
+        "2:rank1_2": 48,
+        "2:zero": 8
+      }
+    ]
+  },
+  "hosted0123": {
+    "stages": [
+      [
+        1332,
+        1332,
+        1332,
+        1332,
+        0,
+        0
+      ],
+      [
+        1332,
+        1332,
+        1332,
+        1332,
+        1332,
+        1332
+      ]
+    ],
+    "missed": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "mixed6": {
+    "stages": [
+      [
+        249084,
+        233660,
+        67596,
+        136452,
+        0,
+        0
+      ],
+      [
+        249084,
+        233660,
+        204444,
+        208804,
+        140964,
+        194052
+      ],
+      [
+        249084,
+        233660,
+        205020,
+        222532,
+        168804,
+        225732
+      ],
+      [
+        249084,
+        233660,
+        206028,
+        223684,
+        168804,
+        225732
+      ]
+    ],
+    "primitive_missed": [
+      {},
+      {
+        "rank1_1/rank1": 576,
+        "rank1_1/regular": 960,
+        "rank1_1/symplectic": 320,
+        "rank1_1/zero": 192,
+        "rank1_2/rank1": 1296,
+        "rank1_2/regular": 2160,
+        "rank1_2/symplectic": 720,
+        "rank1_2/zero": 432,
+        "rank2_1/rank1": 846,
+        "rank2_1/regular": 1410,
+        "rank2_1/symplectic": 470,
+        "rank2_1/zero": 282,
+        "rank2_2/rank1": 1296,
+        "rank2_2/regular": 2160,
+        "rank2_2/symplectic": 720,
+        "rank2_2/zero": 432,
+        "zero/rank1": 288,
+        "zero/regular": 480,
+        "zero/symplectic": 160,
+        "zero/zero": 96
+      },
+      {
+        "rank1_1/rank1": 1152,
+        "rank1_1/regular": 2784,
+        "rank1_1/symplectic": 928,
+        "rank1_1/zero": 384,
+        "rank1_2/rank1": 2976,
+        "rank1_2/regular": 4608,
+        "rank1_2/symplectic": 1536,
+        "rank1_2/zero": 864,
+        "rank2_1/rank1": 1788,
+        "rank2_1/regular": 5076,
+        "rank2_1/symplectic": 1692,
+        "rank2_1/zero": 564,
+        "rank2_2/rank1": 2592,
+        "rank2_2/regular": 8316,
+        "rank2_2/symplectic": 2772,
+        "rank2_2/zero": 864,
+        "zero/rank1": 576,
+        "zero/regular": 960,
+        "zero/symplectic": 320,
+        "zero/zero": 192
+      },
+      {
+        "rank1_1/rank1": 2592,
+        "rank1_1/regular": 1920,
+        "rank1_1/symplectic": 640,
+        "rank1_1/zero": 864,
+        "rank1_2/rank1": 864,
+        "rank1_2/regular": 4320,
+        "rank1_2/symplectic": 1440,
+        "rank1_2/zero": 288,
+        "rank2_1/rank1": 324,
+        "rank2_1/regular": 2820,
+        "rank2_1/symplectic": 940,
+        "rank2_1/zero": 108,
+        "rank2_2/rank1": 648,
+        "rank2_2/regular": 3456,
+        "rank2_2/symplectic": 1152,
+        "rank2_2/zero": 216,
+        "zero/rank1": 720,
+        "zero/regular": 960,
+        "zero/symplectic": 320,
+        "zero/zero": 240
+      },
+      {
+        "rank1_1/rank1": 1440,
+        "rank1_1/regular": 3840,
+        "rank1_1/symplectic": 1280,
+        "rank1_1/zero": 480,
+        "rank1_2/rank1": 3960,
+        "rank1_2/regular": 7200,
+        "rank1_2/symplectic": 2400,
+        "rank1_2/zero": 1080,
+        "rank2_1/rank1": 2295,
+        "rank2_1/regular": 16200,
+        "rank2_1/symplectic": 5400,
+        "rank2_1/zero": 705,
+        "rank2_2/rank1": 3240,
+        "rank2_2/regular": 16200,
+        "rank2_2/symplectic": 5400,
+        "rank2_2/zero": 1080,
+        "zero/rank1": 720,
+        "zero/regular": 1200,
+        "zero/symplectic": 400,
+        "zero/zero": 240
+      },
+      {
+        "rank1_1/rank1": 2592,
+        "rank1_1/regular": 2208,
+        "rank1_1/symplectic": 736,
+        "rank1_1/zero": 864,
+        "rank1_2/rank1": 864,
+        "rank1_2/regular": 2304,
+        "rank1_2/symplectic": 768,
+        "rank1_2/zero": 288,
+        "rank2_1/rank1": 324,
+        "rank2_1/regular": 2484,
+        "rank2_1/symplectic": 828,
+        "rank2_1/zero": 108,
+        "rank2_2/rank1": 648,
+        "rank2_2/regular": 3780,
+        "rank2_2/symplectic": 1260,
+        "rank2_2/zero": 216,
+        "zero/rank1": 720,
+        "zero/regular": 960,
+        "zero/symplectic": 320,
+        "zero/zero": 240
+      }
+    ]
+  },
+  "mixedScaled5": {
+    "stages": [
+      [
+        249084,
+        249084,
+        249084,
+        0,
+        0,
+        0
+      ],
+      [
+        249084,
+        249084,
+        249084,
+        237252,
+        249084,
+        246756
+      ],
+      [
+        249084,
+        249084,
+        249084,
+        246756,
+        249084,
+        246756
+      ]
+    ],
+    "primitive_missed": [
+      {},
+      {},
+      {},
+      {
+        "rank1_1/rank1": 288,
+        "rank1_1/zero": 96,
+        "rank1_2/rank1": 864,
+        "rank1_2/zero": 288,
+        "rank2_1/rank1": 216,
+        "rank2_1/zero": 72,
+        "rank2_2/rank1": 216,
+        "rank2_2/zero": 72,
+        "zero/rank1": 144,
+        "zero/zero": 48
+      },
+      {},
+      {
+        "rank1_1/rank1": 288,
+        "rank1_1/zero": 96,
+        "rank1_2/rank1": 864,
+        "rank1_2/zero": 288,
+        "rank2_1/rank1": 216,
+        "rank2_1/zero": 72,
+        "rank2_2/rank1": 216,
+        "rank2_2/zero": 72,
+        "zero/rank1": 144,
+        "zero/zero": 48
+      }
+    ]
+  },
+  "dyadicScaled5": {
+    "stages": [
+      [
+        187,
+        187,
+        187,
+        0,
+        0,
+        0
+      ],
+      [
+        187,
+        187,
+        187,
+        163,
+        187,
+        163
+      ]
+    ],
+    "missed": [
+      {},
+      {},
+      {},
+      {
+        "2:rank1": 18,
+        "2:zero": 6
+      },
+      {},
+      {
+        "2:rank1": 18,
+        "2:zero": 6
+      }
+    ]
+  }
+}

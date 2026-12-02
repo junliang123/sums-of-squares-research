@@ -1,0 +1,479 @@
+{
+  "status": "PASS",
+  "script_sha256": "eca79e7cf66e65d93cb0b852207738a3cb051b31a17bade1d0aa6ee13505e27c",
+  "small_height_input_sha256": "c068b20abec8a862916b4b0fabd24d680e1ac5ef21eaf8473d90d4269248e7af",
+  "leading_bound": 50,
+  "rows": [
+    {
+      "n": 1,
+      "counts": {
+        "ternary": 5
+      },
+      "first_seven": null
+    },
+    {
+      "n": 2,
+      "counts": {
+        "ternary": 18,
+        "height": 1
+      },
+      "first_seven": null
+    },
+    {
+      "n": 3,
+      "counts": {
+        "ternary": 14,
+        "height": 3
+      },
+      "first_seven": null
+    },
+    {
+      "n": 4,
+      "counts": {
+        "ternary": 31,
+        "height": 8
+      },
+      "first_seven": null
+    },
+    {
+      "n": 5,
+      "counts": {
+        "ternary": 31,
+        "height": 6
+      },
+      "first_seven": null
+    },
+    {
+      "n": 6,
+      "counts": {
+        "ternary": 54,
+        "height": 12
+      },
+      "first_seven": null
+    },
+    {
+      "n": 7,
+      "counts": {
+        "ternary": 49,
+        "height": 17
+      },
+      "first_seven": null
+    },
+    {
+      "n": 8,
+      "counts": {
+        "ternary": 64,
+        "height": 34
+      },
+      "first_seven": null
+    },
+    {
+      "n": 9,
+      "counts": {
+        "ternary": 71,
+        "height": 24
+      },
+      "first_seven": null
+    },
+    {
+      "n": 10,
+      "counts": {
+        "ternary": 107,
+        "height": 29
+      },
+      "first_seven": null
+    },
+    {
+      "n": 11,
+      "counts": {
+        "ternary": 102,
+        "height": 36
+      },
+      "first_seven": null
+    },
+    {
+      "n": 12,
+      "counts": {
+        "ternary": 122,
+        "height": 67
+      },
+      "first_seven": null
+    },
+    {
+      "n": 13,
+      "counts": {
+        "ternary": 137,
+        "height": 49
+      },
+      "first_seven": null
+    },
+    {
+      "n": 14,
+      "counts": {
+        "ternary": 185,
+        "height": 63
+      },
+      "first_seven": null
+    },
+    {
+      "n": 15,
+      "counts": {
+        "ternary": 151,
+        "height": 84
+      },
+      "first_seven": null
+    },
+    {
+      "n": 16,
+      "counts": {
+        "ternary": 194,
+        "height": 117
+      },
+      "first_seven": null
+    },
+    {
+      "n": 17,
+      "counts": {
+        "ternary": 209,
+        "height": 89
+      },
+      "first_seven": null
+    },
+    {
+      "n": 18,
+      "counts": {
+        "ternary": 281,
+        "height": 89
+      },
+      "first_seven": null
+    },
+    {
+      "n": 19,
+      "counts": {
+        "ternary": 263,
+        "height": 101
+      },
+      "first_seven": null
+    },
+    {
+      "n": 20,
+      "counts": {
+        "ternary": 295,
+        "height": 151,
+        "rank_three": 1
+      },
+      "first_seven": null
+    },
+    {
+      "n": 21,
+      "counts": {
+        "ternary": 307,
+        "height": 141
+      },
+      "first_seven": null
+    },
+    {
+      "n": 22,
+      "counts": {
+        "ternary": 376,
+        "height": 144
+      },
+      "first_seven": null
+    },
+    {
+      "n": 23,
+      "counts": {
+        "ternary": 343,
+        "height": 171
+      },
+      "first_seven": null
+    },
+    {
+      "n": 24,
+      "counts": {
+        "ternary": 373,
+        "height": 251,
+        "rank_three": 4,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 25,
+      "counts": {
+        "ternary": 434,
+        "height": 182,
+        "rank_three": 1
+      },
+      "first_seven": null
+    },
+    {
+      "n": 26,
+      "counts": {
+        "ternary": 549,
+        "height": 173
+      },
+      "first_seven": null
+    },
+    {
+      "n": 27,
+      "counts": {
+        "ternary": 523,
+        "height": 180,
+        "no_lift": 1,
+        "rank_three": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 28,
+      "counts": {
+        "ternary": 585,
+        "height": 234,
+        "no_lift": 1,
+        "rank_three": 8,
+        "six_embedding": 3
+      },
+      "first_seven": null
+    },
+    {
+      "n": 29,
+      "counts": {
+        "ternary": 642,
+        "height": 167,
+        "no_lift": 2,
+        "six_embedding": 1,
+        "rank_three": 3
+      },
+      "first_seven": null
+    },
+    {
+      "n": 30,
+      "counts": {
+        "ternary": 726,
+        "height": 193,
+        "no_lift": 4,
+        "rank_three": 4
+      },
+      "first_seven": null
+    },
+    {
+      "n": 31,
+      "counts": {
+        "ternary": 695,
+        "height": 211,
+        "no_lift": 2,
+        "rank_three": 7,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 32,
+      "counts": {
+        "ternary": 739,
+        "height": 294,
+        "no_lift": 2,
+        "rank_three": 28,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 33,
+      "counts": {
+        "ternary": 783,
+        "height": 239,
+        "no_lift": 4,
+        "rank_three": 16,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 34,
+      "counts": {
+        "ternary": 909,
+        "height": 226,
+        "no_lift": 6,
+        "rank_three": 6
+      },
+      "first_seven": null
+    },
+    {
+      "n": 35,
+      "counts": {
+        "ternary": 887,
+        "height": 251,
+        "no_lift": 5,
+        "rank_three": 27
+      },
+      "first_seven": null
+    },
+    {
+      "n": 36,
+      "counts": {
+        "ternary": 958,
+        "height": 303,
+        "no_lift": 5,
+        "rank_three": 47,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 37,
+      "counts": {
+        "ternary": 996,
+        "height": 246,
+        "no_lift": 5,
+        "rank_three": 30,
+        "six_embedding": 8
+      },
+      "first_seven": null
+    },
+    {
+      "n": 38,
+      "counts": {
+        "ternary": 1138,
+        "height": 264,
+        "no_lift": 8,
+        "rank_three": 28,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 39,
+      "counts": {
+        "ternary": 1052,
+        "height": 313,
+        "no_lift": 7,
+        "rank_three": 53,
+        "six_embedding": 3
+      },
+      "first_seven": null
+    },
+    {
+      "n": 40,
+      "counts": {
+        "ternary": 1097,
+        "height": 389,
+        "no_lift": 7,
+        "six_embedding": 12,
+        "rank_three": 91
+      },
+      "first_seven": null
+    },
+    {
+      "n": 41,
+      "counts": {
+        "ternary": 1196,
+        "height": 294,
+        "no_lift": 7,
+        "rank_three": 57,
+        "six_embedding": 7
+      },
+      "first_seven": null
+    },
+    {
+      "n": 42,
+      "counts": {
+        "ternary": 1368,
+        "height": 309,
+        "no_lift": 11,
+        "rank_three": 59,
+        "six_embedding": 2
+      },
+      "first_seven": null
+    },
+    {
+      "n": 43,
+      "counts": {
+        "ternary": 1343,
+        "height": 293,
+        "no_lift": 7,
+        "rank_three": 59,
+        "six_embedding": 9
+      },
+      "first_seven": null
+    },
+    {
+      "n": 44,
+      "counts": {
+        "ternary": 1384,
+        "height": 378,
+        "no_lift": 7,
+        "rank_three": 120,
+        "six_embedding": 16
+      },
+      "first_seven": null
+    },
+    {
+      "n": 45,
+      "counts": {
+        "ternary": 1433,
+        "height": 327,
+        "no_lift": 9,
+        "rank_three": 83,
+        "six_embedding": 15
+      },
+      "first_seven": null
+    },
+    {
+      "n": 46,
+      "counts": {
+        "ternary": 1541,
+        "height": 353,
+        "rank_three": 89,
+        "no_lift": 14,
+        "six_embedding": 10
+      },
+      "first_seven": null
+    },
+    {
+      "n": 47,
+      "counts": {
+        "ternary": 1523,
+        "height": 375,
+        "six_embedding": 15,
+        "rank_three": 121,
+        "no_lift": 11
+      },
+      "first_seven": null
+    },
+    {
+      "n": 48,
+      "counts": {
+        "ternary": 1563,
+        "six_embedding": 34,
+        "height": 487,
+        "rank_three": 192,
+        "no_lift": 11
+      },
+      "first_seven": null
+    },
+    {
+      "n": 49,
+      "counts": {
+        "ternary": 1640,
+        "height": 379,
+        "rank_three": 142,
+        "six_embedding": 35,
+        "no_lift": 11
+      },
+      "first_seven": null
+    },
+    {
+      "n": 50,
+      "counts": {
+        "ternary": 1900,
+        "height": 352,
+        "no_lift": 16,
+        "rank_three": 116,
+        "six_embedding": 22
+      },
+      "first_seven": null
+    }
+  ]
+}

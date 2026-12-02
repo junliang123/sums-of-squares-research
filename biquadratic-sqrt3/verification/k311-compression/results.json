@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "script_sha256": "f5c1463ac6959710f2aef974899ab51251601698b54e0c50970b8187ac78e155",
+  "enumerate_sha256": "b8546880e973185db90f2f93e89dd9058767f9764883d6d214a716e6f040ede2",
+  "compress_sha256": "7601d77fccd6cad4890853f20626e34726860f5d3a5e8937d6b4f57dfcb801a8",
+  "five_sha256": "525bc37779e394b5c331f9ee64a0908dc64ff23392f7f6cbdbea0bc3fe08a40d",
+  "unit_table_sha256": "f648d3d7e00eb1ac4ac0cbafdbd15183136250f05def3e6a6eb03b471891d57c",
+  "norm_limit": 100000000,
+  "maximum_a": 1385,
+  "trace_floor_exclusive": 1000,
+  "candidates": 1702216,
+  "two_squares_plus_quadratic_remainder": 1701401,
+  "remaining_given_four_squares": 815,
+  "unresolved": 0,
+  "five_square_witness_half_numerators": [
+    34,
+    10,
+    2,
+    2
+  ],
+  "witness_four_square_representation": false
+}

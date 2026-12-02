@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "script_sha256": "41d341176a0ca593f5545e6f17293da37bc0cd9fa5adf7d602b3a36b43042061",
+  "source_results_sha256": "8c9a22af109453b0811213de9fa740e6ba88b4a32083799cf83fbca7e7df0e17",
+  "prime_norm_types": 32,
+  "prime_places": 112,
+  "ordered_counts_checked": 69
+}

@@ -1,0 +1,113 @@
+\section{Introduction and main results}
+\label{sec:introduction}
+
+For a commutative ring $S$, let $\Sigma S^2$ denote the set of finite
+sums of squares in $S$. The length $\ell_S(\alpha)$ of
+$\alpha\in\Sigma S^2$ is the least number of squares needed to
+represent $\alpha$. Its supremum is the Pythagoras number
+\[
+ P(S)=\sup\{\ell_S(\alpha):\alpha\in\Sigma S^2\}.
+\]
+The condition that the summands lie in the ring of integers is essential
+in the problem considered here. A representation in the ambient number
+field need not be an integral representation.
+
+Kr\'asensk\'y, Ra\v ska and Sgallov\'a
+\cite[Conjecture~1.6(1)]{KRS2022} conjectured that, apart from finitely
+many exceptions, the ring of integers of a totally real biquadratic
+field containing neither $\sqrt2$ nor $\sqrt5$ has Pythagoras number at
+least six. Dombek \cite[Theorem~2.1]{Dombek2026} established this
+lower bound for fields that also do not contain $\sqrt3$, with at
+most one exception. Thus the remaining family for this finite-exception
+statement is formed by the quadratic extensions of $\mathbb Q(\sqrt3)$
+that are biquadratic over $\mathbb Q$.
+
+Throughout the paper, set
+\begin{equation}
+ r=\sqrt3,\qquad L=\mathbb Q(r),\qquad R=\mathbb Z[r]=\mathcal O_L,
+ \qquad K_s=\mathbb Q(r,\sqrt s),\qquad\mathcal O_s=\mathcal O_{K_s},
+ \label{eq:notation}
+\end{equation}
+where $s>1$ is a square-free positive integer with $3\nmid s$.
+The extension $K_s/L$ has degree two and is totally real. Our main
+result gives a uniform bound over all three possible residue classes
+of $s$ modulo four.
+
+\begin{theorem}\label{thm:uniform}
+For every square-free integer $s\ge10000$ with $3\nmid s$, there is an
+explicit element $\alpha_s\in\mathcal O_s$ such that
+\[
+ \ell_{\mathcal O_s}(\alpha_s)=6.
+\]
+In particular, $P(\mathcal O_s)\ge6$.
+\end{theorem}
+
+The witness is obtained by specializing a fixed binary quadratic form
+$F(X,Y)$ over $R$. This form is associated with the candidate in
+\cite[Proposition~3.10]{Dombek2026}, and its six-square decomposition
+is retained in the present argument. We prove directly that $F$ is
+not a sum of five squares of $R$-linear forms. The central issue is
+then to ensure that specializing $Y$ at an algebraic integer cannot
+create a shorter square representation.
+
+A complete relative integral basis writes every element of
+$\mathcal O_s$ uniquely as $a+b\theta$, with $a,b\in R$.
+We choose a translate of the basis generator so that, above each real
+embedding of $L$, one of the two conjugates of $\theta$ remains bounded
+while their separation grows with $\sqrt s$. Evaluating a square
+representation at these two conjugates controls the coefficient
+$\sum b_i^2$. The two resulting estimates force an algebraic integer
+of $L$ to have norm of absolute value less than one. It must therefore
+vanish, and the remaining coefficient identities recover the entire
+Gram matrix of $F$. This estimate is independent of the number of
+summands.
+
+Related methods appear in the work of Kala, Kim and Lee on universality
+lifting \cite[Lemmas~4.2 and~5.1, Proposition~5.2]{KKL2025}.
+They use a relative integral basis to obtain coefficient bounds for
+totally positive semidefinite binary forms, and combine simultaneous
+control at the two real embeddings with integrality of the norm.
+Here the element under consideration is already a sum of six squares.
+We bound the difference between the coefficients of an arbitrary
+square representation and those of Dombek's fixed form, and force that
+difference to vanish for all sufficiently large $s$. The five-square
+obstruction then gives the required length bound.
+
+The residue class $s\equiv1\pmod4$ admits a more economical bound.
+Here a downward choice of the odd integer near $\sqrt s$ makes the
+constant term of the relative quadratic equation a positive integer.
+Its positivity and a parity constraint yield the following result.
+
+\begin{theorem}\label{thm:modone}
+Let $s>1089$ be square-free, with $s\equiv1\pmod4$ and $3\nmid s$.
+Let $n$ be the largest odd integer strictly below $\sqrt s$, and put
+$t=(n+\sqrt s)/2$. For the form $F$ defined in
+Section~\ref{sec:gram},
+\[
+ \ell_{\mathcal O_s}\bigl(F(1,t)\bigr)=6.
+\]
+\end{theorem}
+
+Combining the uniform theorem with Dombek's result outside the
+$\sqrt3$ family gives the conjectured global statement.
+
+\begin{theorem}\label{thm:global}
+There are only finitely many isomorphism classes of totally real
+biquadratic fields $K$ such that $\sqrt2,\sqrt5\notin K$ and
+$P(\mathcal O_K)<6$.
+\end{theorem}
+
+Theorem~\ref{thm:global} is precisely the assertion of
+\cite[Conjecture~1.6(1)]{KRS2022}. Its proof, including an explicit
+finite set containing all possible exceptions, is given in
+Section~\ref{sec:consequences}. The same section uses the published
+small-parameter result to obtain $P(\mathcal O_s)\ge6$ for every
+admissible $s\ge17$ with $s\equiv1\pmod4$.
+No assertion of $P(\mathcal O_s)=6$ is needed: the witnesses prove a
+lower bound, whereas equality would also require a uniform upper bound.
+
+The arguments below are proofs for the full parameter ranges.
+The finite classification used for the fixed form is written out
+completely; the estimates for large $s$ require no finite search.
+Standard integral-basis formulas and the two stated results of Dombek
+are the external inputs.
