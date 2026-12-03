@@ -1,0 +1,363 @@
+\section{Reduction to a finite window}\label{sec:reduction}
+
+Put \(r=\sqrt3\), \(\varepsilon=2+r\) and \(R=\mathbb Z[r]\).
+Subscripts \(+\) and \(-\) denote the embeddings \(r\mapsto r\) and
+\(r\mapsto-r\). Write \(N\) for absolute norm. A sum of squares of
+linear forms has the shape
+\[
+ F=AX^2+2BXY+CY^2,\qquad
+ A=a+2hr,\quad B=u+vr,\quad C=c+2er
+\]
+with \(a,h,u,v,c,e\in\mathbb Z\). Both real Gram matrices are
+positive semidefinite. Their ranks agree: their common rank is the
+rank over \(\mathbb Q(r)\). The Minkowski ideal-class bound is
+\(\sqrt{12}/2<2\), so \(R\) is a principal ideal domain. If \(F\)
+has rank one, its kernel therefore splits off over \(R\); the remaining
+scalar is itself a sum of squares, hence a sum of at most three by
+\(P(R)=3\) \cite[Theorem~3.1]{KRS2022}. The zero form needs no summands.
+For the rest of this section assume both real forms are positive
+definite, and write \(D=AC-B^2\).
+
+\subsection{A norm-minimal first coefficient}
+The positive integers \(N(F(w))\), \(0\ne w\in R^2\), have a least
+element \(\mu\). A vector attaining it is primitive, since division
+by a nonunit common factor would strictly lower its norm. Extend
+such a vector to an \(R\)-basis, so \(N(A)=\mu\). Put
+\[
+ Q=\sqrt{\mu},\qquad S=\sqrt{N(D)/\mu},\qquad H=D/A^2.
+\]
+The binary Hermite--Humbert constant over \(\mathbb Q(\sqrt3)\)
+is \(4\) \cite{BCIOR}. In the normalization used here its ratio is
+\(\min_{w\ne0}F_+(w_+)F_-(w_-)/\sqrt{D_+D_-}\); thus
+\begin{equation}\label{eq:hermite-reduction}
+                        Q\le 4S .
+\end{equation}
+Scale the first variable by a power of \(\varepsilon\) so that
+\(A_\sigma/Q\in[\varepsilon^{-1},\varepsilon]\) for both signs.
+Scale the second variable in the same way to put
+\(H_\sigma Q/S\) in that interval. Each step shifts the logarithm
+of the positive real ratio by a multiple of \(2\log\varepsilon\).
+Conjugating and then shearing the second basis vector by a multiple
+of the first gives
+\[
+ 0\le4h\le a,\quad Q\le a\le2Q,\qquad
+ B/A=b_0+b_1r,\quad -\tfrac12\le b_i<\tfrac12 .
+\]
+Indeed the balancing condition on \(A\) says
+\(A_++A_-\le4Q\), or \(a^2\le4(a^2-12h^2)\).
+The final shear preserves \(H\) and \(D\).
+
+\subsection{Integral Gram matrices}
+In a representation by \(m\) squares write its two columns as
+\(p+rq,w+rs\) with \(p,q,w,s\in\mathbb Z^m\).
+Their four integral columns, in that order, have Gram matrix
+\begin{equation}\label{eq:gramlift}
+ G=\begin{pmatrix}T&M\\ M^{\mathsf T}&L\end{pmatrix},
+ \quad
+ T=\begin{pmatrix}a-3x&h\\h&x\end{pmatrix},\quad
+ M=\begin{pmatrix}u-3z&v-t\\t&z\end{pmatrix},\quad
+ L=\begin{pmatrix}c-3y&e\\e&y\end{pmatrix}.
+\end{equation}
+Here \(x=q\cdot q,\ y=s\cdot s,\ z=q\cdot s,\ t=q\cdot w\).
+Conversely, factoring any such matrix as \(U^{\mathsf T}U\) over
+\(\mathbb Z\) produces the required \(R\)-linear forms, one per row.
+Every search for a positive semidefinite lift is finite:
+\(0\le3x\le a,\ 0\le3y\le c,\ z^2\le xy,\ t^2\le x(c-3y)\).
+A positive semidefinite integral lift of rank at most three always
+has an integral factorization with at most six rows, by splitting
+off its saturated kernel and using Ko's theorem \cite{Ko}.
+
+\begin{proposition}\label{prop:local-global}
+A positive definite integral four-by-four Gram matrix that is
+represented by \(I_6\) over every \(\mathbb Q_p\) is represented by
+\(I_6\) over \(\mathbb Z\). At an odd prime \(p\), rank at least
+three modulo \(p\) suffices for representation over \(\mathbb Z_p\).
+\end{proposition}
+
+\begin{proof}
+The real embedding exists by positive definiteness. Hasse--Minkowski
+applied successively to \(I_6\perp(-G)\) splits off four rational
+hyperbolic planes: at each step the local Witt indices at all places
+are at least the number of planes still needed. Witt cancellation
+gives a rational embedding. In the resulting \(\mathbb Q^6\), let
+\(M_0\) be the lattice spanned by the four columns, \(U_0=\mathbb Z^6\)
+and \(J=\{u\in U_0:(u,M_0)\subset\mathbb Z\}\).
+Pairing modulo \(\mathbb Z\) gives
+\([U_0:J]=[M_0:M_0\cap U_0]\): if \(kM_0\subset U_0\), use the
+perfect pairing of \(k^{-1}U_0/U_0\) with \(U_0/kU_0\) and take
+the annihilator of the image of \(M_0\).
+Integrality gives \(M_0\cap J=M_0\cap U_0\). Thus \(M_0+J\) is an
+integral full lattice of covolume one.
+
+Every positive definite integral unimodular lattice in dimension
+\(n\le6\) is \(I_n\). Indeed, if the minimal squared length were at
+least two, the \(k\) points \(v_i\) inside any open unit ball about
+\(b\) would satisfy
+\(k\sum_i\|v_i-b\|^2\ge\sum_{i<j}\|v_i-v_j\|^2\ge k(k-1)\).
+Integrating \(\sum_v\max(0,1-\|v-b\|^2)\le1\) over a fundamental
+domain gives \(2\operatorname{vol}(B_n)/(n+2)\le1\), contradicted
+by the unit ball volumes for \(1\le n\le6\). A norm-one vector splits
+off integrally; induction proves the assertion.
+
+For the odd-prime criterion, split from \(G\) a unimodular ternary
+part \(J_3\), using a nonsingular subspace of its reduction.
+Choose a unimodular ternary \(J'_3\) of determinant class
+\((\det J_3)^{-1}\). Classification over \(\mathbb F_p\) and lifting
+a unimodular isometry give \(I_6\simeq J_3\perp J'_3\) over
+\(\mathbb Z_p\). A nonsingular ternary space over \(\mathbb F_p\)
+is isotropic. Lift a primitive isotropic vector by Hensel's lemma
+and split off a hyperbolic plane; this plane represents the remaining
+coefficient of \(G\).
+\end{proof}
+
+For later use we record the dyadic test. A \emph{seed} consists of
+four columns of six bits with the prescribed off-diagonal products
+modulo \(2\) and diagonal products modulo \(4\), such that the four
+columns and the all-ones vector are independent modulo \(2\). Such a
+seed lifts to an exact \(\mathbb Z_2\)-representation. In fact,
+suppose \(U\) agrees through \(2^k\) off the diagonal and \(2^{k+1}\)
+on it. For the \(i\)th column of \(U'=U+2^kY\), prescribe the parity
+of the four entries of \(U^{\mathsf T}Y_i\), as well as even
+coordinate sum for \(Y_i\). Independence makes these equations
+solvable. Choose the four parities to correct each diagonal error
+and one summand for every off-diagonal error (put the other summand
+zero). Even coordinate sum makes \(2^{2k}Y_i^{\mathsf T}Y_i\)
+vanish modulo \(2^{k+2}\) also when \(k=1\).
+This improves both precisions by one and gives a limit.
+The seed enumeration considers all \(\binom{21}{6}=54\,264\)
+multisets of six four-bit rows. For each input class modulo
+\((4,2,2,2,4,2)\), ordered as \((a,h,u,v,c,e)\), a seed prescribes
+\(x,y\bmod4\) and \(z,t\bmod2\). Every \(x\bmod4\) occurs for
+255 of the 256 input classes; in class \((0,0,0,0,2,0)\) the
+allowed first residues are \(0,2,3\).
+
+\begin{lemma}\label{lem:rational-head}
+If \(A=n\) is a positive rational integer, \(F_\pm>0\), and
+\(C=c+2er\), then \(\sqrt{N(D)}\ge3n\) suffices for six squares.
+\end{lemma}
+\begin{proof}
+Seek three integral columns with Gram matrix
+\(\left(\begin{smallmatrix}n&u&v\\u&c-3z&e\\v&e&z\end{smallmatrix}\right)\).
+Write \(D=d_0+2fr\). The Schur complement, multiplied by \(n\),
+is \(\left(\begin{smallmatrix}d_0-3w&f\\ f&w\end{smallmatrix}\right)\)
+with \(w=nz-v^2\). It is positive semidefinite precisely on
+\([(d_0-\sqrt{N(D)})/6,(d_0+\sqrt{N(D)})/6]\).
+This closed interval has length at least \(n\) and contains an
+integer congruent to \(-v^2\bmod n\). Apply Ko's theorem to the
+three columns.
+\end{proof}
+
+\subsection{The small-minimum and large-determinant ranges}
+
+\begin{proposition}\label{prop:unbounded-ranges}
+Each of the following conditions suffices for a six-square
+representation.
+\begin{enumerate}
+\item \(F\) is representable and \(\mu\le1200\).
+\item \(\mu>500,\ S\ge90,\ F_\pm>0\), and
+\(A,C\in\mathbb Z+2r\mathbb Z\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We give the reductions, the arithmetic tests used in the finite
+steps, and their counts. Program names below are relative to the
+verification directory of the accompanying data.
+
+\emph{Small minimum.} A totally positive scalar \(a+2hr\) is a sum
+of squares: after balancing, \(a\ge4|h|\), so use \(|h|\) copies
+of \((1+\operatorname{sgn}(h)r)^2\) and \(a-4|h|\) copies of \(1\).
+It is therefore represented by \(I_3\) by \(P(R)=3\).
+It is also represented by \(\langle1,1,2\rangle\), since
+\(\langle1,1,\varepsilon\rangle\) is universal \cite[Theorem~4.1]{CKR}.
+In a representation by the latter, reduction modulo \(2\) shows
+that the last coordinate is divisible by \(1+r\):
+squares modulo \(2\) are \(0,1\) and \(\varepsilon\equiv r\).
+Then \(\varepsilon z^2=2(\varepsilon z/(1+r))^2\).
+
+For \(T_0=I_3\) or \(T_0=\langle1,1,2\rangle\), two orthogonal
+copies of \(T_0\) fit into \(I_6\). For the second choice use the
+vectors \((b,c,d,d,0,0)\) and \((0,0,f,-f,g,h')\).
+If \(T_0(v)=A\) and \((v,w)_{T_0}\equiv B\bmod A\), shifting \(w\)
+by a multiple of \(v\) makes the inner product exactly \(B\).
+Write \(D_0=A T_0(w)-(v,w)_{T_0}^2\); this is invariant under
+the shift. If \(D-D_0\) is totally positive or zero, the unused
+copy of \(T_0\) represents \((D-D_0)/A=C-T_0(w)\), which is
+integral and square modulo \(2\). This gives all the required rows.
+
+For a fixed balanced \(A\), enumerate first columns of \emph{any}
+length up to permutation and signs: an entry \(i+jr\ne0\) consumes
+\(i^2+3j^2\) from the rational part \(a\). The possible inner
+products modulo \(A\) for each column form the subgroup generated
+by its entries and their \(r\)-multiples in \(R/AR\).
+For each covered residue, retain one or more pairs \(v,w\) as above.
+Balance \(D=d_0+fr\) by scaling the second variable, and then center
+\(B/A\). Now \(2|f|\le d_0\), so
+\(D_\sigma>d_0/8\). For a stored \(D_0=m+jr\), every
+\(d_0>8(m+2|j|)\) is covered. Up to that bound enumerate
+\(C=(D+B^2)/A\), requiring integrality, parity and positivity.
+The finite tests either exhibit six rows, a ternary complement, a
+low-rank Gram lift or a verified shorter representative, or rule out
+all positive semidefinite lifts using \eqref{eq:gramlift}.
+The small-height table used for the shorter representatives is
+generated by summing all integral row contributions up to the
+rational trace budget \(a+c\le30\).
+
+For rational \(A=n\le50\), Lemma~\ref{lem:rational-head} leaves
+\(\sqrt{N(D)}<3n\); balancing \(D\) gives \(0\le d_0<6n\).
+Centering the two coordinates of \(B\bmod n\) makes this a finite
+enumeration by the same Gram tests (\texttt{rational-leading}).
+For the nonrational heads with \(\mu\le500\) there are 90 heads and
+23\,007 possible residues; the two ternaries cover 22\,899.
+The other 108 belong to \(A=36+18r\).
+The first column \((1,r,1+r,4+2r,0,0)\) has this norm. Use
+\((s,t,s+t,u',0,0)\) in the second column; its inner-product
+equation is \(\varepsilon s+(1+2r)t+(4+2r)u'=B\), soluble for
+\(s\). For each remaining residue and \(C\bmod r\) the finite
+check finds a pair \(t,u'\) making the scalar remainder nonzero
+modulo \(r\). The standard basis vectors \(e_5,e_6\) and
+\((1,1,-1,0,0,0)\) are orthogonal to both columns and to one
+another; their squared norms are \(1,1,3\). When positive the
+remainder is represented by this \(\langle1,1,3\rangle\): among
+three square roots representing it, at least one vanishes modulo
+\(r\), since three nonzero squares sum to zero in \(\mathbb F_3\).
+The same cutoff argument leaves 3\,474 cases, of which 2\,596
+have a primitive first value of norm below 324, previously covered,
+and 878 have direct witnesses (\texttt{k313-binary}).
+
+In \(500<N(A)\le1200\) there are 130 additional nonrational heads
+and 110\,831 possible residues; 338 need the separate argument
+for \(A=28+6r\) (\texttt{binary-six-window/heads.py}).
+Here \(x=1\) makes \(T=\left(\begin{smallmatrix}25&3\\3&1\end{smallmatrix}\right)\)
+rationally isometric to \(I_2\), with determinant \(16\), and
+is permitted by the dyadic seed table. Round \(z,t\) to the nearest
+prescribed parities at the real center specified below. Their errors
+are at most one. The positive \(y\)-interval computed below has
+length at least \((S-E)/3\), with
+\(E=26\varepsilon(1+r)^2/16<46\).
+For \(S\ge58\) it contains the desired residue mod \(4\).
+At every odd prime the complement of \(T\) can be chosen as
+the split \(I_4\), which represents any binary space; apply
+Proposition~\ref{prop:local-global}. For \(S<58\), centering
+\(B/A\) gives exactly 676 inner products and balancing \(H\) gives
+\(1\le c\le450,\ 3|e|\le c\). Enforcing \(0<N(D)<676\cdot58^2\)
+and the two balance inequalities leaves 864\,780 cases. Of these
+860\,744 have positive definite six-row lifts, 3\,983 have lifts
+of rank at most three, and 53 have no semidefinite lift
+(\texttt{binary-seven-search/head28.py}).
+For an explicit local check on any positive definite lift of
+determinant \(\delta\), it is enough to test primes dividing
+\(2\delta\) at which \(-\delta\) is a local square: the Hasse invariant
+must equal \((\delta,-1)_p\). Indeed the binary complement of
+determinant class \(\delta\) has Hasse invariant \((b,-\delta)_p\),
+which takes both signs when \(-\delta\) is nonsquare. This completes
+the small-minimum calculation.
+
+\emph{Large determinant.} Write \(d=\det T\). There is a permitted
+\(x\) with \(|x-a/6|\le2\) and \(\gcd(a,x)\) a power of two.
+To see this, when \(3\nmid a\) choose the nearest integer, moving
+one step toward the center from the excluded residue \(x=1\bmod4\)
+if necessary (then \(4\mid a\) and \(|a-6x|\) changes from 2
+to 4). For \(a=6m+3\) choose \(m\) or \(m+1\) prime to \(3\).
+For \(a=6m\) choose \(m\pm1\) prime to \(3\); if the seed exception
+prevents this, \(m\) is even and \(m\pm2\) work with one choice of
+sign. In each case the gcd divides \(|a-6x|\) and is prime to 3
+when this last number is a multiple of 3.
+Consequently
+\[
+             d=Q^2/12-3(x-a/6)^2\ge (Q^2-144)/12>0 .
+\]
+The top block is positive definite and has rank at least one
+at every odd prime. At \(p\mid d,\ p\ne2\), fix \(z\).
+If \((i,j)\) spans the kernel of \(T\bmod p\), the two entries of
+\((i,j)M\) have \(t\)-slopes \(j,-i\). Avoiding at most one residue
+makes this row nonzero and gives rank at least three in \(G\bmod p\).
+At \(p\nmid 2d\) rank below three requires
+\(dL-K=0\bmod p\), where \(K=M^{\mathsf T}\operatorname{adj}(T)M\);
+in particular \(p\mid P=dc-K_{11}-3K_{22}\) and
+\(y\equiv K_{22}/d\bmod p\).
+
+To estimate positive definiteness let \(M_*=TJ\), where
+\(J=\left(\begin{smallmatrix}b_0&b_1\\3b_1&b_0\end{smallmatrix}\right)\),
+and write \(\delta t,\delta z\) for displacement from the corresponding
+parameters of \(M_*\). In the directions \((1,\sigma r)\), \(\sigma=\pm1\),
+the Schur complement has scalar values
+\[
+ \gamma_\sigma=(D/A)_\sigma-
+   (A_\sigma/d)(\delta t+\sigma r\,\delta z)^2 .
+\]
+Indeed \(J(1,\sigma r)^{\mathsf T}=(B/A)_\sigma(1,\sigma r)^{\mathsf T}\)
+and the displacement vector is proportional to \((-\sigma r,1)^{\mathsf T}\).
+When \(\gamma_\pm>0\), solving the quadratic determinant inequality
+for \(y\) gives an open interval of length \(\sqrt{\gamma_+\gamma_-}/3\).
+Under the same condition \(\gamma_+,\gamma_->0\) we have
+\(0<P=d(\gamma_++\gamma_-)/2\le7dS\), since the two embeddings
+of \(D/A\) lie in \([\varepsilon^{-2}S,\varepsilon^2 S]\) with
+product \(S^2\).
+
+Let \(g(B_0)\) be a sufficient number of consecutive integer positions
+to guarantee that at least one avoids all the prescribed residue
+classes, one per distinct odd prime, whenever the product of those
+primes is at most \(B_0\). Choose the nearest \(z\) of the prescribed
+parity and choose
+\(t\) from the \(g(d)\) nearest values of its parity, so that
+\(|\delta z|\le1,\ |\delta t|\le g(d)\). Using the lower bounds on
+\(d,H_\sigma\), we have \(\sqrt{\gamma_+\gamma_-}\ge S-E\)
+whenever \(S>E\), with
+\[
+ E=\frac{45Q(g(d)+2)^2}{Q^2-144}.
+\]
+Hence \(S>E+12g(P)\) provides a suitable \(y\bmod4\). For
+\(S\ge2^{32}\), inclusion-exclusion gives \(g(n)\le1+8n^{1/4}\):
+for primes with product \(\le n\) use
+\(1+\lfloor\prod_p 2p/(p-1)\rfloor\), and compare factors with
+\(p^{1/4}\) (the product of the correction factors for \(p<23\) is
+less than \(8\)). Now \(E\le81\cdot121\) and \(P<16S^3\) by
+\eqref{eq:hermite-reduction}, so \(12g(P)\le12+192S^{3/4}\).
+These bounds give the required strict inequality throughout this
+infinite range.
+
+For \(356\le S<2^{32}\), the same strict inequality holds on all
+17\,246 rational endpoint rectangles used in
+\texttt{binary-six-window/check.py}. Bounds for \(g\) here use the
+smallest possible remaining prime divisors and count coprime
+positions modulo \(3,15,105\). For \(90\le S<356\) a sharper
+test is used. If \(y\) is allowed a class of step \(m\in\{1,2,4\}\)
+and \(g_t,g_y\) bound the lengths needed in the respective progressions,
+the interval is long enough provided
+\[
+ S\left(S-\frac{4Q}{d}(g_t^2+3g_t+3)\right)>(3m g_y)^2 .
+\]
+Indeed, writing \(\gamma_\sigma=(D/A)_\sigma(1-r_\sigma)\),
+the unit bounds on \(H_\sigma\) give
+\(r_++r_-\le 4Q(g_t^2+3g_t+3)/(dS)\).
+The seed table determines permissible steps. For one exceptional
+input class the test also accepts a positive definite lift with
+\(-\det G\) nonsquare in \(\mathbb Q_2\), by the binary-complement
+argument above. When trying further \(x\) with \(T=0\bmod p\),
+exclude the at most two roots of \(\det M=t^2-vt+uz-3z^2\bmod p\);
+invertibility of \(M\) then gives rank four. In the uniform
+gap computation, enumerate the two forbidden classes of any
+exceptional prime first, charging \(p^2\mid d\). For the remaining
+primes, enumerate primes smaller than the trial length that can cover
+at least two new positions; defer singleton positions and assign the
+cheapest unused distinct primes to them. In any covering, deferring
+a prime that covers at most one new position can leave at most one
+extra position to fill. This procedure therefore finds a covering
+of cost at most that of any given covering. When the particular
+head is available, directly test the possible residue masks of its
+actual prime divisors, allowing two classes at each rank-zero prime.
+Taking \(q\le Q<q+1,\ s_0\le S<s_0+1,\ q<4(s_0+1)\), this test
+covers all 231\,952 unit rectangles; 8\,312 require enumerating their
+actual balanced \(a,h\) and coefficient residues
+(\texttt{binary-six-lifts/window.py}). All finite endpoints in these
+tests are compared using integer or rational arithmetic.
+\end{proof}
+
+Combining \eqref{eq:hermite-reduction} with
+Proposition~\ref{prop:unbounded-ranges}, a representable form still
+requiring a six-square proof has a balanced, norm-minimal first
+coefficient and satisfies
+\begin{equation}\label{eq:window}
+                1200<\mu<129\,600,\qquad Q/4\le S<90 .
+\end{equation}

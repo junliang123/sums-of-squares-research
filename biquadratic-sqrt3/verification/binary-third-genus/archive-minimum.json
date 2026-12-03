@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checked_heads": 801,
+  "all_targets": 1590217,
+  "minimum_is_head": 1388759,
+  "in_true_numeric_window": 1574167,
+  "full_minimum_stream_sha256": "cd12988d8140cd8b755ff7b92081bacdfebef898a3598ffd95c0b9d4d141d8eb",
+  "witness_archive_sha256": "3b2df04a90e20b01336fd3458fcc8028cfcfdb58b5ac5bebb0adc7315e6f798a",
+  "minimum_source_sha256": "e2b45348be8d9d031d98624551ea438554c8353eccf50f4cb6dee67ac1b5086a"
+}

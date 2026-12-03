@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "per_head_counts_sha256": "f1d590b18e9ba5f5d024387dc850c9ef68a522fe832eb19c63d8e814f5ec4197",
+  "input_sha256": "36cdc4acb0bb9aa77305ca79a364f27f5d8fc4d4d026080b5980888f98b96331",
+  "recount_cpp_sha256": "f67d0cee795ec7cf9ac1b1b9de6d72f8133a53c2e263ff6ab440a6744a537a63",
+  "script_sha256": "ea2905072feee08f4c78dd06169906a4f326421febdb4de7169587553c062152",
+  "heads": 245,
+  "covered": 245177148,
+  "shorter": 166552258
+}

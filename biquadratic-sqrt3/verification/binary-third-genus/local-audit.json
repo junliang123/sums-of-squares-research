@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "all_d": 10800,
+  "square_d": 103,
+  "nonsquare_length_costs": 80074,
+  "ordered_sha256": "d2ac7f5ef8d5920d132f8d312716a336bd2b3735cf85f1e3b986acc50a351880",
+  "production_source_sha256": "bbd44a311091522352a38a7269844844bcb4732add12e6cb37bcb0f081b30752",
+  "audit_source_sha256": "e0483ff5ba5f51548feca5fd30861e2c31c1ee645dc0a1d54dc625c895961b5a"
+}

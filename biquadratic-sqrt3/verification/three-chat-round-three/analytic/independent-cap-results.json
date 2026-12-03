@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Every cap is checked on its entire interval down to the exact Hermite bound; finite rays are audited separately.",
+  "script_sha256": "b56a2a9698744cd3d6d6cfcbf13cac7c0569a3ec719549125102cbc4dd20b45b",
+  "cpp_sha256": "97dd94deba8a41aa55680110d84d4e2ab77b76d7e50f2b0e279532cb3eae6b2a",
+  "table_sha256": "49494e5eea6cd9009b893eabda157846e843efe13681ec7c114b2e4f97636626",
+  "seed_sha256": "eb3574627372522b95b50d66adcb7671ea5c4bfc81fa3e103c00d5200767c0a1",
+  "nonsquare_costs": 80074,
+  "costs_sha256": "d2ac7f5ef8d5920d132f8d312716a336bd2b3735cf85f1e3b986acc50a351880",
+  "summary": "PASS unique heads 24652, dyadic head classes 788864, direct scalar cases 12992, geometric one-band 766382, geometric subdivided 9490, CRT t-gap patterns 5129"
+}

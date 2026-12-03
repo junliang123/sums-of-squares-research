@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "sample_direct_reconstruction": [
+    {
+      "A": [
+        53,
+        10
+      ],
+      "residues": 343,
+      "individual_integral_witnesses": 358
+    },
+    {
+      "A": [
+        311,
+        42
+      ],
+      "residues": 12717,
+      "individual_integral_witnesses": 13194
+    },
+    {
+      "A": [
+        712,
+        356
+      ],
+      "residues": 16009,
+      "individual_integral_witnesses": 18298
+    }
+  ],
+  "five_row_slices": 50022159,
+  "all_six_row_head_slices": 616811592,
+  "additional_five_row_slices": 2416640,
+  "union_ordered_slices": 619228232,
+  "syntactic_denominator": 1608024798,
+  "certified_nonempty_five_row_slices": 102958,
+  "sha256": {
+    "minimum.py": "e2b45348be8d9d031d98624551ea438554c8353eccf50f4cb6dee67ac1b5086a",
+    "minimum_check.py": "604b9d4fd89325b08fe21f1cce05fa01b229f5e0928fa1e3a5e3f728f5d07888",
+    "minimum-results.json": "9ffee3d435286a749ac261a434e594ebe5b27dca9911de62eef6936822709dc7",
+    "peeling.py": "3fb763b9573a1ea89066d376a2733a5d9b0371b493c796faeb77e7e99a505f79",
+    "peeling.json": "4961b1cf80b60f04550d770ca81cdb2843fded98e2d12dd44378b20c546e2a5b",
+    "square_heads.py": "53f01ca5881da7b702d8c9f60b19201ac7a2d71ce2d7a9b99787293f0189eb74",
+    "square-heads.json": "f757db9ebce0e82a3168031eb39bacea51b4e48faef79900a88637652731d98f",
+    "local_audit.py": "e0483ff5ba5f51548feca5fd30861e2c31c1ee645dc0a1d54dc625c895961b5a",
+    "local-audit.json": "9bdb1e89c420f3647c7763965815953114d548d8136caf12861aaa7be62a32a6",
+    "archive_minimum.py": "beba750d43181962ca253a4359ec2e1732353e4e11371951906b67c1a00c3e25",
+    "archive-minimum.json": "f39a9761773adeb4fb4cb1fd651ede56583a968d7d4372405f12098bbe2b360d",
+    "summary.py": "544fba356b5e729765b25236cacfd4ad1e99712eafb2a4a615dcbc4792eb1e64"
+  }
+}

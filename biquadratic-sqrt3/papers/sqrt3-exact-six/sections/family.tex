@@ -1,0 +1,214 @@
+\section{A six-square obstruction and its specializations}\label{sec:family}
+
+\subsection{A binary form of length six}
+
+Put \(r=\sqrt3\). Dombek's six-square construction
+\cite[Proposition~3.10]{Dombek2026} leads, on replacing the two
+specialized arguments by variables, to the form
+\[
+ F_0(X,Y)=(7+2r)X^2+2(5+r)XY+(10+2r)Y^2 .
+\]
+
+\begin{lemma}\label{lem:family-witness}
+The length of \(F_0\) as a sum of squares of \(R\)-linear forms is six.
+\end{lemma}
+
+\begin{proof}
+The six forms \(X,Y,Y,X+Y,(1+r)(X+Y),X-rY\) have the required square
+sum. Suppose a representation by at most five forms exists. Pad it with
+zero rows and write its columns as \(\alpha_i=p_i+q_ir\) and
+\(\beta_i=u_i+v_ir\), for \(1\le i\le5\). The first diagonal entry gives
+\(\sum(p_i^2+3q_i^2)=7\) and \(\sum p_iq_i=1\). If \(\sum q_i^2=1\),
+the unique nonzero \(q_i\) equals its \(p_i\), and the remaining \(p_i\)
+have square sum three. If \(\sum q_i^2=2\), a single \(p_i\) is
+nonzero and equals the \(q_i\) in that position. These exhaust the
+possibilities. Permutations and simultaneous sign changes of rows reduce
+the first column to
+\[
+ (1+r,1,1,1,0)\qquad\text{or}\qquad(1+r,r,0,0,0).
+\]
+The second diagonal entry requires
+\[
+ m=\sum v_i^2\in\{1,2,3\},\qquad \sum u_i^2=10-3m,\qquad
+ \sum u_iv_i=1.
+\]
+In particular each \(v_i\) is \(0\) or \(\pm1\).
+
+For the first column \((1+r,1,1,1,0)\), the cross coefficient gives
+\(\sum_{i=1}^4u_i+3v_1=5\) and \(u_1+\sum_{i=1}^4v_i=1\).
+If \(m=3\), the first left side is at most four.
+If \(m=2\), then \(\sum u_i^2=4\). A single entry \(\pm2\) would
+make \(\sum u_iv_i\) even, so four entries are \(\pm1\).
+The first cross equation forces \(v_1=1\) and \(\sum_{i=1}^4u_i=2\),
+hence \(u_5=0\) by parity. If the other nonzero \(v_i\) is \(v_5\),
+the second cross equation gives \(u_1=0\). Otherwise the dot product
+\(\sum u_iv_i\) is even. If \(m=1\) and \(v_1\ne0\), the dot product
+gives \(u_1=v_1\), contradicting the second cross equation. Thus
+\(v_1=0\) and \(\sum_{i=1}^4u_i=5\). By Cauchy's inequality the first
+four \(u_i\) use the entire square sum seven. Their differences from
+one have sum and square sum both equal to one. The four entries are
+therefore \(2,1,1,1\) in some order. The unique nonzero \(v_i\) must
+then be \(1\) at a position in \(\{2,3,4\}\), contradicting
+\(u_1+\sum_{i=1}^4v_i=1\).
+
+For the column \((1+r,r,0,0,0)\), the cross equations are
+\(u_1+3(v_1+v_2)=5\) and \(u_1+v_1+u_2=1\).
+Since \(u_1^2\le10\), the only choices for
+\((v_1,v_2;u_1,u_2)\) are \((1,0;2,-2)\), \((0,1;2,-1)\),
+and \((1,1;-1,1)\). The first uses eleven units of the budget
+\(\sum(u_i^2+3v_i^2)=10\). Each other choice uses eight, forcing
+\(v_3=v_4=v_5=0\), and gives \(\sum u_iv_i=-1\) or \(0\).
+This exhausts both possible first columns.
+\end{proof}
+
+\subsection{The relative basis and the upper bound}
+
+Let \(s>1\) be squarefree with \(3\nmid s\), and write
+\(K_s=\mathbb Q(r,\sqrt{s})\), \(\mathcal O_s=\mathcal O_{K_s}\).
+For \(s\equiv1,3,2\pmod4\), respectively, choose
+\[
+ \eta=\frac{1+\sqrt s}{2},\qquad
+ \eta=\frac{r+\sqrt s}{2},\qquad
+ \eta=\frac{(1+r)\sqrt s}{2}.
+\]
+Then \(1,\eta\) is a relative integral basis over \(R\). Indeed, in the
+standard absolute integral bases \cite[\S2.1]{KRS2022}, the first two
+vectors can be taken to be \(1,r\), and the last pair in the three cases
+is \((\eta,r\eta)\), \((\eta,r\eta-1)\), or \((r\eta-\eta,\eta)\).
+Thus \(1,r,\eta,r\eta\) is an integral basis in every case.
+
+If \(z=\sum_i(a_i+b_i\eta)^2\) in \(\mathcal O_s\), lift it to
+\(\sum_i(a_i X+b_iY)^2\) over \(R\). Specializing a shortest
+representation of this binary form at \((1,\eta)\) gives
+\begin{equation}\label{eq:family-upper}
+ P(\mathcal O_s)\le g_R(2).
+\end{equation}
+This is the rank-two case of \cite[Proposition~7.5]{KRS2022}. Indeed,
+the same upper bound applies to any order containing \(R\) in a
+quadratic extension of \(\mathbb Q(\sqrt3)\), since such an order is
+a finite torsion-free \(R\)-module of rank two and \(R\) is a PID.
+For the reverse inequality in the stated range we construct, or invoke,
+a witness of scalar length six.
+
+\subsection{Recovering the Gram coefficients after specialization}
+
+Interchange the variables of \(F_0\), obtaining \(G=AX^2+2BXY+CY^2\),
+where
+\[
+ (A,B,C)=(10+2r,\,5+r,\,7+2r),\qquad D=AC-B^2=54+24r.
+\]
+Both embeddings of \(D\) are positive. For \(u\in R\) put
+\(\theta=\eta+u\). Write \(\eta^2=\tau\eta+\kappa\). In the three
+cases above the pairs \((\tau,\kappa)\) are, respectively,
+\[
+ (1,(s-1)/4),\qquad(r,(s-3)/4),\qquad(0,s+(s/2)r).
+\]
+Then \(1,\theta\) is another relative integral basis, and
+\(\theta^2=T\theta+k\) with \(T=\tau+2u\) and \(k=\kappa-\tau u-u^2\).
+If \(G(1,\theta)=\sum_i(a_i+b_i\theta)^2\), set
+\[
+ U=\sum_i a_i^2,\qquad W=\sum_i a_ib_i,\qquad
+ V=\sum_i b_i^2,\qquad \Delta=V-C.
+\]
+Comparison of the two coefficients gives
+\begin{equation}\label{eq:family-gram}
+ U=A-k\Delta,\qquad 2W=2B-T\Delta,\qquad V=C+\Delta .
+\end{equation}
+This use of the positive semidefinite Gram interval and simultaneous
+translation in the real embeddings is related to the method of
+Kala, Kim and Lee \cite[Lemmas~4.2, 5.1 and Proposition~5.2]{KKL2025}.
+
+In all three cases \(\Delta\in 2R\). For odd \(s\), \(T\bmod 2R\) is
+either \(1\) or \(r\), both units, and \(T\Delta\in2R\) by
+\eqref{eq:family-gram}. For even \(s\), the \(r\)-coefficient of every
+square in \(R\) is even. Hence \(\Delta\bmod 2R\) and
+\((A-U)\bmod 2R\) both lie in \(\mathbb F_2\). The \(r\)-coefficient of
+\(k=s+(s/2)r-u^2\) is odd, so \(k\Delta=A-U\) forces
+\(\Delta\bmod 2R=0\).
+
+At a real embedding of \(R\), write the two images of \(\theta\) as
+\(c-d,c+d\), with \(d>0\). Thus \(T=2c\), \(k=d^2-c^2\) at this
+embedding. Positive semidefiniteness gives \(f(\Delta)\ge0\), where
+\begin{equation}\label{eq:family-interval}
+ \begin{aligned}
+ f(t)&=(A-kt)(C+t)-(B-ct)^2=D+Et-d^2t^2,\\
+ E&=D/C+C\big((c+B/C)^2-d^2\big).
+ \end{aligned}
+\end{equation}
+The set \(f(t)\ge0\) is a closed interval containing zero in its
+interior. We choose \(u\) so that the two such intervals contain no
+simultaneous image of a nonzero \(\Delta\in2R\).
+
+\begin{proposition}\label{prop:family-large}
+For each admissible \(s\ge400\), there is a translation \(u\in R\)
+such that \(G(1,\eta+u)\) has length six in \(\mathcal O_s\).
+\end{proposition}
+\begin{proof}
+Use subscripts \(+\) and \(-\) for \(r\mapsto r,-r\).
+For odd \(s\), \(d_+=d_-=\sqrt{s}/2\).
+For even \(s\), \(d_+=(1+r)\sqrt{s}/2\) and
+\(d_-=(r-1)\sqrt{s}/2\). Let \(c_\sigma^0\) be the midpoint of the two
+images of \(\eta\) above the embedding \(\sigma\).
+For any \(v_+,v_-\in\mathbb R\), rounding
+\((v_++v_-)/2\) and \((v_+-v_-)/(2r)\) to integers \(a,b\)
+gives \(u=a+br\) with \(|u_\sigma-v_\sigma|\le H=(1+r)/2\).
+Apply this with \(v_\sigma=d_\sigma-B_\sigma/C_\sigma-c_\sigma^0\).
+Then \(c_\sigma+B_\sigma/C_\sigma=d_\sigma+e_\sigma\) with
+\(|e_\sigma|\le H\), and \eqref{eq:family-interval} gives
+\[
+ |E_\sigma|\le(D/C)_\sigma+C_\sigma(2Hd_\sigma+H^2).
+\]
+Use \(17/10<r<9/5\) and \(H<7/5\). At the positive embedding
+\(D_+<100,\ C_+<11,\ (D/C)_+<14\).
+At the negative embedding \(D_-<14,\ C_-<18/5,\ (D/C)_-<4\).
+Consequently \(|E_+|<36+31d_+\) and \(|E_-|<12+11d_-\).
+Here \(d_+\ge10\) and \(d_->7\), so
+\[
+ \begin{aligned}
+ f_+(\pm4)&<244+124d_+-16d_+^2<0,\\
+ f_-(\pm2)&<38+22d_--4d_-^2<0 .
+ \end{aligned}
+\]
+The right sides are decreasing on the respective ranges and are already
+negative at \(10\) and \(7\). It follows that
+\(|\Delta_+|<4,\ |\Delta_-|<2\).
+Write \(\Delta=2(p+qr)\). Then \(4r|q|<6\), hence \(q=0\), and
+\(2|p|<2\), hence \(p=0\). Equation~\eqref{eq:family-gram} now
+recovers the Gram triple of \(G\) from every scalar representation.
+Lemma~\ref{lem:family-witness} supplies the lower bound, and the
+six displayed linear forms, with variables interchanged, give equality.
+\end{proof}
+
+\begin{corollary}\label{cor:sqrt3-family}
+For every squarefree \(s>14\) with \(3\nmid s\),
+\(P(\mathcal O_{\mathbb Q(\sqrt3,\sqrt s)})=6\).
+\end{corollary}
+
+\begin{proof}
+The binary upper bound and \eqref{eq:family-upper} apply throughout.
+For \(s\ge400\) use Proposition~\ref{prop:family-large}. In the range
+\(14<s<400\), Dombek's Propositions~3.10--3.12 \cite{Dombek2026}
+give the six-square lower bound for all odd admissible parameters
+(including a separate witness for \(29\)), and for all even admissible
+parameters except \(170,178,230,238,362\).
+
+For these five parameters take \(u\) from the following table, where
+\((a,b)\) denotes \(a+br\). The entries follow by substituting
+\(k=s+(s/2)r-u^2\) and \(c=u\) in \eqref{eq:family-interval}.
+\[
+\begin{array}{r|r|r|r}
+s&u& f(-2)&f(2)\\ \hline
+170&(-12,-4)&(-798,-434)&(-454,-198)\\
+178&(11,4)&(-808,-410)&(-508,-254)\\
+230&(7,8)&(-1240,-630)&(-492,-242)\\
+238&(7,8)&(-1112,-558)&(-684,-346)\\
+362&(-17,-5)&(-910,-390)&(-1878,-1010)
+\end{array}
+\]
+Each endpoint \((a,b)\) satisfies \(a<0\) and \(a^2>3b^2\), so both
+its real images are strictly negative. Thus \(|\Delta_\sigma|<2\)
+at both embeddings. Since \(\Delta=2(p+qr)\), subtraction of the
+two images gives \(4r|q|<4\), and then \(2|p|<2\).
+Again every scalar representation recovers the Gram triple, proving
+the lower bound for the five remaining fields.
+\end{proof}

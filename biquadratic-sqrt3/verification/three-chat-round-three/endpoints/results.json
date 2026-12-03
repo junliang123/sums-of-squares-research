@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "script_sha256": "c96fc67e6a649ac0665dfb868ad34a3e9b072756ea0f5486575b1250e4983f10",
+  "all_heads": 24652,
+  "rational_heads": 325,
+  "nonrational_heads": 24327,
+  "rationalized_boundary_classes": 2592,
+  "validated_endpoints": 906018,
+  "certified_interval_stream_sha256": "1653a80f4014e1538d36c51d932ffdf5f9074c63334fc9843d21b62013859cc5",
+  "shared_input_sha256": {
+    "verification/binary-third-local/head-cutoffs-refined.txt": "49494e5eea6cd9009b893eabda157846e843efe13681ec7c114b2e4f97636626",
+    "verification/binary-third-local/check.py": "bbd44a311091522352a38a7269844844bcb4732add12e6cb37bcb0f081b30752",
+    "verification/binary-six-lifts/window.py": "cbecec80c16f84c1a0b70c085f56190005527824b867776ec3cea8fd2a2894a4",
+    "verification/binary-six-lifts/check.py": "4810ca21b8936be91d916b36483f8dee1cae01a6b01c2aebc407d03e38ce17fe"
+  },
+  "scope": "Recomputed real endpoint inequalities and dyadic subboxes; shares head options, prime gap tables and dyadic seeds with the production verifier."
+}

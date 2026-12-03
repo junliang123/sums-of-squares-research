@@ -1,6 +1,6 @@
 # 全实双二次数域整数环中的平方和
 
-对全实双二次数域 $K$，令 $P(\mathcal O_K)$ 为其整数环中每个可表示的平方和所需最少平方项数的上确界。本目录研究哪些域满足 $P(\mathcal O_K)\le 5$，以及含 $\sqrt3$ 的域族最终取值为 6 还是 7。证明稿使用中文，早期六平方下界另有英文 LaTeX 稿。
+对全实双二次数域 $K$，令 $P(\mathcal O_K)$ 为其整数环中每个平方和所需最少项数的上确界。本目录包含含 $\sqrt3$ 的域族的精确值定理，以及较早的五平方分类。[精确值论文 PDF](papers/sqrt3-exact-six/sqrt3-exact-six.pdf) · [LaTeX 源码与复算说明](papers/sqrt3-exact-six/) · [中文完整证明](research/open-directions/binary-third-exact-six.md)
 
 ## 五平方分类
 
@@ -8,12 +8,11 @@
 
 ## 根号三族的最终值
 
-令 $R=\mathbb Z[\sqrt3]$，令 $g_R(2)$ 为可表示的二元型所需最少线性型平方项数的上确界。对于无平方因子且 $3\nmid s$ 的整数 $s\ge 4\,631\,891\,364$，已得
-$$P(\mathcal O_{\mathbb Q(\sqrt3,\sqrt s)})=g_R(2)\in\{6,7\}.$$
+令 $R=\mathbb Z[\sqrt3]$。每个可写为整线性型平方和的二元型都至多需要六项，且有固定型恰需六项。对所有平方自由、$3\nmid s$ 的整数 $s>14$，有
 
-若有需要七项的可表示正定二元型，其非零表示值的最小范数 $\mu$ 与 Gram 行列式 $D$ 必须满足
-$$1200<\mu<129600,\qquad \mu^2/16\le N(D)<8100\mu.$$
-剩余范围有显式整系数界和逐型判定程序，尚未穷尽。找到一个确需七项的可表示型将确定最终值为 7；排除全部这样的型将确定为 6。[稳定性与判定范围](research/open-directions/binary-six-explicit-window.md) · [逐型判定程序](verification/binary-six-window/decide.py) · [本轮审读与计算范围](audits/open-directions/binary-six-final-round.md)
+$$P(\mathcal O_{\mathbb Q(\sqrt3,\sqrt s)})=g_R(2)=6.$$
+
+证明先约化两个无界范围，再对 24,652 个首项的 788,864 个余类给出局部门槛。门槛以下的 1,590,217 个候选由 1,230,509 条证书覆盖。独立程序按相反顺序计数并核对证书。数域下界同时使用专化证明、Dombek 已发表的有限参数结果以及五个补充参数的显式证书。[审读与完整复算命令](audits/open-directions/binary-third-round.md) · [门槛表](verification/binary-third-local/head-cutoffs-refined.txt) · [射线证书](verification/binary-third-cover/witnesses.bin.gz)
 
 ## 证明与证据
 
@@ -37,4 +36,4 @@ python -B verification/k313-classification/check_release.py
 python -B verification/binary-seven-search/head28.py
 ```
 
-材料取自 2026 年 12 月 2 日的研究检查点 `a0670c057bd9`。历史稿中的范围反映写作时的结果；现状见上面的分类定理和显式有限范围。两份早期 JSON 的本机路径已改为可移植名称。
+早期资料取自 2026 年 12 月 2 日的数学检查点，论文和证书来自 12 月 3 日的验收版本。[固定的论文与证书归档](https://github.com/junliang123/sums-of-squares-research/tree/sqrt3-exact-six-v1/biquadratic-sqrt3)保留该次发布的文件。

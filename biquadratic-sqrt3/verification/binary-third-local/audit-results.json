@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "heads": 24652,
+  "distinct_head_determinants": 10799,
+  "nonsquare_cost_checks": 80068,
+  "periodic_gap_checks": 5129,
+  "remaining_heads": 801,
+  "remaining_classes": 12013,
+  "maximum_remaining_mu": 22200,
+  "exclusive_determinant_norm_limit": 33766200,
+  "source_sha256": "3d6958257886852000624a46d3df0de3185ae004c65bf175e50b0fbc8a6316dd",
+  "cpp_sha256": "10a000ac2b501f6a0f4a3dd9697b1ebcb5b9135a3eeb27adaf57c56be2a239b4",
+  "table_sha256": "49494e5eea6cd9009b893eabda157846e843efe13681ec7c114b2e4f97636626"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "saved certificates, disjointness, independent full cardinality and true minima",
+  "heads": 801,
+  "rays": 1230509,
+  "covered": 1590217,
+  "actual_minimizing_head": 1388759,
+  "script_sha256": "cd6a6bd7c795b038587a0781568d81c7df38c19343c857883f9d7eec1584b867",
+  "archive_sha256": "3b2df04a90e20b01336fd3458fcc8028cfcfdb58b5ac5bebb0adc7315e6f798a",
+  "ray_checker_sha256": "0956d810b6e5f04b351b983e5aa80a0b752306de4172e5a8a5bf2e013e5409d7",
+  "independent_count_sha256": "019eb6b922e553d599717f115e20b81630247375bc2de67306ade2b9d58dddf1",
+  "head_data_sha256": "6d83745d83ecb2e5d2c8ecd7528ba457e0438db88167c00788c08c7e2a454cdc",
+  "local_cutoffs_sha256": "49494e5eea6cd9009b893eabda157846e843efe13681ec7c114b2e4f97636626"
+}

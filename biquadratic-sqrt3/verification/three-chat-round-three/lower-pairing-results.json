@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "script_sha256": "b7cfd56480cd001aac54349c6f23b332afb3ffd47216e1d774320146e2ce40a8",
+  "target_coefficients_a_h_u_v_c_e": [
+    10,
+    1,
+    5,
+    1,
+    7,
+    1
+  ],
+  "distinct_single_rows_including_zero": 128,
+  "two_rows": 2022,
+  "three_rows": 7792,
+  "at_most_five": false,
+  "six_witness": [
+    [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      0,
+      -1,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      0
+    ]
+  ]
+}

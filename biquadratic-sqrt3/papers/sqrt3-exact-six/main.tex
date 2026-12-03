@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,left=29mm,right=29mm,top=27mm,bottom=29mm]{geometry}
+\usepackage[hidelinks,unicode]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[1]
+\emergencystretch=1.5em
+\raggedbottom
+\title[Six squares over the integers of $\mathbb Q(\sqrt3)$]{Six squares over $\mathbb Z[\sqrt3]$ and the\\ Pythagoras numbers of biquadratic integer rings}
+\author{Junliang Li}
+\address{Beijing University of Technology, Beijing, China}
+\thanks{Junliang Li and Chengwei Cui share first authorship.}
+\author{Chengwei Cui}
+\address{Capital Normal University, Beijing, China}
+\date{December 3, 2026}
+\subjclass[2020]{Primary 11E25; Secondary 11E12, 11E39, 11R16}
+\keywords{Sums of squares of linear forms, quadratic Waring problem, Pythagoras number, real biquadratic field}
+\hypersetup{pdftitle={Six squares over Z[sqrt(3)] and the Pythagoras numbers of biquadratic integer rings},pdfauthor={Junliang Li and Chengwei Cui},pdfsubject={A computer-assisted proof of the binary quadratic Waring number and its biquadratic specialization}}
+\begin{document}
+\begin{abstract}
+Every binary quadratic form over $\mathbb Z[\sqrt3]$ that is a sum of squares of integral linear forms is a sum of six such squares, and six are necessary for an explicit form.
+This determines the real quadratic case left open by Kr\'asensk\'y and Yatsyna.
+For every squarefree integer $s>14$ with $3\nmid s$, the ring of integers of $\mathbb Q(\sqrt3,\sqrt s)$ consequently has Pythagoras number exactly six.
+The upper bound is computer-assisted. We lift the binary forms to integral Gram matrices, use local embeddings to cover the unbounded ranges, and reduce the remaining positive-definite forms to a finite region.
+Integral certificates cover this region, and a second enumeration verifies their completeness. For the field lower bound we specialize a fixed form and recover its Gram coefficients from its value.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Let $R=\mathbb Z[\sqrt3]$. A representation of a binary form $F$ over $R$ of length $m$ is an identity
+\[
+             F(X,Y)=\sum_{j=1}^{m}(a_jX+b_jY)^2,\qquad a_j,b_j\in R.
+\]
+Write $g_R(2)$ for the least number of squares sufficient for every form admitting some such representation. For a ring $A$, its Pythagoras number $P(A)$ measures the corresponding length for elements of $A$. The two questions are linked here by the relative integral basis of a biquadratic extension.
+
+\begin{theorem}\label{thm:main}
+One has $g_{\mathbb Z[\sqrt3]}(2)=6$. Moreover, if $s>14$ is squarefree and $3\nmid s$, then
+\[
+           P\bigl(\mathcal O_{\mathbb Q(\sqrt3,\sqrt s)}\bigr)=6 .
+\]
+\end{theorem}
+
+Kr\'asensk\'y and Yatsyna determined the lattice invariant $G(2)$ for every real quadratic field except $\mathbb Q(\sqrt3)$ and predicted the value six in this remaining case \cite[Theorem~1.4 and the ensuing discussion]{KY}. The ring $R$ is a principal ideal domain, so its lattices are free and the binary invariants $G_R(2)$ and $g_R(2)$ agree. The earlier upper bound was seven \cite[Lemma~5.1]{KY}.
+On the scalar side, Kr\'asensk\'y, Ra\v ska and Sgallov\'a studied the lengths of sums of squares in biquadratic integer rings \cite{KRS2022}. Dombek gave six-square candidates and established lower bounds in specified ranges; his Remark~3.9 singles out the family containing $\sqrt3$ \cite{Dombek2026}. The fixed form used below comes from his Proposition~3.10. Our \href{https://github.com/junliang123/sums-of-squares-research/tree/snapshot-2026-12-02/biquadratic-sqrt3/papers/biquadratic-sums-of-squares/v2-authored}{earlier manuscript} used it to produce six-square values for $s\ge 10000$. Specializing a binary identity can shorten its length, so the scalar lower bound requires a separate argument.
+
+For the upper bound, start at a vector minimizing the absolute norm of the value of $F$. A lift records the integer coordinates of both columns of a representation and leaves four integer entries free. If the resulting Gram matrix embeds in the standard six-dimensional integral lattice, these columns represent $F$ in six squares. The Hermite--Humbert bound relates the minimum to the determinant. It leaves a bounded region after the small-minimum and large-determinant arguments in Section~\ref{sec:reduction}.
+
+The finite proof has two parts. A local calculation assigns each normalized leading coefficient and congruence class a threshold. Below those thresholds, the last coefficient ranges over disjoint arithmetic progressions. On any one progression a single Gram certificate continues to work as the last coefficient increases. A second enumeration reverses the order of variables and counts the target set for each leading coefficient. This supplies an exhaustion test independently of the search for certificates. Section~\ref{sec:certificates} gives the inequalities and the verification rules. The field argument then uses positivity at both real embeddings to recover the Gram matrix of a hypothetical shorter representation.
+
+\input{sections/reduction}
+\input{sections/certificates}
+\input{sections/family}
+
+\section*{Computational supplement}
+The \href{https://github.com/junliang123/sums-of-squares-research/tree/sqrt3-exact-six-v1/biquadratic-sqrt3}{archived supplement (release \texttt{sqrt3-exact-six-v1})} contains the exact cutoff table, compressed witness data, generator, and independent recount. The source uses Python~3 and a C++17 compiler. Starting in the \texttt{biquadratic-sqrt3} directory, the following commands regenerate the thresholds, replay the stored integral certificates, check the five-row obstruction, and compare the release records.
+\begin{verbatim}
+python -B verification/binary-third-local/refine.py
+python -B verification/binary-third-cover/replay.py --jobs 4
+python -B verification/binary-third-cover/lower.py
+python -B verification/binary-third-cover/release.py
+\end{verbatim}
+The table has 24,652 rows. The witness archive has 801 leading-coefficient blocks. After the eight ASCII bytes \texttt{SQ6RAY01} and a four-byte block count, each block gives $(a,h)$ as two unsigned 16-bit integers and a four-byte record count. Each record stores $(u,v,c,e,\text{length},x,y,z,t)$ in signed 16-bit integers, in little-endian order before gzip compression. Replaying a record verifies its matrix and its interval; agreement of disjoint validated intervals with an independently computed cardinality proves coverage. The hashes in the supplement identify the inputs to these checks.
+
+\section*{Use of generative AI}
+OpenAI's Codex assisted with mathematical exploration, drafting, generating verification programs, and reviewing arguments and computations. The exact certificates and the source of the checks accompany this preprint for independent examination.
+
+\input{references}
+\end{document}
