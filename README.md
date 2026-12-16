@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**多二次塔的 3/2 次幂条件。** 设此前出现过的不同素数之积为 $Q$。当每层新增素数之积最终至少为 $\kappa Q^{3/2}$，其中 $\kappa>0$ 固定，仍可在选出的 $D$ 次子域中构造长度 $\gg D^2/(\log D)^2$ 的平方和，且在整个塔中表示唯一。例子表明即使更换生成元，有些域也达不到任何更高的固定指数。[十页英文稿](infinite-multiquadratic/papers/mq-square-boundary/mq-square-boundary.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-three-halves.md) · [证明依赖和核验](infinite-multiquadratic/audits/mq-square-boundary/review.md)
+
 **多二次塔的增长条件进一步放宽。** 在每层新增素数的乘积最终至少为此前总素数积的某个固定 $2+\epsilon$ 次幂时，可以找到近二次长度的唯一平方和。另一判据允许快速增长只出现在有限区间中，并对区间之后另设下界。两个例子说明这两条判据即使更换生成元仍互不包含。[十页英文稿](infinite-multiquadratic/papers/mq-local-selection/mq-local-selection.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-above-square.md) · [适用范围与核验](infinite-multiquadratic/audits/mq-local-selection/review.md)
 
 **当旧素数可以反复出现时。** 若逐层新增的素数乘积满足可求和条件，则每个指定的有限指数子域内都有近二次长度的平方和，允许在整个原域内重新表示。适用于每个旧素数块上都会出现全部组合的例子。结论限于可选择的子域，尚待独立评审。[八页英文稿](infinite-multiquadratic/papers/mq-overlap-descent/mq-overlap-descent.pdf) · [中文定理](infinite-multiquadratic/research/open-directions/mq-finite-masks.md) · [满投影例子](infinite-multiquadratic/research/open-directions/mq-full-projections.md) · [审读与复算](infinite-multiquadratic/audits/mq-overlap-descent/review.md)

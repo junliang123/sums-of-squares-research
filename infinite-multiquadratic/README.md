@@ -2,6 +2,22 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 3/2 次幂增长下的唯一平方和
+
+记 $P_i$ 为第 $i$ 层新增素数之积，$Q_i=P_1\cdots P_i$。若存在固定 $\kappa>0$ 使 $P_i\ge\kappa Q_{i-1}^{3/2}$ 最终成立，则对每个充分大的二幂 $D$，任一给定有限指数子域内都有无穷多个可选的 $D$ 次域 $F$，满足
+
+$$
+P(\mathcal O_F)\gg D^2/(\log D)^2.
+$$
+
+在每个这样的 $F$ 内都能选择上述数量的整元。任意子集的平方和即使到了全塔也仍有唯一表示，允许置换、变号和增删零项。因此子集大小就是最短长度。定量结论使用项目的唯一 Gram 矩阵定理，常数很小，整体尚待独立外审。
+
+- [十页英文稿](papers/mq-square-boundary/mq-square-boundary.pdf) · [TeX](papers/mq-square-boundary/main.tex) · [中文主证明](research/open-directions/mq-three-halves.md)
+- [较短的二次幂证明](research/open-directions/mq-square-boundary.md) · [短平移及互素条件](research/open-directions/mq-short-shift.md) · [四种分母支撑的配对](research/open-directions/mq-four-masks.md) · [首跳估计](research/open-directions/mq-first-jump.md)
+- [不能靠换基提高增长指数的域](research/open-directions/mq-critical-examples.md) · [证明审查与六项核验](audits/mq-square-boundary/review.md)
+
+新条件扩大了下节第一条判据的适用范围。下节的区间判据仍有独立用途。一般无限实多二次域内能否达到相同的近二次长度，仍待研究。
+
 ## 2026 年 12 月 17 日 · 两条扩大适用范围的判据
 
 设 $K$ 是无限实多二次域，$P_i$ 是第 $i$ 个生成根式首次引入的素数之积，$Q_i=P_1\cdots P_i$。本轮给出两个可分别使用的充分条件。
