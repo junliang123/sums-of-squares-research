@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**已知 Gram 矩阵下的逐组去分母。** 即使竞争者可用的根式项数无界，也能在一批指定方向上保留精确长度。一个应用只用越来越多枚素数的整块乘积选域，却允许竞争表示使用所有正整数的平方根。另有最短长度为二且同时有八项表示的反例。[八页英文稿](infinite-multiquadratic/papers/mq-gram-descent/mq-gram-descent.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-gram-descent.md) · [反例](infinite-multiquadratic/audits/mq-gram-descent/local.md) · [复核](infinite-multiquadratic/audits/mq-gram-descent/review.md)
+
 **筛选平移量与同尺度根式。** 在若干大小相近的根式可能相互干扰时，先选出对全部竞争表示都适用的区间，再排除少数平移位置。符合条件的 $D$ 次域可以保留全部 $D$ 个输入位置。另给固定格点破坏最短表示唯一性的反例。[十一页英文稿](infinite-multiquadratic/papers/mq-negative-shift/mq-negative-shift.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-negative-shift.md) · [正负偏移例](infinite-multiquadratic/audits/mq-negative-shift/sign.md) · [复核](infinite-multiquadratic/audits/mq-negative-shift/review.md)
 
 **多二次域中只检验单个素数和素数对。** 在一个交替型秩有界时，比较含指定素数的平方类就能判定相应的有界元素能否一起降回有限层。通过抽取和不动域合并，这给出所选子域中近二次的平方长度下界。另有全局秩无界时的正例和反例。[九页英文稿](infinite-multiquadratic/papers/mq-walsh-descent/mq-walsh-descent.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-walsh-descent.md) · [反例](infinite-multiquadratic/research/open-directions/mq-walsh-obstruction.md) · [复核范围](infinite-multiquadratic/audits/mq-walsh-descent/review.md)
