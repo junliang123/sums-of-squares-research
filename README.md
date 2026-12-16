@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**在任意无限实多二次域中控制见证次数。** 对每个二幂 $D\ge4$，研究稿在给定无限域 $K$ 内构造无穷多个可选的 $D$ 次子域 $F$。每个 $F$ 都由一个整平方和生成，其全部平方根可取在 $F$，即使允许用整个 $\mathcal O_K$ 中的整元表示，长度也至少为 $\log_2 D$，且表示唯一。另有分割条件下的近二次估计和有限指数情形的幂迹结果。尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-signed-descent/mq-signed-descent.pdf) · [中文短证明](infinite-multiquadratic/research/open-directions/mq-trace-gap.md) · [审读与核验](infinite-multiquadratic/audits/mq-signed-descent/review.md)
+
 **扩大允许表示的整数环。** 即使给定的子域不含任何单独的素数平方根，只要它含有某个无穷素数集的全部两两乘积的平方根，仍可在选定次数的子域中构造近二次长度的唯一平方和。允许用所有实二次域的合成域中的整元重新表示，长度也保持不变。[四页英文补遗](infinite-multiquadratic/papers/mq-even-products/mq-even-products.pdf) · [中文证明和大小估计](infinite-multiquadratic/research/open-directions/mq-even-products.md) · [审读和实例](infinite-multiquadratic/audits/mq-even-products/review.md)
 
 **同一子域中所有子集的唯一表示。** 在含无穷多个素数平方根的给定实多二次域中，研究稿把近二次长度下界加强到全部表示唯一。对每个充分大的二幂次数 $D$，可以在同一个 $D$ 次子域内取至少 $cD^2/(\log D)^2$ 个整元。每个非空子集的平方和都生成该子域的正规基，且在整个无限域的整数环中保持唯一表示。尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-exact-length/mq-exact-length.pdf) · [中文研究稿](infinite-multiquadratic/research/open-directions/mq-exact-length.md) · [审读与实例](infinite-multiquadratic/audits/mq-exact-length/review.md)

@@ -2,6 +2,32 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 任意无限域内的次数控制
+
+**任意给定的无限实多二次域 $K$。** 对每个 $D=2^b\ge4$，在 $K$ 内有无穷多个不同的 $D$ 次子域 $F$，各由一个可在 $\mathcal O_F$ 中写出的平方和 $S$ 生成，并满足
+
+$$
+P(\mathcal O_F)\ \ge\ \ell_F(S)=\ell_K(S)\ \ge\ b.
+$$
+
+任意有限项的表示都只相差换序、变号和增删零项。由此还能得到一列根，任意有限子集的平方和在整个 $\mathcal O_K$ 中表示唯一。[迹恒等式短证明](research/open-directions/mq-trace-gap.md) · [另一种平移证明](research/open-directions/mq-two-scales.md) · [四次辅助域方法](research/open-directions/mq-universal-log.md)
+
+另一构造给出 $[\mathbb Q(S):\mathbb Q]=2^b$ 且 $\ell_K(S)=b+1$。此时容纳平方根的域有时还要再扩大两倍。只有确实在 $\mathcal O_F$ 中写出全部平方根时，才由这个见证推断 $P(\mathcal O_F)$。
+
+**近二次估计。** 若无穷多个平方类满足[分割条件](research/open-directions/mq-signed-descent.md)，可将可选子域的下界加强至 $\gg D^2/(\log D)^2$，其中常数依赖分割参数。例如，若由无限多个素数支撑互不相交的有限多二次域合成，块内支撑允许任意重叠。[成对合并与大小估计](research/open-directions/mq-paired-height.md)还说明，当 $K$ 在全体实二次域的合成域中指数有限，可选出指数多个两两不共轭且初段幂迹相同的完全正规平方和。近二次估计仍依赖[前稿的矩阵定理](research/open-directions/mq-exact-length.md)。任意无限域的同阶估计、任意同次数域的统一估计是不同的开放目标。
+
+[英文 PDF](papers/mq-signed-descent/mq-signed-descent.pdf) · [LaTeX](papers/mq-signed-descent/main.tex) · [证明审读和适用范围](audits/mq-signed-descent/review.md) · [精确核验目录](verification/mq-signed-descent/)
+
+本版属于 AI 辅助研究稿，尚待独立评审和形式化验证。有限核验使用 Python 3.10 或更新版本的标准库，在本目录运行。
+
+~~~sh
+python -B verification/mq-signed-descent/vertices.py
+python -B verification/mq-signed-descent/scales.py
+python -B verification/mq-signed-descent/signs.py
+python -B verification/mq-signed-descent/height.py
+tectonic --outdir papers/mq-signed-descent papers/mq-signed-descent/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 偶数个根式的乘积与完全正规性
 
 令 $\Omega$ 为所有实二次域的合成域。若 $K\subseteq\Omega$ 含有某个无穷素数集的所有 $\sqrt{p_i p_j}$，则对每个充分大的二幂 $D$，补遗在 $K$ 中给出无穷多个合适的 $D$ 次子域 $F$。这包括同时翻转所有素数平方根的不动域，它不含任何单独的素数平方根。
