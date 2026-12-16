@@ -2,6 +2,22 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 双高度降层及矩阵压缩
+
+设 $P_i$ 为该层新增素数之积，$Q_i=P_1\cdots P_i$。若充分晚的各层满足
+
+$$
+ P_i\ge\kappa Q_{i-1}^{(\sqrt{13}-1)/2},\qquad \kappa>0\ \text{固定},
+$$
+
+则对每个充分大的二幂 $D$，任一指定的有限指数子域都含无穷多个可选的 $D$ 次域 $F$，满足 $P(\mathcal O_F)\gg D^2/(\log D)^2$。所有子集平方和在全塔仍有精确长度和唯一表示。几何平均高度用于排除更高层，逐嵌入最大值用于恢复两列和混合内积。[临界域](research/open-directions/mq-critical-examples.md)表明即使允许更换生成元也增加了适用范围。定量输入依赖项目的唯一 Gram 稿，尚待独立审查。
+
+- [英文稿](papers/mq-dual-height/mq-dual-height.pdf) · [TeX](papers/mq-dual-height/main.tex) · [双高度与 4/3](research/open-directions/mq-dual-height.md) · [中文端点证明](research/open-directions/mq-under-four-thirds.md)。英文稿全段统一平移，中文稿单独处理末层。
+- [任意预定支撑](research/open-directions/gram-sign-upper.md)上独立赋号时，高概率整数长度为 $O(m^2/\log^2m)$，允许任意有限行数。[整列有限阶独立](research/open-directions/gram-limited-independence.md)也可得同阶上界。[均匀行宽](research/open-directions/gram-uniform-upper.md)在密度常数足够大时可降至 $O_\varepsilon(m^{3/2+\varepsilon})$。
+- [确定性稀疏压缩](research/open-directions/gram-sparse-obstruction.md)分别给出严格压缩门槛和多轮长度界。[阿代尔比较、四标签与多列](research/open-directions/mq-adelic-bridge.md) · [模能量与四阶提升](research/open-directions/gram-modular-energy.md) · [审读和八组核验](audits/mq-dual-height/review.md)。
+
+尚无一般整数矩阵的匹配上界，也没有证明塔增长指数最优或任意指定的无限实多二次域中有同阶定量结论。
+
 ## 2026 年 12 月 17 日 · 将充分指数降至 $100/69$
 
 记 $P_i$ 为第 $i$ 层新增素数之积，$Q_i=P_1\cdots P_i$。在任一给定的有限指数子域内，对每个充分大的二幂 $D$，都有无穷多个可选的 $D$ 次域 $F$ 满足

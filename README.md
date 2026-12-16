@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**双高度与整数 Gram 长度上界。** 多二次塔中，所选 $D$ 次子域的近二次长度和全塔唯一性现在只需新增素数积最终至少为 $\kappa Q^{(\sqrt{13}-1)/2}$。另外给出独立随机赋号与稀疏确定性输入的压缩界。[六页英文稿](infinite-multiquadratic/papers/mq-dual-height/mq-dual-height.pdf) · [中文端点证明](infinite-multiquadratic/research/open-directions/mq-under-four-thirds.md) · [矩阵与算术审读](infinite-multiquadratic/audits/mq-dual-height/review.md)
+
 **把多二次塔的增长指数降至 $100/69$。** 当此前所有不同素数之积为 $Q$ 时，允许下一层新增素数之积降至 $\kappa Q^{100/69}$，其中 $\kappa>0$ 固定。在可选的 $D$ 次子域中，长度 $\gg D^2/(\log D)^2$ 的平方和仍能在全塔保持唯一表示。[六页英文补遗](infinite-multiquadratic/papers/mq-below-three-halves/mq-below-three-halves.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-below-three-halves.md) · [复核与计算](infinite-multiquadratic/audits/mq-below-three-halves/review.md)
 
 **多二次塔的 3/2 次幂条件。** 设此前出现过的不同素数之积为 $Q$。当每层新增素数之积最终至少为 $\kappa Q^{3/2}$，其中 $\kappa>0$ 固定，仍可在选出的 $D$ 次子域中构造长度 $\gg D^2/(\log D)^2$ 的平方和，且在整个塔中表示唯一。例子表明即使更换生成元，有些域也达不到任何更高的固定指数。[十页英文稿](infinite-multiquadratic/papers/mq-square-boundary/mq-square-boundary.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-three-halves.md) · [证明依赖和核验](infinite-multiquadratic/audits/mq-square-boundary/review.md)
