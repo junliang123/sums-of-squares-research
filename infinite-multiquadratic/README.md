@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 两层检验与 Walsh 高度界
+
+在模四余一的奇平方类空间上，取两个字共有的模四余三素因子个数的奇偶性，得到交替型。若它的秩有界，变化分母下的一致降层等价于检验单根式代价。单个元素的高度损失只需 $2^{r/2}$，其中 $r$ 是实际支撑差空间上的秩。文中还给出按层或按局部块处理无界秩的充分条件。
+
+只为合并平方和时，检验可以限制到相应翻号的不动域。单层及两层的一致降层，经抽取即可用于任意有限层数。结合[既有矩阵输入](research/open-directions/mq-exact-length.md)，所选 $D$ 次子域里有 $\gg D^2/\log^2D$ 个整元，所有子集平方和都在全塔保精确长度和表示唯一性。这没有覆盖任意无限实多二次域。无界秩的反例针对高度降层。
+
+[九页英文稿](papers/mq-walsh-descent/mq-walsh-descent.pdf) · [TeX](papers/mq-walsh-descent/main.tex) · [中文主稿](research/open-directions/mq-walsh-descent.md) · [最优常数与反例](research/open-directions/mq-walsh-obstruction.md) · [割空间与任意展示](research/open-directions/mq-walsh-examples.md) · [局部复核及三元例](audits/mq-walsh-descent/local.md) · [审读和四项复算](audits/mq-walsh-descent/review.md)。本组均为研究稿，尚未经过独立同行评审或形式化认证。
+
 ## 2026 年 12 月 17 日 · 私有素数和累计复用比值
 
 给定生成元 $\sqrt{w_i}$，将平方自由数 $w_i=J_iA_i$ 分为私有和共享两部分。$J_i$ 包含只在这个字中出现的素数，$A_i$ 包含在别的字中也出现的素数。记 $C_i$ 为前 $i$ 个字涉及的所有共享素数之积，$C_0=1$。下面任一条件足够。

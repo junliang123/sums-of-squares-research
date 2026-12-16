@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**多二次域中只检验单个素数和素数对。** 在一个交替型秩有界时，比较含指定素数的平方类就能判定相应的有界元素能否一起降回有限层。通过抽取和不动域合并，这给出所选子域中近二次的平方长度下界。另有全局秩无界时的正例和反例。[九页英文稿](infinite-multiquadratic/papers/mq-walsh-descent/mq-walsh-descent.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-walsh-descent.md) · [反例](infinite-multiquadratic/research/open-directions/mq-walsh-obstruction.md) · [复核范围](infinite-multiquadratic/audits/mq-walsh-descent/review.md)
+
 **多二次域中的私有素数与一致降层。** 证明稿给出两条充分条件，均可在所选 $D$ 次域中得到整数环的近二次长度下界。其一只比较每个生成元的私有和共享素数积。另一条允许累计复用比值任意振荡，只需趋于无穷。[六页英文稿](infinite-multiquadratic/papers/mq-private-descent/mq-private-descent.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-private-descent.md) · [区分两条件的域](infinite-multiquadratic/research/open-directions/mq-private-examples.md) · [矩阵输入与转移复核](infinite-multiquadratic/audits/mq-private-descent/review.md)
 
 **线性增长与一个零指数域。** 对无限实多二次塔，若每层新增素数积最终至少为旧素数总积的固定正倍数，便可选取 $D$ 次子域，使整数环的 Pythagoras 数达到 $\gg D^2/\log^2 D$。按素数复用情况还可处理一个换任何生成元都达不到固定正幂增长的域。[六页英文稿](infinite-multiquadratic/papers/mq-balanced-gaps/mq-balanced-gaps.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-balanced-gaps.md) · [零指数例子](infinite-multiquadratic/research/open-directions/mq-reuse-examples.md) · [证明复核](infinite-multiquadratic/audits/mq-balanced-gaps/review.md)
