@@ -2,6 +2,21 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 将充分指数降至 $100/69$
+
+记 $P_i$ 为第 $i$ 层新增素数之积，$Q_i=P_1\cdots P_i$。在任一给定的有限指数子域内，对每个充分大的二幂 $D$，都有无穷多个可选的 $D$ 次域 $F$ 满足
+
+$$
+P(\mathcal O_F)\gg D^2/(\log D)^2,
+$$
+
+只需最终 $P_i\ge\kappa Q_{i-1}^{100/69}$，其中 $\kappa>0$ 固定。上一版的全塔唯一表示、子集精确长度和非空差积完全正规性均保留。证明在四个分母中始终保留一个较小的选择，最后一步再分别估计两列。[临界域例子](research/open-directions/mq-critical-examples.md)取 $\alpha=100/69$ 可排除换基后达到 $3/2$ 条件。
+
+- [六页英文补遗](papers/mq-below-three-halves/mq-below-three-halves.pdf) · [TeX](papers/mq-below-three-halves/main.tex) · [中文主稿](research/open-directions/mq-below-three-halves.md)
+- [首跳分类](research/open-directions/mq-first-below.md) · [末层平移](research/open-directions/mq-terminal-translation.md) · [证明审查及四项复算](audits/mq-below-three-halves/review.md)
+
+两份分步补遗先处理 $29/20$，主稿再核对 $100/69$ 处的等号与固定倍数。定量输入依赖项目内的唯一 Gram 矩阵定理，尚待独立审查。一般无限实多二次域内能否实现同阶下界仍未解决。
+
 ## 2026 年 12 月 17 日 · 3/2 次幂增长下的唯一平方和
 
 记 $P_i$ 为第 $i$ 层新增素数之积，$Q_i=P_1\cdots P_i$。若存在固定 $\kappa>0$ 使 $P_i\ge\kappa Q_{i-1}^{3/2}$ 最终成立，则对每个充分大的二幂 $D$，任一给定有限指数子域内都有无穷多个可选的 $D$ 次域 $F$，满足
