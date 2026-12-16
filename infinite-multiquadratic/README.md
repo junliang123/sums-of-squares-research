@@ -2,6 +2,28 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 唯一表示与正规元
+
+设 $K$ 是含无穷多个素数平方根的实多二次域。对每个充分大的二幂 $D$，研究稿给出无穷多个 $D$ 次子域 $F\subset K$，每个 $F$ 中可选取一组整元 $u_1,\ldots,u_n$，其中
+
+$$
+n\gg \frac{D^2}{(\log D)^2}.
+$$
+
+- 对每个非空子集 $I$，平方和 $S_I=\sum_{i\in I}u_i^2$ 在整个 $\mathcal O_K$ 中只有这一种表示，允许变号、换序和增删零项。因此最短长度恰为 $|I|$。
+- 每个 $S_I$ 的共轭都构成 $F$ 在 $\mathbb Q$ 上的一组基。不同子集的迹互异，还可使所有不同子集的平方和之差均为正规元。
+- 证明先在任意全实整数环上构造具有唯一表示的整二次型，再用同一平移参数对全部子集同时专化。估计是渐近的，没有给出小次数的有效下界或生成元的高度上界。
+
+[十页英文 PDF](papers/mq-exact-length/mq-exact-length.pdf) · [LaTeX](papers/mq-exact-length/main.tex) · [中文证明](research/open-directions/mq-exact-length.md) · [核查与示例](audits/mq-exact-length/review.md) · [组合核验](verification/mq-exact-length/results.json) · [专化核验](verification/mq-exact-length/normal.json)
+
+本稿经 AI 辅助交叉审读，仍待独立同行评审和形式化验证。下列命令在本目录运行，有限核验使用 Python 3.10 或更新版本的标准库。
+
+~~~sh
+python -B verification/mq-exact-length/check.py
+python -B verification/mq-exact-length/normal.py
+tectonic --outdir papers/mq-exact-length papers/mq-exact-length/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 见证次数与近二次增长
 
 固定一个含无穷多个素数平方根的实多二次域 $K$。限定整平方和 $S$ 的次数 $[\mathbb Q(S):\mathbb Q]\le D$，允许在整个 $\mathcal O_K$ 中寻找最短表示，令这些最短长度的上确界为 $P_K(D)$。新稿给出

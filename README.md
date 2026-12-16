@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**同一子域中所有子集的唯一表示。** 在含无穷多个素数平方根的给定实多二次域中，研究稿把近二次长度下界加强到全部表示唯一。对每个充分大的二幂次数 $D$，可以在同一个 $D$ 次子域内取至少 $cD^2/(\log D)^2$ 个整元。每个非空子集的平方和都生成该子域的正规基，且在整个无限域的整数环中保持唯一表示。尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-exact-length/mq-exact-length.pdf) · [中文研究稿](infinite-multiquadratic/research/open-directions/mq-exact-length.md) · [审读与实例](infinite-multiquadratic/audits/mq-exact-length/review.md)
+
 **在固定无限域内按见证次数得到近二次下界。** 若实多二次域 $K$ 含无穷多个素数平方根，次数至多为 $D$ 的子域中可写出整平方和，即使允许在整个 $\mathcal O_K$ 中表示，仍至少需要常数乘 $D^2/(\log D)^2$ 项。另有保证表示唯一的 $D^{5/4}$ 构造。两份研究稿尚待独立同行评审。[英文 PDF](infinite-multiquadratic/papers/mq-degree-growth/mq-degree-growth.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-near-quadratic.md) · [唯一性证明](infinite-multiquadratic/research/open-directions/mq-degree-growth.md) · [审读及复算](infinite-multiquadratic/audits/mq-degree-growth/review.md)
 
 **全实多二次域的统一次数下界。** 研究稿给出每个次数为 $2^b$ 的实多二次域都满足 $P(\mathcal O_K)\gg\sqrt b$ 的证明。无限次时，任一固定正整数倍上的平方长度仍无界，包含四倍问题。稿件尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-scaled-unbounded/mq-scaled-unbounded.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-scaled-unbounded.md) · [有限扩张推广](infinite-multiquadratic/research/open-directions/mq-scaled-extension.md) · [审读和复算](infinite-multiquadratic/audits/mq-scaled-unbounded/review.md)
