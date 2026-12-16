@@ -2,6 +2,25 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 线性增长与无正幂增长展示的域
+
+记 $P_i$ 为第 $i$ 层首次出现的素数之积，$Q_i=P_1\cdots P_i$。只要存在固定 $\kappa>0$，使充分晚的各层满足
+
+$$
+                       P_i\ge\kappa Q_{i-1},
+$$
+
+则在任意给定的有限指数子域内，对每个充分大二幂 $D$，可取无穷多个互异的 $D$ 次域 $F$，其中各有 $\gg D^2/\log^2 D$ 个整元。它们的任意子集平方和在全塔整数环中仍有唯一表示，忽略换序、变号和零项。故最短长度等于子集大小，$P(\mathcal O_F)\gg D^2/\log^2D$。另有不分歧基扩张、迹区分及差积的完全正规性。
+
+[六页英文稿](papers/mq-balanced-gaps/mq-balanced-gaps.pdf) · [TeX](papers/mq-balanced-gaps/main.tex) · [中文主稿](research/open-directions/mq-balanced-gaps.md) · [伙伴层分配](research/open-directions/mq-partner-split.md)。配对消去任意长的前缀，每个间隔只需分配两种分母。主稿所用输入宽度从 $D/8$ 增至 $D/2$。
+
+- [复用素数判据](research/open-directions/mq-reused-primes.md)与[分半、配对补稿](research/open-directions/mq-reuse-split.md)按旧素数的实际复用控制间隔。若 $C_i$ 是截至第 $i$ 层新增且在各自首次出现以后还会用到的素数积，$P_i/C_i$ 最终单调趋于无穷就足够。还给出若干非单调版本。
+- [七素数块和零指数域](research/open-directions/mq-reuse-examples.md)包括原稿全部 $0<\alpha\le2$ 临界例，以及对任意展示都不能满足任何固定正幂增长的例子。
+- [最小非平凡投影](research/open-directions/mq-minimum-packets.md)允许每块含多个相近大小的独立方向。另有两个旧投影条件，完全正规性只对单个非零差证明。[分项审读](audits/mq-balanced-gaps/packets.md)
+- [联合降层](research/open-directions/mq-coupled-descent.md)给出单列最优常数二、秩一补充和相邻两层的互补分母检验。
+
+[证明复核和六组精确有限运算](audits/mq-balanced-gaps/review.md)。数量依赖[唯一 Gram 表示稿](research/open-directions/mq-exact-length.md)第 1 节。尚待外审与形式化验证，未证明任意无限实多二次域都有同阶的可选子域，亦未证明任意指定的 $D$ 次域都满足该界。
+
 ## 2026 年 12 月 17 日 · 双高度降层及矩阵压缩
 
 设 $P_i$ 为该层新增素数之积，$Q_i=P_1\cdots P_i$。若充分晚的各层满足

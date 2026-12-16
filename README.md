@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**线性增长与一个零指数域。** 对无限实多二次塔，若每层新增素数积最终至少为旧素数总积的固定正倍数，便可选取 $D$ 次子域，使整数环的 Pythagoras 数达到 $\gg D^2/\log^2 D$。按素数复用情况还可处理一个换任何生成元都达不到固定正幂增长的域。[六页英文稿](infinite-multiquadratic/papers/mq-balanced-gaps/mq-balanced-gaps.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-balanced-gaps.md) · [零指数例子](infinite-multiquadratic/research/open-directions/mq-reuse-examples.md) · [证明复核](infinite-multiquadratic/audits/mq-balanced-gaps/review.md)
+
 **双高度与整数 Gram 长度上界。** 多二次塔中，所选 $D$ 次子域的近二次长度和全塔唯一性现在只需新增素数积最终至少为 $\kappa Q^{(\sqrt{13}-1)/2}$。另外给出独立随机赋号与稀疏确定性输入的压缩界。[六页英文稿](infinite-multiquadratic/papers/mq-dual-height/mq-dual-height.pdf) · [中文端点证明](infinite-multiquadratic/research/open-directions/mq-under-four-thirds.md) · [矩阵与算术审读](infinite-multiquadratic/audits/mq-dual-height/review.md)
 
 **把多二次塔的增长指数降至 $100/69$。** 当此前所有不同素数之积为 $Q$ 时，允许下一层新增素数之积降至 $\kappa Q^{100/69}$，其中 $\kappa>0$ 固定。在可选的 $D$ 次子域中，长度 $\gg D^2/(\log D)^2$ 的平方和仍能在全塔保持唯一表示。[六页英文补遗](infinite-multiquadratic/papers/mq-below-three-halves/mq-below-three-halves.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-below-three-halves.md) · [复核与计算](infinite-multiquadratic/audits/mq-below-three-halves/review.md)
