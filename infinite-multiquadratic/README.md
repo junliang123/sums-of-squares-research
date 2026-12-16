@@ -2,6 +2,26 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 旧素数反复出现时的近二次长度
+
+设 $K$ 由一列奇平方自由数的平方根生成，$P_i>1$ 是第 $i$ 层首次出现的素数之积，$Q_i=P_1\cdots P_i$。若
+
+$$
+\sum_{i\ge2}\frac{\log Q_{i-1}}{\log P_i}<\infty,
+$$
+
+则对任意指定的有限指数子域 $K_*\subseteq K$ 及每个充分大的二幂 $D$，在 $K_*$ 中可选无穷多个不同的 $D$ 次子域 $F$，各由一个平方和 $S$ 生成。研究稿得到
+
+$$
+P(\mathcal O_F)\ge\ell_F(S)=\ell_K(S)\gg D^2/(\log D)^2.
+$$
+
+旧素数可按任意方式复用。还可扩大允许表示的域，精确假设见定理 4。矩阵输入沿用项目先前的概率证明，结论尚未经过外部评审或形式化验证。对任意无限实多二次域的同阶增长仍待证明。
+
+- [英文 PDF](papers/mq-overlap-descent/mq-overlap-descent.pdf) · [LaTeX](papers/mq-overlap-descent/main.tex) · [证明边界和四套核验](audits/mq-overlap-descent/review.md)
+- [共同前缀的筛选](research/open-directions/mq-random-marking.md) · [有限树完整推导](research/open-directions/mq-finite-masks.md) · [每个投影都满的例子](research/open-directions/mq-full-projections.md)
+- [链式例子](research/open-directions/mq-chain.md) · [两类分式理想](research/open-directions/mq-two-ideals.md) · [中国剩余定理的独立判据](research/open-directions/mq-crt.md)
+
 ## 2026 年 12 月 16 日 · 任意无限域内的次数控制
 
 **任意给定的无限实多二次域 $K$。** 对每个 $D=2^b\ge4$，在 $K$ 内有无穷多个不同的 $D$ 次子域 $F$，各由一个可在 $\mathcal O_F$ 中写出的平方和 $S$ 生成，并满足
