@@ -2,11 +2,19 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 两次整数剪切与指定整块根式
+
+取无穷多个两两不交的奇素数块，每块素数个数有固定上限。令 $w=aJ\equiv1\bmod4$，$J$ 是块内一枚素数。只要 $J/a\to\infty$，对每个二幂 $D\ge2$，就可仅从给定的 $\sqrt w$ 选出无穷多个不同的 $D$ 次域。各域可实现从一到 $3D/2$ 的全部精确长度，所有子集平方和的规定表示在最大实多二次域中仍唯一。结合已有的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 下界。
+
+合并式改为 $X+(n+\sqrt w/2)(Z+tX)$。第二次选点使短方向的斜率集中，按实际余项大小控制误差。四素数块不再需要 $J\gg aB$。证明允许主比值任意慢地发散，尚未覆盖该比值有界的一般情形。一般域版要求剩余翻号秩有界。八素数算例展示固定 $n$ 时，$t=0,1$ 有额外表示，而 $111\le t\le524288$ 的全部子集表示唯一。
+
+[英文 PDF](papers/mq-double-shear/mq-double-shear.pdf) · [LaTeX](papers/mq-double-shear/main.tex) · [中文证明](research/open-directions/mq-double-shear.md) · [内审与四项复算](audits/mq-double-shear/review.md) · [算例证明](audits/mq-double-shear/example.md) · [精确记录](verification/mq-double-shear/example.json)。项目内 AI 辅助证明与有限核验，待外部同行评审或形式化验证。
+
 ## 2026 年 12 月 17 日 · 四素数块与七个二元格
 
 取不交的奇素数四元组，写 $A<B<C$，$a=ABC$，$w=aJ\equiv1\bmod4$，$A\to\infty$。只需 $J\ge caB$，其中 $c>0$ 固定。统一充分幂为 $3/2$，三个小素数同量级时可用 $4/3$。对每个二幂 $D\ge2$，仅使用指定的 $\sqrt w$ 选域，能在无穷多个 $D$ 次域内实现到 $3D/2$ 的全部精确长度，子集平方表示在最大实多二次域中仍唯一。结合此前的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 的下界。
 
-证明从七个格中分离出对右下角有贡献的项，用四边形的相邻关系和两条直线上的矩阵等式排除过长的连续可行段。仅假设 $J/a\to\infty$ 能否取得相同结论仍开放。
+证明从七个格中分离出对右下角有贡献的项，用四边形的相邻关系和两条直线上的矩阵等式排除过长的连续可行段。此后通过增加第二个整数参数，已将选域条件进一步放宽至 $J/a\to\infty$。
 
 [英文 PDF](papers/mq-four-primes/mq-four-primes.pdf) · [LaTeX](papers/mq-four-primes/main.tex) · [中文证明](research/open-directions/mq-four-primes.md) · [复核](audits/mq-four-primes/review.md) · [组合记录](verification/mq-four-primes/graph.json) · [系数记录](verification/mq-four-primes/scale.json)。项目内 AI 审读和有限核验，待外部同行评审或形式化验证。
 

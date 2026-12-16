@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**有界素数块的两次整数剪切。** 设 $w=aJ\equiv1\bmod4$ 是指定的奇素数块，$J$ 是其中一枚素数。块两两不交，素数个数有共同上限。现在只需 $J/a\to\infty$，比值可任意慢地增长。在最大实多二次域内保持全部子集平方表示唯一。[十页英文稿](infinite-multiquadratic/papers/mq-double-shear/mq-double-shear.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-double-shear.md) · [八素数算例](infinite-multiquadratic/audits/mq-double-shear/example.md)
+
 **四素数块只需中间因子。** 令 $A<B<C$，$a=ABC$。在指定的整块根式 $\sqrt{aJ}$ 中选域，充分条件从 $J\gg a\,AB$ 放宽到 $J\gg aB$。当三个小素数同量级时，$J\gg a^{4/3}$ 即可。证明给出七个二元格的连续可行段跨度 $o(\sqrt B)$。[五页英文稿](infinite-multiquadratic/papers/mq-four-primes/mq-four-primes.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-four-primes.md) · [复核和两项计算](infinite-multiquadratic/audits/mq-four-primes/review.md)
 
 **两个较小素数可以同量级。** 对指定三素数块 $\sqrt{bLJ}$，现在允许 $L/b\to1$，仅需 $\min(b,L)$ 与 $J/(bL)$ 趋于无穷。一般有界块长另有充分条件 $J\ge c a^{5/3}$，其中 $a$ 为其余素数之积。改进来自对三个二元格共同平移的定理。[九页英文稿](infinite-multiquadratic/papers/mq-three-lattices/mq-three-lattices.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-three-lattices.md) · [计数补充](infinite-multiquadratic/research/open-directions/mq-compact-count.md) · [审读](infinite-multiquadratic/audits/mq-three-lattices/review.md)
