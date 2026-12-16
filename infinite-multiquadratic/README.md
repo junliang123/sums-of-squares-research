@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 四点比较与三个翻号类
+
+在两两不交的奇素数三元组中取 $w=bLJ\equiv1\bmod4$，只用这些整块根式选域，允许竞争者使用全部正整数的平方根。假设 $b,L/b,J/(bL)$ 都趋于无穷。三素数情形此前需要 $J/(b^2L)\to\infty$。对每个充分大的二幂 $D$，结合此前的唯一 Gram 矩阵输入，有无穷多个可选 $D$ 次域保持 $\gg D^2/\log^2D$ 的长度下界。另有初等矩阵，对每个二幂 $D\ge2$ 给出从零到 $3D/2$ 的所有精确长度和全域表示唯一性。
+
+四点比较使用竞争表示的二维格分解，允许各位置有不同的全实见证域。显式三素数例有 16,385 个连续位置能直接证明子集表示唯一，而前稿的格检验会丢弃整段。合数标签需保留同一翻号。任意长素数块和任意无限实多二次域的推广仍待研究。
+
+[英文 PDF](papers/mq-three-labels/mq-three-labels.pdf) · [LaTeX](papers/mq-three-labels/main.tex) · [中文主稿](research/open-directions/mq-three-labels.md) · [行列式](audits/mq-three-labels/identity.md) · [显式三素数例](audits/mq-three-labels/example.md) · [证书](verification/mq-three-labels/example.json) · [审读及三项计算](audits/mq-three-labels/review.md)。项目内 AI 复核，尚待外部同行评审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 双同余与短区间的格估计
 
 令 $w_i$ 是不交奇素数块的乘积且模四余一。每块的首素数趋于无穷，后面每枚素数均大于此前块内素积的固定 $\alpha>\sqrt2$ 次幂。在前稿的唯一 Gram 矩阵输入下，对每个充分大的二幂 $D$，可只用指定的 $\sqrt{w_i}$ 选出无穷多个不同的 $D$ 次域，保持 $\gg D^2/\log^2 D$ 的长度下界。所有子集的整平方表示在最大实多二次域中仍唯一。主稿另给两个比值条件及不调用渐近矩阵输入的显式三项例。
