@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**多二次塔的增长条件进一步放宽。** 在每层新增素数的乘积最终至少为此前总素数积的某个固定 $2+\epsilon$ 次幂时，可以找到近二次长度的唯一平方和。另一判据允许快速增长只出现在有限区间中，并对区间之后另设下界。两个例子说明这两条判据即使更换生成元仍互不包含。[十页英文稿](infinite-multiquadratic/papers/mq-local-selection/mq-local-selection.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-above-square.md) · [适用范围与核验](infinite-multiquadratic/audits/mq-local-selection/review.md)
+
 **当旧素数可以反复出现时。** 若逐层新增的素数乘积满足可求和条件，则每个指定的有限指数子域内都有近二次长度的平方和，允许在整个原域内重新表示。适用于每个旧素数块上都会出现全部组合的例子。结论限于可选择的子域，尚待独立评审。[八页英文稿](infinite-multiquadratic/papers/mq-overlap-descent/mq-overlap-descent.pdf) · [中文定理](infinite-multiquadratic/research/open-directions/mq-finite-masks.md) · [满投影例子](infinite-multiquadratic/research/open-directions/mq-full-projections.md) · [审读与复算](infinite-multiquadratic/audits/mq-overlap-descent/review.md)
 
 **在任意无限实多二次域中控制见证次数。** 对每个二幂 $D\ge4$，研究稿在给定无限域 $K$ 内构造无穷多个可选的 $D$ 次子域 $F$。每个 $F$ 都由一个整平方和生成，其全部平方根可取在 $F$，即使允许用整个 $\mathcal O_K$ 中的整元表示，长度也至少为 $\log_2 D$，且表示唯一。另有分割条件下的近二次估计和有限指数情形的幂迹结果。尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-signed-descent/mq-signed-descent.pdf) · [中文短证明](infinite-multiquadratic/research/open-directions/mq-trace-gap.md) · [审读与核验](infinite-multiquadratic/audits/mq-signed-descent/review.md)

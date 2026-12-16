@@ -2,6 +2,20 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 两条扩大适用范围的判据
+
+设 $K$ 是无限实多二次域，$P_i$ 是第 $i$ 个生成根式首次引入的素数之积，$Q_i=P_1\cdots P_i$。本轮给出两个可分别使用的充分条件。
+
+1. 存在固定 $\epsilon>0$，使 $P_i\ge Q_{i-1}^{2+\epsilon}$ 最终成立。允许任意反复取用旧素数。
+2. 对每个充分大的 $s$，任意晚处都有 $s$ 层连续区间，其内 $P_i\ge Q_{i-1}^{128}$，其后各层 $P_t>4Q_{\rm end}^3$。另有用有限平方类投影检验替代全局排序的推论。
+
+若任一条件成立，在任意指定有限指数子域内，对每个充分大的二幂 $D$，都能选出无穷多个不同的 $D$ 次子域 $F$。每个 $F$ 中有 $n\gg D^2/(\log D)^2$ 个整元，每个子集的平方和在整个 $\mathcal O_K$ 上的最短长度等于子集大小，且表示在置换、符号与零项之外唯一。每个非空子集和生成 $F$。定量部分依赖[前期矩阵稿](research/open-directions/mq-exact-length.md)。尚未独立评审，未得任意给定无限域中的同阶结论。
+
+- [十页英文稿](papers/mq-local-selection/mq-local-selection.pdf) · [LaTeX](papers/mq-local-selection/main.tex) · [审读和八组有限核验](audits/mq-local-selection/review.md)
+- [固定的超二次幂](research/open-directions/mq-above-square.md) · [五次及三次幂推导](research/open-directions/mq-fifth-power.md) · [分母的选择](research/open-directions/mq-background.md)
+- [逐素数换列](research/open-directions/mq-balanced-columns.md) · [叶列的整性](research/open-directions/mq-leaf-coding.md) · [有限候选筛选](research/open-directions/mq-finite-pool.md)
+- [三个分离例](research/open-directions/mq-window-examples.md) · [相对迹与块内秩无界的例子](research/open-directions/mq-local-trace.md)
+
 ## 2026 年 12 月 16 日 · 旧素数反复出现时的近二次长度
 
 设 $K$ 由一列奇平方自由数的平方根生成，$P_i>1$ 是第 $i$ 层首次出现的素数之积，$Q_i=P_1\cdots P_i$。若
