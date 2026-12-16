@@ -2,11 +2,32 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 统一次数下界与固定倍数无界性
+
+设 $K$ 是平方类秩为 $b$ 的实多二次域，$E/K$ 是相对次数 $s$ 有限的全实扩张。令 $P_M(E)$ 为 $S$ 遍历上层整平方和时 $\ell_E(MS)$ 的上确界，其中 $M$ 是任意正整数。本稿通过迹球计数、极化和逐层正交投影证明
+
+$$
+P_M(E)\le r\quad\Longrightarrow\quad b\ll(sr)^2+r\log M.
+$$
+
+特别地，每个次数 $2^b$ 的实多二次域都满足 $P(\mathcal O_K)\gg\sqrt b$。若 $K$ 无限次，同一输入可以让任意预定有限多个正整数倍同时需要任意多项。二进惯性阶为四时，可以只取不动域中的整平方和作为输入，允许所有整根输出，四倍后的长度依旧无界。任意全实数域的次数下界仍待研究。
+
+- [十页英文 PDF](papers/mq-scaled-unbounded/mq-scaled-unbounded.pdf) · [LaTeX](papers/mq-scaled-unbounded/main.tex)
+- [中文主证明与四倍问题](research/open-directions/mq-scaled-unbounded.md) · [相对次数推广](research/open-directions/mq-scaled-extension.md)
+- [数学审读和适用范围](audits/mq-scaled-unbounded/review.md) · [有限核验](verification/mq-scaled-unbounded/results.json)
+
+以上为 AI 辅助研究稿，尚无外部同行评审或形式化验证。有限计算可在本目录复跑。
+
+~~~sh
+python -B verification/mq-scaled-unbounded/check.py
+tectonic --outdir papers/mq-scaled-unbounded papers/mq-scaled-unbounded/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 达到次数上界与超线性增长
 
 对每个 $m=2^k$、$k\ge1$，稿中构造无穷多个次数为 $m$ 的全实多二次域 $F$，满足 $P(\mathcal O_F)=g_{\mathbb Z}(m)$。这里 $g_{\mathbb Z}(m)$ 衡量可表示的 $m$ 元整数二次型最多需要多少个整线性型的平方。另有组合构造给出 $g_{\mathbb Z}(m)\ge m^{6/5}/512$（$m\ge512$），其 Gram 表示在任意全实扩张中仍唯一，忽略换序、变号和零行。
 
-固定含无穷多个素数平方根的实多二次域 $K$，可在次数至多 $2m$ 的子域中写出见证，使其在整个 $\mathcal O_K$ 中仍需至少 $m^{6/5}/512$ 项。对任意预先指定的有限多个平方倍数，另可构造同时保长的见证。一般域的四倍问题和对所有同次数数域的统一下界仍待解决。各稿属于 AI 辅助研究，尚无外部同行评审或形式化证明。
+固定含无穷多个素数平方根的实多二次域 $K$，可在次数至多 $2m$ 的子域中写出见证，使其在整个 $\mathcal O_K$ 中仍需至少 $m^{6/5}/512$ 项。对任意预先指定的有限多个平方倍数，另可构造同时保长的见证。后续稿给出了多二次域的统一下界与四倍问题的论证。各稿属于 AI 辅助研究，尚无外部同行评审或形式化证明。
 
 - [英文论文 PDF](papers/mq-affine-shifts/mq-affine-shifts.pdf) · [LaTeX](papers/mq-affine-shifts/main.tex) · [审读记录与复算范围](audits/mq-affine-shifts/review.md)
 - [多列专化和八次域十三平方例子](research/open-directions/mq-affine-shifts.md) · [超线性下界证明](research/open-directions/mq-mask-gram.md) · [参数与结果](verification/mq-affine-shifts/gram.json)
@@ -23,7 +44,7 @@ tectonic --outdir papers/mq-affine-shifts papers/mq-affine-shifts/main.tex
 
 ## 2026 年 12 月 16 日 · 缩放后的线性长度下界
 
-设 $D$ 是构造所用的最大被开方数。对文中满足权重条件的域族，可取同一个 $n$ 项平方和 $S$，使每个正整数 $M\le D^a$ 的乘积 $MS$ 在全部实二次域的合成域中仍至少需要常数倍的 $n$ 项，其中 $a$ 固定。两个实例分别使用完全图的顶点和环状排列的二元组、三元组。后者每个素数都由多个根式共用。一般域的四倍缩放问题仍开放。
+设 $D$ 是构造所用的最大被开方数。对文中满足权重条件的域族，可取同一个 $n$ 项平方和 $S$，使每个正整数 $M\le D^a$ 的乘积 $MS$ 在全部实二次域的合成域中仍至少需要常数倍的 $n$ 项，其中 $a$ 固定。两个实例分别使用完全图的顶点和环状排列的二元组、三元组。后者每个素数都由多个根式共用。一般域的四倍缩放见上方的最新研究稿。
 
 英文稿第 7 节还处理指定奇素处分歧受控的全实阿贝尔扩张，包含一个有无限迹球的例子。全称结论依赖数学证明，研究稿尚待独立同行评审。
 
