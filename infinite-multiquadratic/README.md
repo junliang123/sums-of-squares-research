@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 三个二元格的共同平移
+
+在两两不交的奇素数块 $w=aJ\equiv1\bmod4$ 中，设 $J$ 为指定素数，$a>1$ 的最小素因子和 $J/a$ 均趋于无穷。每块至多三个素数时，即使两个较小素数的比值趋于一，也能只从给定整块根式中选域。一般的有界块长再要求 $J\ge c a^{5/3}$ 即可，主稿还给出更细的因子判据。
+
+对每个二幂 $D\ge2$，选到的无穷多个 $D$ 次域中均可实现到 $3D/2$ 的全部长度，子集表示在最大实多二次域中仍唯一。结合此前的渐近矩阵输入，充分大的二幂次数另可取得 $\gg D^2/\log^2D$ 的下界。新证明控制三个格连续可行位置的个数。补充稿在额外的长度条件下定量估计任意固定格数的可行点比例。一般无限实多二次域的同阶选域仍待研究。
+
+[英文 PDF](papers/mq-three-lattices/mq-three-lattices.pdf) · [LaTeX](papers/mq-three-lattices/main.tex) · [中文主稿](research/open-directions/mq-three-lattices.md) · [计数补充](research/open-directions/mq-compact-count.md) · [轨道](audits/mq-three-lattices/orbit.md) · [刚性](audits/mq-three-lattices/rigidity.md) · [审读和四项核验](audits/mq-three-lattices/review.md)。项目内 AI 复核，待外部同行评审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 四点比较与三个翻号类
 
 在两两不交的奇素数三元组中取 $w=bLJ\equiv1\bmod4$，只用这些整块根式选域，允许竞争者使用全部正整数的平方根。假设 $b,L/b,J/(bL)$ 都趋于无穷。三素数情形此前需要 $J/(b^2L)\to\infty$。对每个充分大的二幂 $D$，结合此前的唯一 Gram 矩阵输入，有无穷多个可选 $D$ 次域保持 $\gg D^2/\log^2D$ 的长度下界。另有初等矩阵，对每个二幂 $D\ge2$ 给出从零到 $3D/2$ 的所有精确长度和全域表示唯一性。

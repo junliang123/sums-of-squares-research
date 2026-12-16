@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**两个较小素数可以同量级。** 对指定三素数块 $\sqrt{bLJ}$，现在允许 $L/b\to1$，仅需 $\min(b,L)$ 与 $J/(bL)$ 趋于无穷。一般有界块长另有充分条件 $J\ge c a^{5/3}$，其中 $a$ 为其余素数之积。改进来自对三个二元格共同平移的定理。[九页英文稿](infinite-multiquadratic/papers/mq-three-lattices/mq-three-lattices.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-three-lattices.md) · [计数补充](infinite-multiquadratic/research/open-directions/mq-compact-count.md) · [审读](infinite-multiquadratic/audits/mq-three-lattices/review.md)
+
 **三个素数的整块根式。** 选域只用指定的 $\sqrt{bLJ}$，检验整平方表示时允许最大实多二次域。四点比较将充分条件放宽到 $b,L/b,J/(bL)$ 均趋于无穷。另给每个二幂次数 $D\ge2$ 的初等下界 $3D/2$ 及连续 16,385 个位置的显式证书。[八页英文稿](infinite-multiquadratic/papers/mq-three-labels/mq-three-labels.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-three-labels.md) · [显式例](infinite-multiquadratic/audits/mq-three-labels/example.md) · [复核](infinite-multiquadratic/audits/mq-three-labels/review.md)
 
 **两个同余与整块根式。** 在最大实多二次域内检验整平方表示，同时要求选域只用指定的整块根式。块内逐次素数相对此前乘积的充分指数从严格大于 $9/2$ 降至严格大于 $\sqrt 2$。另给一项显式三项平方和的格证书。[九页英文稿](infinite-multiquadratic/papers/mq-cubic-screen/mq-cubic-screen.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-cubic-screen.md) · [证书](infinite-multiquadratic/verification/mq-cubic-screen/transfer.json) · [复核](infinite-multiquadratic/audits/mq-cubic-screen/review.md)
