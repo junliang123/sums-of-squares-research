@@ -2,6 +2,25 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 达到次数上界与超线性增长
+
+对每个 $m=2^k$、$k\ge1$，稿中构造无穷多个次数为 $m$ 的全实多二次域 $F$，满足 $P(\mathcal O_F)=g_{\mathbb Z}(m)$。这里 $g_{\mathbb Z}(m)$ 衡量可表示的 $m$ 元整数二次型最多需要多少个整线性型的平方。另有组合构造给出 $g_{\mathbb Z}(m)\ge m^{6/5}/512$（$m\ge512$），其 Gram 表示在任意全实扩张中仍唯一，忽略换序、变号和零行。
+
+固定含无穷多个素数平方根的实多二次域 $K$，可在次数至多 $2m$ 的子域中写出见证，使其在整个 $\mathcal O_K$ 中仍需至少 $m^{6/5}/512$ 项。对任意预先指定的有限多个平方倍数，另可构造同时保长的见证。一般域的四倍问题和对所有同次数数域的统一下界仍待解决。各稿属于 AI 辅助研究，尚无外部同行评审或形式化证明。
+
+- [英文论文 PDF](papers/mq-affine-shifts/mq-affine-shifts.pdf) · [LaTeX](papers/mq-affine-shifts/main.tex) · [审读记录与复算范围](audits/mq-affine-shifts/review.md)
+- [多列专化和八次域十三平方例子](research/open-directions/mq-affine-shifts.md) · [超线性下界证明](research/open-directions/mq-mask-gram.md) · [参数与结果](verification/mq-affine-shifts/gram.json)
+- [另一个八次域的十二平方例子](research/open-directions/mq-affine-octic.md) · [精确证书](verification/mq-affine-shifts/results.json)
+- [高秩近等重码的仿射计数与缩放](research/open-directions/mq-affine-count.md)
+
+在本目录使用 Python 3.10 以上版本与 Tectonic 复算。
+
+~~~sh
+python -B verification/mq-affine-shifts/gram.py
+python -B verification/mq-affine-shifts/check.py
+tectonic --outdir papers/mq-affine-shifts papers/mq-affine-shifts/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 缩放后的线性长度下界
 
 设 $D$ 是构造所用的最大被开方数。对文中满足权重条件的域族，可取同一个 $n$ 项平方和 $S$，使每个正整数 $M\le D^a$ 的乘积 $MS$ 在全部实二次域的合成域中仍至少需要常数倍的 $n$ 项，其中 $a$ 固定。两个实例分别使用完全图的顶点和环状排列的二元组、三元组。后者每个素数都由多个根式共用。一般域的四倍缩放问题仍开放。

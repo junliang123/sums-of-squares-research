@@ -1,6 +1,8 @@
 # 平方和研究
 
-本仓库整理三个关于整平方和的问题。2026 年 12 月 16 日新增两份无限实多二次域研究稿。
+本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
+
+**多二次域的最大值与二次 Waring 问题。** 2026 年 12 月 16 日续稿给出各二幂次数达到一般上界的域族、在全实扩张中保持长度的超线性构造，以及八次数域中分别恰需 12 项和 13 项的两个例子。尚待独立同行评审。[研究入口](infinite-multiquadratic/README.md) · [英文 PDF](infinite-multiquadratic/papers/mq-affine-shifts/mq-affine-shifts.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-affine-shifts.md)
 
 **无限实多二次域的平方长度。** 新稿给出一般猜想的证明，并构造任意有限子集的平方和都具有唯一表示的无穷列。尚待独立同行评审。[英文 PDF](infinite-multiquadratic/papers/mq-involution/mq-involution.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-involution.md) · [审读和有限复算](infinite-multiquadratic/audits/mq-involution/review.md)
 
