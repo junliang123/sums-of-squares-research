@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 有限例外因数表与选域的判别式
+
+对奇平方自由数 $w=m^2+C\le W$，固定正整数 $4\mid C$ 和素因子数上限。给定输入界 $Q\ge2$，可预列至多 $Q^s(1+\log W)$ 个禁用因数。若 $m\ge Q^{3s}$ 且 $w$ 避开表项，则 $[0,Q^s]$ 中有连续 $Q$ 个可用偏移。这里 $s$ 只依赖固定参数，未给出实用数值。
+
+由十二个二次因子的恒等式及初等筛，对任意固定 $\varepsilon>0$，可构造两两互素的无穷族，最大素因子满足 $J(w)\ll w^{23/288+\varepsilon}$。每个二幂 $D\ge2$ 都能用指定的整块根式选到无穷多个 $D$ 次域，实现至 $3D/2$ 的全部长度和最大实多二次域中的表示唯一性。结合原有矩阵输入，对充分大的二幂次数另有 $\gg D^2/\log^2 D$ 下界。两种行数都能至少选到一个域，使对数判别式和见证的最大绝对共轭的对数有关于 $D$ 的多项式上界。未达到素因子指数的端点，未涵盖任意给定无限域。
+
+[英文 PDF](papers/mq-quadratic-factors/mq-quadratic-factors.pdf) · [LaTeX](papers/mq-quadratic-factors/main.tex) · [中文证明](research/open-directions/mq-quadratic-factors.md) · [互补因子](audits/mq-quadratic-factors/forms.md) · [恒等式](audits/mq-quadratic-factors/identity.md) · [初等筛](audits/mq-quadratic-factors/sieve.md) · [复核与四套计算](audits/mq-quadratic-factors/review.md)。项目内 AI 辅助推导与有限核验，待外部同行评审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 例外直线与最大素因子较小的根式
 
 对给定的不交奇素数对 $p<q,\ pq\equiv1\bmod4$，若每对固定正整数 $u,v$ 都有 $|u^2p-v^2q|\to\infty$，便能仅从指定的 $\sqrt{pq}$ 中选域。对每个二幂 $D\ge2$，无穷多个可选的 $D$ 次域同时实现到 $3D/2$ 的全部精确长度，各子集在最大实多二次域内仍有唯一平方表示。结合先前的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 下界。
