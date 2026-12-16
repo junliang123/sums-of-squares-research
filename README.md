@@ -1,13 +1,15 @@
 # 平方和研究
 
-本仓库整理三个关于整平方和的问题。根号三方向于 2026 年 12 月 3 日发布精确值论文，另两个方向沿用 12 月 2 日的公开快照。
+本仓库整理三个关于整平方和的问题。2026 年 12 月 16 日新增无限实多二次域的研究稿。
+
+**无限实多二次域的平方长度。** 新稿给出一般猜想的证明，并构造任意有限子集的平方和都具有唯一表示的无穷列。尚待独立同行评审。[英文 PDF](infinite-multiquadratic/papers/mq-involution/mq-involution.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-involution.md) · [审读和有限复算](infinite-multiquadratic/audits/mq-involution/review.md)
 
 **根号三族的精确值为 6。** [英文论文 PDF](biquadratic-sqrt3/papers/sqrt3-exact-six/sqrt3-exact-six.pdf) · [LaTeX 源码与复算说明](biquadratic-sqrt3/papers/sqrt3-exact-six/) · [中文证明](biquadratic-sqrt3/research/open-directions/binary-third-exact-six.md)
 
 | 研究方向 | 目前得到的结果 | 仍开放的问题 |
 |---|---|---|
 | [全实双二次域与根号三族](biquadratic-sqrt3/) | 二元型常数为 6。对每个平方自由、$3\nmid s$ 的 $s>14$，$\mathbb Q(\sqrt3,\sqrt s)$ 的整数环毕达哥拉斯数恰为 6。 | 小参数域 $\mathbb Q(\sqrt3,\sqrt7)$ 是否有四项上界？ |
-| [无限实多二次域](infinite-multiquadratic/) | 对二进惯性阶至多二的域证明平方长度无界。对若干阶四域构造见证，乘以四后长度仍可任意大。 | 任意二进惯性阶为四的无限实多二次域，其整数环的平方长度是否无界？ |
+| [无限实多二次域](infinite-multiquadratic/) | 研究稿推出全部无限实多二次域的整数环平方长度无界，也覆盖具有 Northcott 性质的无限全实阿贝尔扩张。 | 一般全实 Northcott 域是否都成立？能否在指定不分歧子域取见证且乘四仍保持无界性？ |
 | [整数的确定性四平方构造](deterministic-four-squares/) | 每个正整数都可在至多一次约半位长的整数分解后，以确定性多项式位时间求出四个坐标。另有覆盖密度一奇输入的确定性算法。 | 对每个以二进制给出的正整数，能否在输入位长的确定性多项式时间内构造四个坐标？ |
 
 前两个方向中的平方长度，是把一个元素写成整数环中若干个平方时所需的最少项数。整数环的毕达哥拉斯数是这些长度的上确界。第三个方向研究计算四个坐标所需的时间，四平方表示的存在性来自拉格朗日定理。

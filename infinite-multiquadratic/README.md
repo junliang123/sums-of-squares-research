@@ -2,7 +2,22 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
-## 已证范围
+## 2026 年 12 月 16 日研究稿
+
+对每个无限实多二次域，稿中构造了一列整元，使任意有限子集的平方和都只有一种表示，忽略次序、符号和零项。因此 $P(\mathcal O_K)=\infty$。证明允许素因子任意重叠，覆盖二进惯性阶为四的情形。推广定理适用于迹球有限的无限全实阿贝尔扩张。证明经项目内 AI 交叉审读，尚无独立同行评审或形式化核验。
+
+[英文 PDF](papers/mq-involution/mq-involution.pdf) · [LaTeX](papers/mq-involution/main.tex) · [中文完整证明](research/open-directions/mq-involution.md) · [审读与正反例](audits/mq-involution/review.md) · [计算结果](verification/mq-involution/results.json)
+
+在本目录运行以下命令可复算有限例子和编译英文稿。编译会在当前目录写出 main.pdf。全文证明不依赖这些计算。
+
+~~~sh
+python verification/mq-involution/check.py
+tectonic --outdir . papers/mq-involution/main.tex
+~~~
+
+## 早期分情形证明与更强的缩放问题
+
+以下是 12 月 2 日的历史材料。早期稿件中关于一般阶四情形尚未解决的表述反映当时进度。指定子域和乘四后的长度仍需另行研究。
 
 | 域或见证的条件 | 项目内推导的结论 |
 |---|---|
@@ -10,7 +25,7 @@
 | 阶四扩域在指定奇素数处满足给出的分歧条件，或嵌在一个固定有限多二次扩张和不分歧基域的合成域中 | 可从无限基域传递无界性。具体适用假设与可用的长度常数随扩域而定。[共同分歧判据](research/open-directions/mq-order-four-overlap.md) · [固定有限分歧扩张](research/open-directions/mq-fixed-ramified-block.md) |
 | 用互异素数标记两侧均可数无限的完全二部图的每条边，且 $K$ 含有每个四边形四条边标号之积的平方根 | 对每个固定正整数 $L$ 和任意 $r$，可取 $K$ 的二进不分歧子域内的整平方和 $S$，使 $L^2S$ 在所有实二次域的合成域中仍需超过 $r$ 个整平方。完全图的三角形标号也给出例子。[图判据及证明](research/open-directions/mq-labelled-cliques.md) |
 
-**任意二进惯性阶为 4 的域仍然开放。** 问题的一处困难是缩放会改变平方长度。在某些阶四域中，同一个域内既能找到四倍后仍需任意多项的见证，又能找到另一列原长度恰为 $n$、四倍后至多需七项的见证。该七项上界逐次使用固定有限全实域上的秩五二次格表示定理。[缩放后的两种见证](research/open-directions/mq-fourfold-collapse.md) · [Kala、Man、Visser 和 Yatsyna，定理 1.1](https://arxiv.org/abs/2611.21117)
+**缩放会改变平方长度。** 在某些阶四域中，同一个域内既能找到四倍后仍需任意多项的见证，又能找到另一列原长度恰为 $n$、四倍后至多需七项的见证。该七项上界逐次使用固定有限全实域上的秩五二次格表示定理。[缩放后的两种见证](research/open-directions/mq-fourfold-collapse.md) · [Kala、Man、Visser 和 Yatsyna，定理 1.1](https://arxiv.org/abs/2611.21117)
 
 ## 证明与审读
 
@@ -18,7 +33,7 @@
 - 图上的支撑、奇素数处的惯性作用及符号改变下的多项式次数给出缩放后的长度下界。[三角形支撑与迹](research/open-directions/multiquadratic-frontier.md) · [路径与近极小迹](research/open-directions/graph-general.md) · [惯性与正交向量](research/open-directions/mq-fourfold-rank.md) · [次数与秩](research/open-directions/mq-boolean-rank.md) · [定量下界](research/open-directions/mq-boolean-derivative.md)
 - 归档版本取自 2026 年 12 月 2 日。研究稿已接受项目内 AI 审读，所列计算使用精确整数或有理数运算；无限族结论依赖研究稿中的证明。两次验收均保留了仍需附加假设的部分。[第一轮审读](audits/open-directions/mq-order-four-overlap.md) · [第二轮逐项审读](audits/open-directions/mq-fourfold-rank.md) · [验收摘录](audits/open-directions/three-chat-round-two.md)
 
-## 复算
+## 早期复算
 
 从本目录使用 Python 3 运行以下命令。四个脚本均使用标准库，各自在同目录重新生成 `results.json`。
 
