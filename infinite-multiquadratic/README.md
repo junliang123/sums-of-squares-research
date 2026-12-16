@@ -2,6 +2,27 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 见证次数与近二次增长
+
+固定一个含无穷多个素数平方根的实多二次域 $K$。限定整平方和 $S$ 的次数 $[\mathbb Q(S):\mathbb Q]\le D$，允许在整个 $\mathcal O_K$ 中寻找最短表示，令这些最短长度的上确界为 $P_K(D)$。新稿给出
+
+$$
+P_K(D)\gg \frac{D^2}{(\log D)^2}.
+$$
+
+同一构造还给出每个充分大的二幂次数 $m$ 上无穷多个满足 $P(\mathcal O_F)\gg m^2/(\log m)^2$ 的全实多二次域。对应的多变量二次型在任意全实整数环中都保留近乎全部长度。另一个独立的 $m^{5/4}$ 构造还保证表示唯一，允许换序、变号及增删零项。适用于每个同次数多二次域的统一下界见下一节。
+
+- [六页英文 PDF](papers/mq-degree-growth/mq-degree-growth.pdf) · [LaTeX](papers/mq-degree-growth/main.tex)
+- [近二次下界及域论推论](research/open-directions/mq-near-quadratic.md) · [唯一表示的独立证明](research/open-directions/mq-degree-growth.md)
+- [审读与适用范围](audits/mq-degree-growth/review.md) · [有限检验](verification/mq-degree-growth/results.json)
+
+两份研究稿均经 AI 辅助审读，尚待独立同行评审与形式化验证。下列命令在本目录复算有限例子并编译论文。
+
+~~~sh
+python -B verification/mq-degree-growth/check.py
+tectonic --outdir papers/mq-degree-growth papers/mq-degree-growth/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 统一次数下界与固定倍数无界性
 
 设 $K$ 是平方类秩为 $b$ 的实多二次域，$E/K$ 是相对次数 $s$ 有限的全实扩张。令 $P_M(E)$ 为 $S$ 遍历上层整平方和时 $\ell_E(MS)$ 的上确界，其中 $M$ 是任意正整数。本稿通过迹球计数、极化和逐层正交投影证明

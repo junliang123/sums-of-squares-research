@@ -2,7 +2,9 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
-**全实多二次域的统一次数下界。** 最新研究稿给出每个次数为 $2^b$ 的实多二次域都满足 $P(\mathcal O_K)\gg\sqrt b$ 的证明。无限次时，任一固定正整数倍上的平方长度仍无界，包含四倍问题。稿件尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-scaled-unbounded/mq-scaled-unbounded.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-scaled-unbounded.md) · [有限扩张推广](infinite-multiquadratic/research/open-directions/mq-scaled-extension.md) · [审读和复算](infinite-multiquadratic/audits/mq-scaled-unbounded/review.md)
+**在固定无限域内按见证次数得到近二次下界。** 若实多二次域 $K$ 含无穷多个素数平方根，次数至多为 $D$ 的子域中可写出整平方和，即使允许在整个 $\mathcal O_K$ 中表示，仍至少需要常数乘 $D^2/(\log D)^2$ 项。另有保证表示唯一的 $D^{5/4}$ 构造。两份研究稿尚待独立同行评审。[英文 PDF](infinite-multiquadratic/papers/mq-degree-growth/mq-degree-growth.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-near-quadratic.md) · [唯一性证明](infinite-multiquadratic/research/open-directions/mq-degree-growth.md) · [审读及复算](infinite-multiquadratic/audits/mq-degree-growth/review.md)
+
+**全实多二次域的统一次数下界。** 研究稿给出每个次数为 $2^b$ 的实多二次域都满足 $P(\mathcal O_K)\gg\sqrt b$ 的证明。无限次时，任一固定正整数倍上的平方长度仍无界，包含四倍问题。稿件尚待独立同行评审。[十页英文 PDF](infinite-multiquadratic/papers/mq-scaled-unbounded/mq-scaled-unbounded.pdf) · [中文主稿](infinite-multiquadratic/research/open-directions/mq-scaled-unbounded.md) · [有限扩张推广](infinite-multiquadratic/research/open-directions/mq-scaled-extension.md) · [审读和复算](infinite-multiquadratic/audits/mq-scaled-unbounded/review.md)
 
 **多二次域的最大值与二次 Waring 问题。** 2026 年 12 月 16 日续稿给出各二幂次数达到一般上界的域族、在全实扩张中保持长度的超线性构造，以及八次数域中分别恰需 12 项和 13 项的两个例子。尚待独立同行评审。[研究入口](infinite-multiquadratic/README.md) · [英文 PDF](infinite-multiquadratic/papers/mq-affine-shifts/mq-affine-shifts.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-affine-shifts.md)
 
