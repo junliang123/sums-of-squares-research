@@ -2,6 +2,24 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 私有素数和累计复用比值
+
+给定生成元 $\sqrt{w_i}$，将平方自由数 $w_i=J_iA_i$ 分为私有和共享两部分。$J_i$ 包含只在这个字中出现的素数，$A_i$ 包含在别的字中也出现的素数。记 $C_i$ 为前 $i$ 个字涉及的所有共享素数之积，$C_0=1$。下面任一条件足够。
+
+$$
+ \frac{J_i}{A_i}\longrightarrow\infty
+ \qquad\text{或}\qquad
+ \Phi_i=\frac{J_i}{C_{i-1}}\longrightarrow\infty .
+$$
+
+第一条来自[全局降层证明](research/open-directions/mq-private-descent.md)，先让所有允许分母的有界元素落入同一前缀，再恢复竞争列的平方范数。第二条来自[累计复用极限证明](research/open-directions/mq-reuse-limit.md)，无需单调性，去掉上一版的三条附加条件。
+
+对任意给定的有限指数子域和充分大的二幂 $D$，结论给出其中无穷多个可选的 $D$ 次域 $F$，满足 $P(\mathcal O_F)\gg D^2/\log^2D$，并有全塔及指定不分歧全实基扩张上的全子集唯一表示、精确长度、迹互异与非空差积完全正规性。通常取矩阵宽度 $D/2$。第一条下若后面的字已满足指定子域及同余要求，每个素数只出现有限次，可用 $D$ 列。
+
+- [英文论文稿](papers/mq-private-descent/mq-private-descent.pdf) · [TeX](papers/mq-private-descent/main.tex) · [审读与六组有限计算](audits/mq-private-descent/review.md)
+- [生成字次序与分离例](research/open-directions/mq-private-examples.md)给出满足第一条、任何展示均有 $\liminf\Phi_i=0$ 的域。另有[允许例外随列变化的补遗](research/open-directions/mq-moving-exceptions.md)。
+- 近二次数量依赖[唯一 Gram 矩阵稿](research/open-directions/mq-exact-length.md)。本轮分别复核了[支撑解码和普通整数多重集](audits/mq-private-descent/decode.md)与[全实非有理竞争表示](audits/mq-private-descent/galois.md)。证明仍需独立外审，未作形式化验证，尚未得到任意无限实多二次域的统一定量结论。
+
 ## 2026 年 12 月 17 日 · 线性增长与无正幂增长展示的域
 
 记 $P_i$ 为第 $i$ 层首次出现的素数之积，$Q_i=P_1\cdots P_i$。只要存在固定 $\kappa>0$，使充分晚的各层满足
