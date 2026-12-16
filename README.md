@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**两个同余与整块根式。** 在最大实多二次域内检验整平方表示，同时要求选域只用指定的整块根式。块内逐次素数相对此前乘积的充分指数从严格大于 $9/2$ 降至严格大于 $\sqrt 2$。另给一项显式三项平方和的格证书。[九页英文稿](infinite-multiquadratic/papers/mq-cubic-screen/mq-cubic-screen.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-cubic-screen.md) · [证书](infinite-multiquadratic/verification/mq-cubic-screen/transfer.json) · [复核](infinite-multiquadratic/audits/mq-cubic-screen/review.md)
+
 **已知 Gram 矩阵下的逐组去分母。** 即使竞争者可用的根式项数无界，也能在一批指定方向上保留精确长度。一个应用只用越来越多枚素数的整块乘积选域，却允许竞争表示使用所有正整数的平方根。另有最短长度为二且同时有八项表示的反例。[八页英文稿](infinite-multiquadratic/papers/mq-gram-descent/mq-gram-descent.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-gram-descent.md) · [反例](infinite-multiquadratic/audits/mq-gram-descent/local.md) · [复核](infinite-multiquadratic/audits/mq-gram-descent/review.md)
 
 **筛选平移量与同尺度根式。** 在若干大小相近的根式可能相互干扰时，先选出对全部竞争表示都适用的区间，再排除少数平移位置。符合条件的 $D$ 次域可以保留全部 $D$ 个输入位置。另给固定格点破坏最短表示唯一性的反例。[十一页英文稿](infinite-multiquadratic/papers/mq-negative-shift/mq-negative-shift.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-negative-shift.md) · [正负偏移例](infinite-multiquadratic/audits/mq-negative-shift/sign.md) · [复核](infinite-multiquadratic/audits/mq-negative-shift/review.md)

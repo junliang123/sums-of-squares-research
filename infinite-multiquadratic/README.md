@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 双同余与短区间的格估计
+
+令 $w_i$ 是不交奇素数块的乘积且模四余一。每块的首素数趋于无穷，后面每枚素数均大于此前块内素积的固定 $\alpha>\sqrt2$ 次幂。在前稿的唯一 Gram 矩阵输入下，对每个充分大的二幂 $D$，可只用指定的 $\sqrt{w_i}$ 选出无穷多个不同的 $D$ 次域，保持 $\gg D^2/\log^2 D$ 的长度下界。所有子集的整平方表示在最大实多二次域中仍唯一。主稿另给两个比值条件及不调用渐近矩阵输入的显式三项例。
+
+第二个同余来自剩余分母的半步赋值和翻号求和。短区间证明按格直线与格平面分两层覆盖，使用 [Kleinbock 与 Margulis 的定量非发散方法](https://arxiv.org/pdf/math/9810036)。端点例说明仅排除全部小同余见证会遇到障碍，未确定域论最优指数。一般无限实多二次域的同阶下界仍开放。
+
+[英文 PDF](papers/mq-cubic-screen/mq-cubic-screen.pdf) · [LaTeX](papers/mq-cubic-screen/main.tex) · [中文主稿](research/open-directions/mq-cubic-screen.md) · [密度与全覆盖](research/open-directions/mq-cubic-density.md) · [合数根数](research/open-directions/mq-cubic-composite.md) · [整数化与凸约束](audits/mq-cubic-screen/lattice.md) · [三行证书](verification/mq-cubic-screen/transfer.json) · [审读和四项计算](audits/mq-cubic-screen/review.md)。项目内 AI 复核，尚待独立同行评审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 已知 Gram 矩阵与二次同余筛选
 
 先从正负两个共轭恢复两列内积，再逐组消去分母。对难以直接消去的组，坏位置满足二次同余。即使各位置的见证来自不同全实域，仍能用行列式和共轭乘积限制其个数。沿用前稿的唯一 Gram 输入，在相应条件下每个充分大的二幂 $D$ 可选无穷多个 $D$ 次域，获得 $\gg D^2/\log^2D$ 的整数环长度下界，保留所有子集的全塔唯一性、迹区分及非空差积完全正规。
