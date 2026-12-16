@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 四素数块与七个二元格
+
+取不交的奇素数四元组，写 $A<B<C$，$a=ABC$，$w=aJ\equiv1\bmod4$，$A\to\infty$。只需 $J\ge caB$，其中 $c>0$ 固定。统一充分幂为 $3/2$，三个小素数同量级时可用 $4/3$。对每个二幂 $D\ge2$，仅使用指定的 $\sqrt w$ 选域，能在无穷多个 $D$ 次域内实现到 $3D/2$ 的全部精确长度，子集平方表示在最大实多二次域中仍唯一。结合此前的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 的下界。
+
+证明从七个格中分离出对右下角有贡献的项，用四边形的相邻关系和两条直线上的矩阵等式排除过长的连续可行段。仅假设 $J/a\to\infty$ 能否取得相同结论仍开放。
+
+[英文 PDF](papers/mq-four-primes/mq-four-primes.pdf) · [LaTeX](papers/mq-four-primes/main.tex) · [中文证明](research/open-directions/mq-four-primes.md) · [复核](audits/mq-four-primes/review.md) · [组合记录](verification/mq-four-primes/graph.json) · [系数记录](verification/mq-four-primes/scale.json)。项目内 AI 审读和有限核验，待外部同行评审或形式化验证。
+
 ## 2026 年 12 月 17 日 · 三个二元格的共同平移
 
 在两两不交的奇素数块 $w=aJ\equiv1\bmod4$ 中，设 $J$ 为指定素数，$a>1$ 的最小素因子和 $J/a$ 均趋于无穷。每块至多三个素数时，即使两个较小素数的比值趋于一，也能只从给定整块根式中选域。一般的有界块长再要求 $J\ge c a^{5/3}$ 即可，主稿还给出更细的因子判据。
