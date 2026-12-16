@@ -2,6 +2,23 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 16 日 · 偶数个根式的乘积与完全正规性
+
+令 $\Omega$ 为所有实二次域的合成域。若 $K\subseteq\Omega$ 含有某个无穷素数集的所有 $\sqrt{p_i p_j}$，则对每个充分大的二幂 $D$，补遗在 $K$ 中给出无穷多个合适的 $D$ 次子域 $F$。这包括同时翻转所有素数平方根的不动域，它不含任何单独的素数平方根。
+
+- 在同一个 $F$ 中有 $n\gg D^2/(\log D)^2$ 个整元。任意子集的平方和在整个 $\mathcal O_\Omega$ 中仍等价唯一，长度等于子集大小。
+- 所有非零的子集平方和之差的非空有限乘积，在每个中间域上均由相应共轭生成一组基。允许重复因子和空子集。
+- 当 $[\Omega:K]$ 有限，对每个充分大的二幂次数还可选出一个有明确共轭大小上界的例子。这个估计允许常数依赖 $K$。尚未证明任意无限子域都满足同阶下界。
+
+[四页英文 PDF](papers/mq-even-products/mq-even-products.pdf) · [LaTeX](papers/mq-even-products/main.tex) · [中文证明](research/open-directions/mq-even-products.md) · [审读](audits/mq-even-products/review.md) · [四组精确例子](verification/mq-even-products/results.json)
+
+这是依赖前稿定理 2 的 AI 辅助研究稿，仍待独立外审。有限例子用 Python 3.10 以上标准库复算。
+
+~~~sh
+python -B verification/mq-even-products/check.py
+tectonic --outdir papers/mq-even-products papers/mq-even-products/main.tex
+~~~
+
 ## 2026 年 12 月 16 日 · 唯一表示与正规元
 
 设 $K$ 是含无穷多个素数平方根的实多二次域。对每个充分大的二幂 $D$，研究稿给出无穷多个 $D$ 次子域 $F\subset K$，每个 $F$ 中可选取一组整元 $u_1,\ldots,u_n$，其中
