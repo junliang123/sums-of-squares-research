@@ -2,7 +2,22 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
-## 2026 年 12 月 16 日研究稿
+## 2026 年 12 月 16 日 · 缩放后的线性长度下界
+
+设 $D$ 是构造所用的最大被开方数。对文中满足权重条件的域族，可取同一个 $n$ 项平方和 $S$，使每个正整数 $M\le D^a$ 的乘积 $MS$ 在全部实二次域的合成域中仍至少需要常数倍的 $n$ 项，其中 $a$ 固定。两个实例分别使用完全图的顶点和环状排列的二元组、三元组。后者每个素数都由多个根式共用。一般域的四倍缩放问题仍开放。
+
+英文稿第 7 节还处理指定奇素处分歧受控的全实阿贝尔扩张，包含一个有无限迹球的例子。全称结论依赖数学证明，研究稿尚待独立同行评审。
+
+[英文 PDF](papers/mq-coset-rank/mq-coset-rank.pdf) · [LaTeX](papers/mq-coset-rank/main.tex) · [中文证明](research/open-directions/mq-coset-rank.md) · [审读及复算范围](audits/mq-scaled-shifts/review.md) · [精确计算](verification/mq-coset-rank/results.json)
+
+从本目录运行以下命令。脚本使用 Python 3.10 或更高版本及标准库。
+
+~~~sh
+python verification/mq-coset-rank/check.py
+tectonic --outdir papers/mq-coset-rank papers/mq-coset-rank/main.tex
+~~~
+
+## 2026 年 12 月 16 日 · 任意无限实多二次域的无界性
 
 对每个无限实多二次域，稿中构造了一列整元，使任意有限子集的平方和都只有一种表示，忽略次序、符号和零项。因此 $P(\mathcal O_K)=\infty$。证明允许素因子任意重叠，覆盖二进惯性阶为四的情形。推广定理适用于迹球有限的无限全实阿贝尔扩张。证明经项目内 AI 交叉审读，尚无独立同行评审或形式化核验。
 

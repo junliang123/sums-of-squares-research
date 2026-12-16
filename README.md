@@ -1,8 +1,10 @@
 # 平方和研究
 
-本仓库整理三个关于整平方和的问题。2026 年 12 月 16 日新增无限实多二次域的研究稿。
+本仓库整理三个关于整平方和的问题。2026 年 12 月 16 日新增两份无限实多二次域研究稿。
 
 **无限实多二次域的平方长度。** 新稿给出一般猜想的证明，并构造任意有限子集的平方和都具有唯一表示的无穷列。尚待独立同行评审。[英文 PDF](infinite-multiquadratic/papers/mq-involution/mq-involution.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-involution.md) · [审读和有限复算](infinite-multiquadratic/audits/mq-involution/review.md)
+
+**缩放后的长度。** 满足文中素数权重条件的域族可构造 $n$ 项见证，使其乘以固定正整数后，在全部实二次域合成域中的长度仍至少为常数倍的 $n$。附一个迹球无限的全实阿贝尔域实例。[英文 PDF](infinite-multiquadratic/papers/mq-coset-rank/mq-coset-rank.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-coset-rank.md)
 
 **根号三族的精确值为 6。** [英文论文 PDF](biquadratic-sqrt3/papers/sqrt3-exact-six/sqrt3-exact-six.pdf) · [LaTeX 源码与复算说明](biquadratic-sqrt3/papers/sqrt3-exact-six/) · [中文证明](biquadratic-sqrt3/research/open-directions/binary-third-exact-six.md)
 
