@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 一般根式的相对密度与有限指数子域
+
+固定 $t\ge2$ 和 $a>0$，考察所有 $w\le x$、模四余一且恰有 $t$ 个素因子的平方自由数。对输入界 $Q=\max(2,\lfloor(\log w)^a\rfloor)$，在充分大的对数幂窗口中找不到连续 $Q$ 个统一可用平移的比例为 $\asymp\log\log\log x/\log\log x$。其中最小素因子至多 $Q$ 的直接障碍占比趋于一。这里统计的是两列恢复性质的失败。
+
+在同一固定倍数区间内，可将几乎全部模四余一的素数分成合格组，组内最大与最小素因子的比值趋于一，组长允许缓慢增长。另可构造一座无限塔，在它的任意有限指数子域中，对每个二幂次数 $D\ge2$ 保持 $3D/2$ 行的所有子集在最大实多二次域内都有唯一平方表示。结合原有全实矩阵定理，对充分大的二幂次数另有 $\gg D^2/\log^2D$ 行。未证明任意预先给定的无限实多二次域都有同阶选域性质。
+
+[英文 PDF](papers/mq-density-blocks/mq-density-blocks.pdf) · [LaTeX](papers/mq-density-blocks/main.tex) · [中文证明](research/open-directions/mq-density-blocks.md) · [局部方程](audits/mq-density-blocks/lattice.md) · [几何计数](audits/mq-density-blocks/count.md) · [素数计数](audits/mq-density-blocks/primes.md) · [复核与五套计算](audits/mq-density-blocks/review.md)。项目内 AI 辅助推导与有限核验，待外审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 有限例外因数表与选域的判别式
 
 对奇平方自由数 $w=m^2+C\le W$，固定正整数 $4\mid C$ 和素因子数上限。给定输入界 $Q\ge2$，可预列至多 $Q^s(1+\log W)$ 个禁用因数。若 $m\ge Q^{3s}$ 且 $w$ 避开表项，则 $[0,Q^s]$ 中有连续 $Q$ 个可用偏移。这里 $s$ 只依赖固定参数，未给出实用数值。

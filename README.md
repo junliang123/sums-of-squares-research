@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**一般平方自由根式的失败率。** 固定素因子个数 $t\ge2$ 时，统一恢复对几乎所有模四余一的平方自由块成立。最小素因子解释渐近全部失败。另构造一座无限实多二次塔，任何有限指数子域都能选到全子集平方和表示唯一的域，生成块的素因子个数可趋于无穷。[十页英文稿](infinite-multiquadratic/papers/mq-density-blocks/mq-density-blocks.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-density-blocks.md) · [复核与五套计算](infinite-multiquadratic/audits/mq-density-blocks/review.md)
+
 **有限例外因数表和选域大小。** 对固定 $4\mid C$ 和有界素因子数，在 $w=m^2+C$ 上用有限表控制平方和的唯一性。构造最大素因子 $J(w)\ll w^{23/288+\varepsilon}$ 的无穷族，并在每个二幂次数 $D\ge2$ 选到对数判别式为 $D^{O(1)}$ 以内的域。[九页英文稿](infinite-multiquadratic/papers/mq-quadratic-factors/mq-quadratic-factors.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-quadratic-factors.md) · [核验与局限](infinite-multiquadratic/audits/mq-quadratic-factors/review.md)
 
 **指定根式的例外直线。** 对不交奇素数对 $p<q,\ pq\equiv1\bmod4$，若 $q/p\to1$，现在只需 $q-p\to\infty$ 即可在最大实多二次域内保持精确长度和表示唯一性。另构造无穷多个平方自由块 $w$，使最大素因子 $J$ 满足 $J^2/w\ll w^{-1/32}$。[十页英文稿](infinite-multiquadratic/papers/mq-close-primes/mq-close-primes.pdf) · [双素数证明](infinite-multiquadratic/research/open-directions/mq-close-primes.md) · [多素数证明](infinite-multiquadratic/research/open-directions/mq-small-largest.md) · [算例与核验](infinite-multiquadratic/audits/mq-close-primes/review.md)
