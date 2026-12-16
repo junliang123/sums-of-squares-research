@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**指定根式的例外直线。** 对不交奇素数对 $p<q,\ pq\equiv1\bmod4$，若 $q/p\to1$，现在只需 $q-p\to\infty$ 即可在最大实多二次域内保持精确长度和表示唯一性。另构造无穷多个平方自由块 $w$，使最大素因子 $J$ 满足 $J^2/w\ll w^{-1/32}$。[十页英文稿](infinite-multiquadratic/papers/mq-close-primes/mq-close-primes.pdf) · [双素数证明](infinite-multiquadratic/research/open-directions/mq-close-primes.md) · [多素数证明](infinite-multiquadratic/research/open-directions/mq-small-largest.md) · [算例与核验](infinite-multiquadratic/audits/mq-close-primes/review.md)
+
 **有界素数块的两次整数剪切。** 设 $w=aJ\equiv1\bmod4$ 是指定的奇素数块，$J$ 是其中一枚素数。块两两不交，素数个数有共同上限。现在只需 $J/a\to\infty$，比值可任意慢地增长。在最大实多二次域内保持全部子集平方表示唯一。[十页英文稿](infinite-multiquadratic/papers/mq-double-shear/mq-double-shear.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-double-shear.md) · [八素数算例](infinite-multiquadratic/audits/mq-double-shear/example.md)
 
 **四素数块只需中间因子。** 令 $A<B<C$，$a=ABC$。在指定的整块根式 $\sqrt{aJ}$ 中选域，充分条件从 $J\gg a\,AB$ 放宽到 $J\gg aB$。当三个小素数同量级时，$J\gg a^{4/3}$ 即可。证明给出七个二元格的连续可行段跨度 $o(\sqrt B)$。[五页英文稿](infinite-multiquadratic/papers/mq-four-primes/mq-four-primes.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-four-primes.md) · [复核和两项计算](infinite-multiquadratic/audits/mq-four-primes/review.md)

@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 例外直线与最大素因子较小的根式
+
+对给定的不交奇素数对 $p<q,\ pq\equiv1\bmod4$，若每对固定正整数 $u,v$ 都有 $|u^2p-v^2q|\to\infty$，便能仅从指定的 $\sqrt{pq}$ 中选域。对每个二幂 $D\ge2$，无穷多个可选的 $D$ 次域同时实现到 $3D/2$ 的全部精确长度，各子集在最大实多二次域内仍有唯一平方表示。结合先前的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 下界。
+
+对本稿的两列合并公式，避开每条固定直线 $u^2p-v^2q=\Delta$ 是在有界偏移内统一恢复所有有界输入的充要条件。固定直线上的本原单行给出反例。另用独立的多组翻号证明和初等筛，构造两两互素的奇平方自由数 $w$，其素因子个数在 4 到 622 之间，最大素因子 $J$ 满足 $J^2/w\ll w^{-1/32}$。同一序列在所有二幂次数上得到上述选域结论。一般窗口的有效界和任意无限实多二次域上的同阶选域仍开放。
+
+[英文 PDF](papers/mq-close-primes/mq-close-primes.pdf) · [LaTeX](papers/mq-close-primes/main.tex) · [双素数](research/open-directions/mq-close-primes.md) · [多素数](research/open-directions/mq-small-largest.md) · [三行例的全部整数偏移](audits/mq-close-primes/example.md) · [间距四的长度判定](audits/mq-close-primes/unit.md) · [初等筛](audits/mq-close-primes/sieve.md) · [复核与八套计算](audits/mq-close-primes/review.md)。项目内 AI 辅助推导和有限核验，待外部同行评审或形式化验证。
+
 ## 2026 年 12 月 17 日 · 两次整数剪切与指定整块根式
 
 取无穷多个两两不交的奇素数块，每块素数个数有固定上限。令 $w=aJ\equiv1\bmod4$，$J$ 是块内一枚素数。只要 $J/a\to\infty$，对每个二幂 $D\ge2$，就可仅从给定的 $\sqrt w$ 选出无穷多个不同的 $D$ 次域。各域可实现从一到 $3D/2$ 的全部精确长度，所有子集平方和的规定表示在最大实多二次域中仍唯一。结合已有的渐近矩阵输入，充分大的二幂次数另有 $\gg D^2/\log^2D$ 下界。
