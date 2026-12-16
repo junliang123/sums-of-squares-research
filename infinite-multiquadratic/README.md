@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 筛选平移量与保留全部输入列
+
+指定一个含素数 $p$ 的平方类 $w$，只要求它与含 $p$ 的最小投影同尺度。若含 $p$ 且大小至多 $xw$ 的投影个数在各块上一致为 $o(x)$，就能预先限制竞争项，完全无需秩假设。另一判据使用短投影差空间上的秩。用到的行空间维数有上界，因此可在有限多个区间里选出一个对全部竞争行数有效的区间。再用行列式消去非主项。线性计数反例说明仅控制高度时，实际项数可以无界。
+
+结合[唯一 Gram 输入](research/open-directions/mq-exact-length.md)，当无穷多个规定方向模四余一且根式落在指定子域时，用 $m=D$。需要固定补偿时用 $m=D/2$。在所选的 $D$ 次域得到 $\gg D^2/\log^2D$ 个整元，全部子集保持精确长度和全塔唯一性，迹互异且非空差积完全正规。尚未得到任意无限实多二次域的同阶下界。
+
+[十一页英文稿](papers/mq-negative-shift/mq-negative-shift.pdf) · [TeX](papers/mq-negative-shift/main.tex) · [中文证明](research/open-directions/mq-negative-shift.md) · [线性间隙](research/open-directions/mq-linear-gap.md) · [局部高度](research/open-directions/mq-pivot-height.md) · [固定补偿](research/open-directions/mq-shift-correction.md) · [正负平移反例](audits/mq-negative-shift/sign.md) · [复核与五项计算](audits/mq-negative-shift/review.md)。证明尚待外部同行评审及形式化验证。
+
 ## 2026 年 12 月 17 日 · 两层检验与 Walsh 高度界
 
 在模四余一的奇平方类空间上，取两个字共有的模四余三素因子个数的奇偶性，得到交替型。若它的秩有界，变化分母下的一致降层等价于检验单根式代价。单个元素的高度损失只需 $2^{r/2}$，其中 $r$ 是实际支撑差空间上的秩。文中还给出按层或按局部块处理无界秩的充分条件。
