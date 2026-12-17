@@ -2,6 +2,14 @@
 
 设 $K$ 是无限多个实二次域的合成域或其无限子域。对整数环 $\mathcal O_K$ 中可表示为平方和的元素 $S$，记 $\ell_K(S)$ 为表示它所需的最少平方项数。Daans、Gajović、Man 和 Yatsyna 提出，每个这样的 $K$ 是否都有 $\sup_S\ell_K(S)=\infty$？本方向研究素数 2 的分歧如何影响这个问题。[原论文，第 4 节](https://doi.org/10.1007/s13163-026-00562-y)
 
+## 2026 年 12 月 17 日 · 一座塔的所有无限子域
+
+任意预给正整数序列 $t_i$，每层选 $t_i$ 枚大小接近的素数，积为 $b_i$。可以使 $K=\mathbb Q(\sqrt{b_i}:i\ge1)$ 的所有无限子域都有无穷多个可选的 $D=2^d\ge2$ 次域，其中 $3D/2$ 个非零整元的平方在任意子集求和后，即使允许在最大实多二次域内表示，仍有唯一性和精确长度。充分大的次数结合独立矩阵输入另有 $\gg D^2/\log^2D$ 项。若 $t_i\to\infty$，则整座塔中所有 $\sqrt w\in K$ 的正平方自由数 $w\to\infty$ 均满足最大素因子 $J(w)=w^{o(1)}$。
+
+先只对新素根翻号，再把同一个旧恢复点用于两份整列。新旧位置满足一个同余和一个间隔条件时，拼接不降低输入界，因而可同时处理所有有限子积。另给出过小间隔的反例及判别式估计。结论针对所构造的塔，任给无限域的同阶选域问题仍开放。
+
+[英文 PDF](papers/mq-hereditary/mq-hereditary.pdf) · [LaTeX](papers/mq-hereditary/main.tex) · [中文证明](research/open-directions/mq-hereditary.md) · [拼接与反例](audits/mq-hereditary/glue.md) · [相对密度](audits/mq-hereditary/relative.md) · [子域与高度](audits/mq-hereditary/subfields.md) · [复核与四套计算](audits/mq-hereditary/review.md)。项目内 AI 辅助推导与有限复算，待外部同行评审和形式化验证。
+
 ## 2026 年 12 月 17 日 · 一般根式的相对密度与有限指数子域
 
 固定 $t\ge2$ 和 $a>0$，考察所有 $w\le x$、模四余一且恰有 $t$ 个素因子的平方自由数。对输入界 $Q=\max(2,\lfloor(\log w)^a\rfloor)$，在充分大的对数幂窗口中找不到连续 $Q$ 个统一可用平移的比例为 $\asymp\log\log\log x/\log\log x$。其中最小素因子至多 $Q$ 的直接障碍占比趋于一。这里统计的是两列恢复性质的失败。

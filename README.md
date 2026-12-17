@@ -2,6 +2,8 @@
 
 本仓库整理三个关于整平方和的问题。研究稿均附证明范围和复核记录。
 
+**一座塔的所有无限子域。** 预给每个生成块的素因子个数，可使同一座无限实多二次域的每个无限子域都能反复选到整平方表示唯一的有限层。即使每块素因子数趋于无穷，所有非空有限子积仍可同时恢复。[七页英文稿](infinite-multiquadratic/papers/mq-hereditary/mq-hereditary.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-hereditary.md) · [复核与四套计算](infinite-multiquadratic/audits/mq-hereditary/review.md)
+
 **一般平方自由根式的失败率。** 固定素因子个数 $t\ge2$ 时，统一恢复对几乎所有模四余一的平方自由块成立。最小素因子解释渐近全部失败。另构造一座无限实多二次塔，任何有限指数子域都能选到全子集平方和表示唯一的域，生成块的素因子个数可趋于无穷。[十页英文稿](infinite-multiquadratic/papers/mq-density-blocks/mq-density-blocks.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-density-blocks.md) · [复核与五套计算](infinite-multiquadratic/audits/mq-density-blocks/review.md)
 
 **有限例外因数表和选域大小。** 对固定 $4\mid C$ 和有界素因子数，在 $w=m^2+C$ 上用有限表控制平方和的唯一性。构造最大素因子 $J(w)\ll w^{23/288+\varepsilon}$ 的无穷族，并在每个二幂次数 $D\ge2$ 选到对数判别式为 $D^{O(1)}$ 以内的域。[九页英文稿](infinite-multiquadratic/papers/mq-quadratic-factors/mq-quadratic-factors.pdf) · [中文证明](infinite-multiquadratic/research/open-directions/mq-quadratic-factors.md) · [核验与局限](infinite-multiquadratic/audits/mq-quadratic-factors/review.md)
